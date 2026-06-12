@@ -1,0 +1,492 @@
+Page 6 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_181207/rendered_pages/page_006.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: headline | Raw label: title
+Confidence: 0.726
+Box: [125, 184, 840, 270]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r001_headline_conf_0p73.png
+Should OCR: True
+OCR confidence: 96.0
+
+GRADUATION ISSUE
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: unknown | Raw label: abandon
+Confidence: 0.660
+Box: [2335, 188, 2591, 267]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r002_unknown_conf_0p66.png
+Should OCR: True
+OCR confidence: 96.0
+
+PAGE 6
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: image | Raw label: figure
+Confidence: 0.906
+Box: [1778, 290, 2621, 1211]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r003_image_conf_0p91.png
+Should OCR: False
+OCR confidence: None
+OCR warnings: ['ocr_skipped_for_label']
+
+[no OCR text]
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: headline | Raw label: title
+Confidence: 0.573
+Box: [126, 321, 510, 386]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r004_headline_conf_0p57.png
+Should OCR: True
+OCR confidence: 96.0
+
+The Maine Event
+
+--------------------------------------------------------------------------------
+Region: r005
+Label: headline | Raw label: title
+Confidence: 0.488
+Box: [125, 419, 424, 467]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r005_headline_conf_0p49.png
+Should OCR: True
+OCR confidence: 73.33
+
+ETHAN Arias ‘26
+
+--------------------------------------------------------------------------------
+Region: r006
+Label: article_text | Raw label: plain text
+Confidence: 0.363
+Box: [125, 419, 424, 467]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r006_article_text_conf_0p36.png
+Should OCR: True
+OCR confidence: 73.33
+
+ETHAN Arias ‘26
+
+--------------------------------------------------------------------------------
+Region: r007
+Label: article_text | Raw label: plain text
+Confidence: 0.930
+Box: [119, 504, 919, 965]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r007_article_text_conf_0p93.png
+Should OCR: True
+OCR confidence: 94.24
+
+his past season, the college basketball world was
+introduced to Cooper Flagg— a man hailed as one of
+the greatest NBA prospects of the 21st century. The
+6°9” forward from Newport, Maine (hence the title) began
+attracting major Division-I attention at a very young age. In
+May 2022, the Duke Blue Devils offered him a scholarship at
+just 15 years old. Despite an offer from the reigning (and later
+back-to-back) National Champions UConn, Flagg decided to
+commit to Duke on October 30, 2023.
+
+--------------------------------------------------------------------------------
+Region: r008
+Label: article_text | Raw label: plain text
+Confidence: 0.965
+Box: [961, 503, 1754, 862]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r008_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 94.25
+
+IfFlage declares this year and goes first overall, he’d earn
+$45.0 million over four years, including $10.8 million in
+his rookie season. By age 21, he’d be eligible for a five-year,
+$349.6 million extension (a 30% rookie max). Atage 27, he
+could sign a two-year, $205.9 million Super Max contract.
+Total earnings by age 28: $603.6 million (assuming a 7%
+yearly salary cap increase).
+
+--------------------------------------------------------------------------------
+Region: r009
+Label: article_text | Raw label: plain text
+Confidence: 0.951
+Box: [961, 869, 1750, 1227]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r009_article_text_conf_0p95.png
+Should OCR: True
+OCR confidence: 93.2
+
+Ifhe waits a year and stays at Duke, Flagg would reportedly
+earn $12 million in NIL deals. He’d then sign a four-year,
+$51.4 million rookie contract starting at age 19. His 30%
+rookie extension would be 5-years $374.1 million, followed
+by a Super Max of 2-years $220.3 million. His total earn-
+ings by age 29 would be $645.8 million, or $657.8 million
+including his NIL earnings.
+
+--------------------------------------------------------------------------------
+Region: r010
+Label: article_text | Raw label: plain text
+Confidence: 0.305
+Box: [119, 975, 905, 1491]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r010_article_text_conf_0p30.png
+Should OCR: True
+OCR confidence: 93.36
+
+Upon his arrival in Durham, Flagg immediately made an
+impact. In his first five games, he averaged 17.8 points,
+9.0 rebounds, and 3.8 assists per game, leading Duke to a
+4-1 record with a dominant win over #17 Arizona. He only
+improved from there, finishing the season averaging 19.2
+points, 7.5 rebounds, and 4.2 assists. These weren’t empty
+stats cither—Flagg powered Duke to a 31-3 regular season
+record — including a 16-game win streak — allowing the Blue
+Devils to capture both the ACC regular season and tourna-
+ment titles, and be statistically the best team since 2000.
+
+--------------------------------------------------------------------------------
+Region: r011
+Label: article_text | Raw label: plain text
+Confidence: 0.960
+Box: [961, 1231, 1761, 1537]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r011_article_text_conf_0p96.png
+Should OCR: True
+OCR confidence: 93.48
+
+The difference is mainly timing. Declaring now means more
+money earlier—by age 22, he’d have earned $113.1 million,
+compared to $133 million by age 23 ifhe waits a year. But by
+age 24, he’d have $249.7 million ifhe declared today, versus
+$202.6 million ifhe waits. The earnings aren’t lost—just
+offset.
+
+--------------------------------------------------------------------------------
+Region: r012
+Label: caption | Raw label: figure_caption
+Confidence: 0.689
+Box: [1792, 1221, 2080, 1270]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r012_caption_conf_0p69.png
+Should OCR: True
+OCR confidence: 83.0
+
+| Rosin Lacy ‘25,
+
+--------------------------------------------------------------------------------
+Region: r013
+Label: image | Raw label: figure
+Confidence: 0.887
+Box: [1785, 1270, 2612, 2373]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r013_image_conf_0p89.png
+Should OCR: False
+OCR confidence: None
+OCR warnings: ['ocr_skipped_for_label']
+
+[no OCR text]
+
+--------------------------------------------------------------------------------
+Region: r014
+Label: article_text | Raw label: plain text
+Confidence: 0.744
+Box: [962, 1599, 1701, 1643]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r014_article_text_conf_0p74.png
+Should OCR: True
+OCR confidence: 96.0
+
+With that being said, the worry for an injury is warranted
+
+--------------------------------------------------------------------------------
+Region: r015
+Label: article_text | Raw label: plain text
+Confidence: 0.445
+Box: [960, 1702, 1770, 2168]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r015_article_text_conf_0p45.png
+Should OCR: True
+OCR confidence: 94.13
+
+Despite what the statistics say, on April 21st, 2025, Flagg de-
+clared for the draft. The team’s most likely to get the first pick
+in the upcoming draft are the Utah Jazz (17-65), Washington
+Wizards (18-64), and the Charlotte Hornets (19-63) — all
+three teams have 14% odds to earn the first overall pick in
+NBA Draft Lottery being held on May 12th.
+There was no wrong pick for Flagg, and he will become one of
+the greatest “what if”s for the Cameron Crazies in respect to
+if he had stayed.
+
+--------------------------------------------------------------------------------
+Region: r016
+Label: article_text | Raw label: plain text
+Confidence: 0.385
+Box: [961, 1701, 1769, 2006]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r016_article_text_conf_0p38.png
+Should OCR: True
+OCR confidence: 94.76
+
+Despite what the statistics say, on April 21st, 2025, Flagg de-
+clared for the draft. The team’s most likely to get the first pick
+in the upcoming draft are the Utah Jazz (17-65), Washington
+Wizards (18-64), and the Charlotte Hornets (19-63) — all
+three teams have 14% odds to earn the first overall pick in
+NBA Draft Lottery being held on May 12th.
+
+--------------------------------------------------------------------------------
+Region: r017
+Label: article_text | Raw label: plain text
+Confidence: 0.429
+Box: [120, 1858, 926, 2111]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r017_article_text_conf_0p43.png
+Should OCR: True
+OCR confidence: 95.23
+
+After the loss, many assumed Flagg would declare for the NBA
+Draft. But in an interview with The Athletic, he surprised fans
+by saying, “I want to come back next year.” Many claimed it
+would be “stupid to stay at Duke”, citing injury risk and the
+possibility of forfeiting a massive rookie contract.
+
+--------------------------------------------------------------------------------
+Region: r018
+Label: article_text | Raw label: plain text
+Confidence: 0.213
+Box: [961, 2014, 1768, 2165]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r018_article_text_conf_0p21.png
+Should OCR: True
+OCR confidence: 92.64
+
+There was no wrong pick for Flagg, and he will become one of
+the greatest “what if”s for the Cameron Crazies in respect to
+if he had stayed.
+
+--------------------------------------------------------------------------------
+Region: r019
+Label: article_text | Raw label: plain text
+Confidence: 0.206
+Box: [123, 2120, 899, 2216]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r019_article_text_conf_0p21.png
+Should OCR: True
+OCR confidence: 95.94
+
+So what would be the logistical difference between entering
+the 2025 NBA Draft versus waiting until 2026?
+
+--------------------------------------------------------------------------------
+Region: r020
+Label: headline | Raw label: title
+Confidence: 0.805
+Box: [124, 2256, 940, 2319]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r020_headline_conf_0p80.png
+Should OCR: True
+OCR confidence: 91.71
+
+It’s What’s on the Inside that Matters
+
+--------------------------------------------------------------------------------
+Region: r021
+Label: headline | Raw label: title
+Confidence: 0.852
+Box: [123, 2356, 917, 2410]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r021_headline_conf_0p85.png
+Should OCR: True
+OCR confidence: 80.29
+
+(A Poem By: ANNA GRACE TREMBLAY-Cox ‘26
+
+--------------------------------------------------------------------------------
+Region: r022
+Label: headline | Raw label: title
+Confidence: 0.352
+Box: [1788, 2392, 2074, 2443]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r022_headline_conf_0p35.png
+Should OCR: True
+OCR confidence: 88.33
+
+Rosin Lacy ‘25
+
+--------------------------------------------------------------------------------
+Region: r023
+Label: caption | Raw label: figure_caption
+Confidence: 0.316
+Box: [1788, 2392, 2074, 2443]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r023_caption_conf_0p32.png
+Should OCR: True
+OCR confidence: 88.33
+
+Rosin Lacy ‘25
+
+--------------------------------------------------------------------------------
+Region: r024
+Label: article_text | Raw label: plain text
+Confidence: 0.900
+Box: [120, 2439, 526, 2638]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r024_article_text_conf_0p90.png
+Should OCR: True
+OCR confidence: 87.1
+
+We always blame the gun.
+With its color of death,
+With its trigger so loose,
+With its sound of war.
+
+--------------------------------------------------------------------------------
+Region: r025
+Label: article_text | Raw label: plain text
+Confidence: 0.832
+Box: [964, 2440, 1412, 2489]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r025_article_text_conf_0p83.png
+Should OCR: True
+OCR confidence: 96.0
+
+They treat them all the same.
+
+--------------------------------------------------------------------------------
+Region: r026
+Label: image | Raw label: figure
+Confidence: 0.885
+Box: [1782, 2445, 2601, 4038]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r026_image_conf_0p88.png
+Should OCR: False
+OCR confidence: None
+OCR warnings: ['ocr_skipped_for_label']
+
+[no OCR text]
+
+--------------------------------------------------------------------------------
+Region: r027
+Label: article_text | Raw label: plain text
+Confidence: 0.895
+Box: [963, 2537, 1717, 2888]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r027_article_text_conf_0p90.png
+Should OCR: True
+OCR confidence: 95.38
+
+The gun: black and few,
+The bullet: shiny and many,
+The bullet does the harm, but the gun is blamed.
+Theld a gun once, it felt like death.
+The bullets felt safe,
+Like the beads to make bracelets.
+Little did I know, the bullets were to blame.
+
+--------------------------------------------------------------------------------
+Region: r028
+Label: article_text | Raw label: plain text
+Confidence: 0.887
+Box: [119, 2689, 768, 2991]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r028_article_text_conf_0p89.png
+Should OCR: True
+OCR confidence: 95.07
+
+It brings pain, war, death.
+The sound is the same;
+In the hands of villain or hero,
+In the hands of adult or child.
+Tt shows no bias to the hands that grasp it,
+Letting them handle it how they like.
+
+--------------------------------------------------------------------------------
+Region: r029
+Label: article_text | Raw label: plain text
+Confidence: 0.930
+Box: [960, 2939, 1760, 3291]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r029_article_text_conf_0p93.png
+Should OCR: True
+OCR confidence: 95.92
+
+We always blame the gun,
+With its black exterior but mechanical inside,
+Whose purpose is to be used by the bullet,
+The bullet that never takes the blame,
+With its golden exterior but lead inside,
+Cutting through its victims while the gun complies,
+Taking the blame for the torture, pain, death.
+
+--------------------------------------------------------------------------------
+Region: r030
+Label: article_text | Raw label: plain text
+Confidence: 0.864
+Box: [117, 3038, 883, 3391]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r030_article_text_conf_0p86.png
+Should OCR: True
+OCR confidence: 93.51
+
+We always blame the gun, don’t we?
+But why the gun when the bullets cause the pain?
+The bullets.
+With their golden shell that shines in the light,
+With their smooth path during flight,
+They seem innocent, so shiny and new,
+But they cause the pain, and we blame the gun.
+
+--------------------------------------------------------------------------------
+Region: r031
+Label: article_text | Raw label: plain text
+Confidence: 0.474
+Box: [959, 3337, 1744, 3641]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r031_article_text_conf_0p47.png
+Should OCR: True
+OCR confidence: 93.86
+
+So why do we blame the gun?
+We encourage water guns but never ones with
+bullets,
+But we still blame the gun?
+If the inside matters, why is the outer part so vital?
+Ifthe gun was pink, would we blame the bullets?
+
+--------------------------------------------------------------------------------
+Region: r032
+Label: article_text | Raw label: plain text
+Confidence: 0.895
+Box: [114, 3438, 761, 4093]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r032_article_text_conf_0p89.png
+Should OCR: True
+OCR confidence: 92.39
+
+The bullets don’t care.
+They penetrate the same.
+The skin of the bad,
+The skin of the good,
+The bone of a criminal,
+The bone of a cop,
+The heart of the old,
+The heart of the young.
+Race, age, gender, the bullets don’t care,
+‘As long as they’re fired and fly in the air,
+Hitting their victim, wherever they can,
+Tearing through flesh and organs,
+Tearing through hopes and dreams.
+
+--------------------------------------------------------------------------------
+Region: r033
+Label: article_text | Raw label: plain text
+Confidence: 0.905
+Box: [961, 3689, 1621, 3942]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r033_article_text_conf_0p91.png
+Should OCR: True
+OCR confidence: 96.0
+
+Both are needed: the gun and bullet,
+To project and splice through the heart,
+But we blame the gun.
+The bullet kills, but we see its gold.
+The gun is compliant, but we see its black.
+
+--------------------------------------------------------------------------------
+Region: r034
+Label: caption | Raw label: figure_caption
+Confidence: 0.514
+Box: [1794, 4053, 2084, 4110]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r034_caption_conf_0p51.png
+Should OCR: True
+OCR confidence: 82.33
+
+Rosin Lacy ‘25
+
+--------------------------------------------------------------------------------
+Region: r035
+Label: article_text | Raw label: plain text
+Confidence: 0.327
+Box: [1794, 4053, 2084, 4110]
+Crop: data/output_poc/run_20260611_181207/crops/page_006/page_006_r035_article_text_conf_0p33.png
+Should OCR: True
+OCR confidence: 82.33
+
+Rosin Lacy ‘25

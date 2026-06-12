@@ -1,0 +1,409 @@
+Page 3 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_180246/rendered_pages/page_003.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: unknown | Raw label: abandon
+Confidence: 0.880
+Box: [207, 257, 491, 292]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r001_unknown_conf_0p88.png
+Should OCR: True
+OCR confidence: 93.0
+
+December 1958
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: unknown | Raw label: abandon
+Confidence: 0.837
+Box: [1133, 258, 1372, 295]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r002_unknown_conf_0p84.png
+Should OCR: True
+OCR confidence: 65.0
+
+The ISSTNFO |
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: unknown | Raw label: abandon
+Confidence: 0.824
+Box: [2121, 262, 2254, 298]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r003_unknown_conf_0p82.png
+Should OCR: True
+OCR confidence: 94.5
+
+Page 3
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: headline | Raw label: title
+Confidence: 0.931
+Box: [1311, 337, 1979, 508]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r004_headline_conf_0p93.png
+Should OCR: True
+OCR confidence: 92.2
+
+LETTERS TO THE
+EDITORS —
+
+--------------------------------------------------------------------------------
+Region: r005
+Label: headline | Raw label: title
+Confidence: 0.932
+Box: [236, 392, 1009, 479]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r005_headline_conf_0p93.png
+Should OCR: True
+OCR confidence: 69.5
+
+SMOKE SIGNALS...
+
+--------------------------------------------------------------------------------
+Region: r006
+Label: article_text | Raw label: plain text
+Confidence: 0.977
+Box: [188, 527, 1205, 865]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r006_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 81.35
+
+Mmes John Seals and Hugh Thomas, the noted
+Birmingham duo—piano team,were recently presented
+in concert in the Town Hall. The informa! forty—
+five minute program consisted of "A Rondo" by
+Weber; "Variationson a theme by Hayden” —Brahms;
+"Romance, Waltz, It*’s Lovely Here" ~Rachmaninoff;
+"Ritmo" -Infante; "Mattie Rag, Jamaican Rhumba"
+-Strauss; "Brasilliera” from Scaramouche Suite.
+
+--------------------------------------------------------------------------------
+Region: r007
+Label: article_text | Raw label: plain text
+Confidence: 0.976
+Box: [1283, 601, 2298, 852]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r007_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 90.5
+
+| received the ISSINFO last week and was
+very much impressed, The directness, variety
+and many other aspects of it make if a good,
+solid paper. This is one thing that we alumni
+have been waiting for. We have an interest in
+Indian Springs that will never waver?
+
+--------------------------------------------------------------------------------
+Region: r008
+Label: article_text | Raw label: plain text
+Confidence: 0.976
+Box: [188, 869, 1205, 1202]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r008_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 93.4
+
+The Town Hall was filled for the per formance
+by the Indian Springs School—Community and guests
+from Birmingham, Pianos were supplied and tuned
+through the courtesy of the Seals Piano Co. Many
+community members expressed the hope that an ISS
+Concert Series will be established in the near
+future which will carry similar attractions for
+student entertainment,
+
+--------------------------------------------------------------------------------
+Region: r009
+Label: article_text | Raw label: plain text
+Confidence: 0.973
+Box: [1281, 856, 2299, 1063]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r009_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 86.89
+
+| am especially. p! leased to learn that ya?
+now offer a formal English class. This is one
+thing ISS needed, The interscholastic program
+will add new spirit to the campus which will be
+highly beneficial,
+Sea
+
+--------------------------------------------------------------------------------
+Region: r010
+Label: article_text | Raw label: plain text
+Confidence: 0.967
+Box: [1281, 1066, 2298, 1191]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r010_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 86.3
+
+This school paper can have a great unifying
+effect on the JSS campus by bringing about a
+greater school spirit. Keep it up{
+
+--------------------------------------------------------------------------------
+Region: r011
+Label: article_text | Raw label: plain text
+Confidence: 0.510
+Box: [1839, 1228, 2259, 1316]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r011_article_text_conf_0p51.png
+Should OCR: True
+OCR confidence: 81.8
+
+Dan Davis, ‘58
+Maryville College
+
+--------------------------------------------------------------------------------
+Region: r012
+Label: article_text | Raw label: plain text
+Confidence: 0.977
+Box: [186, 1282, 1205, 1704]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r012_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 89.7
+
+The Freshmen will lose their Basic Studies
+teacher to the Army this December. Mr. Robert
+Johns leaves for Fort Holabird,Maryland where he
+will report on December 27, Wir, Johns has been
+given the commission of lieutenant in Army Intel=
+ligence since he had four years of R.O. T. C.
+at Vanderbilt. He wil! serve for six months, of
+which time he will spend eighteen weeks in tech~
+nical training prior to active duty. He will
+serve in the Active Reserve for seven years,
+
+--------------------------------------------------------------------------------
+Region: r013
+Label: article_text | Raw label: plain text
+Confidence: 0.945
+Box: [1282, 1355, 2298, 1480]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r013_article_text_conf_0p95.png
+Should OCR: True
+OCR confidence: 87.04
+
+I'm very glad the Seniors have won the
+right to stay up late and that interscholastic
+athletics have crept into the routine of ISS.
+
+--------------------------------------------------------------------------------
+Region: r014
+Label: article_text | Raw label: plain text
+Confidence: 0.967
+Box: [1282, 1482, 2297, 1648]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r014_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 89.6
+
+‘The class of 156 thought that when we left
+the faculty would rule with an iron hand, but
+we're certainly glad to hear that the faculty is
+still under control,
+
+--------------------------------------------------------------------------------
+Region: r015
+Label: article_text | Raw label: plain text
+Confidence: 0.967
+Box: [1281, 1651, 2299, 1819]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r015_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 90.82
+
+In your next issue | suggest that you try
+to give as many addresses of alumni as possible
+as some of us would like to find out where they
+are and what they're doing.
+
+--------------------------------------------------------------------------------
+Region: r016
+Label: article_text | Raw label: plain text
+Confidence: 0.973
+Box: [187, 1707, 1206, 1917]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r016_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 85.22
+
+Commenting on his work at ISS, Mr. Johns
+said: “| feel very fortunate to have had the
+opportunity of gaining my first practical teach-
+ing experiences here with the help and guidance
+of faculty members and Doc."
+
+--------------------------------------------------------------------------------
+Region: r017
+Label: article_text | Raw label: plain text
+Confidence: 0.848
+Box: [1846, 1855, 2297, 1944]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r017_article_text_conf_0p85.png
+Should OCR: True
+OCR confidence: 93.67
+
+Kenny Vines, °56
+University of Alabama
+
+--------------------------------------------------------------------------------
+Region: r018
+Label: headline | Raw label: title
+Confidence: 0.821
+Box: [487, 1955, 930, 1998]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r018_headline_conf_0p82.png
+Should OCR: True
+OCR confidence: 90.0
+
+{CONTINUED ON PAGE 6)
+
+--------------------------------------------------------------------------------
+Region: r019
+Label: article_text | Raw label: plain text
+Confidence: 0.819
+Box: [188, 2039, 740, 2081]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r019_article_text_conf_0p82.png
+Should OCR: True
+OCR confidence: 92.8
+
+ing better ways of living.
+
+--------------------------------------------------------------------------------
+Region: r020
+Label: article_text | Raw label: plain text
+Confidence: 0.949
+Box: [1282, 2024, 2298, 2150]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r020_article_text_conf_0p95.png
+Should OCR: True
+OCR confidence: 85.73
+
+| received the second issue of the ISSINFO
+on Friday. It is very good and | think much
+better than the first$
+
+--------------------------------------------------------------------------------
+Region: r021
+Label: article_text | Raw label: plain text
+Confidence: 0.972
+Box: [187, 2084, 1203, 2333]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r021_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 86.5
+
+oe ae
+“The present has a right to govern itself so
+far as if can; and it ought always to be remem~
+bered that historic continuity with the past is
+not a duty, if is only a necessity." (From T. Vo
+Smith, The Democratic Way Of Life (1955), p. 45.
+Second quote from Justice Holmes, )
+
+--------------------------------------------------------------------------------
+Region: r022
+Label: article_text | Raw label: plain text
+Confidence: 0.973
+Box: [1280, 2153, 2298, 2446]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r022_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 89.58
+
+Why don't you print addresses of the alumni
+in one of your coming editions? What is the
+dope on Homecoming? What is the Council! doing?
+Why don't you have a column with alumni giving
+tips or advice to the student body on what
+they've found useful in college or what they
+wish they'd learned better at ISS?
+
+--------------------------------------------------------------------------------
+Region: r023
+Label: article_text | Raw label: plain text
+Confidence: 0.974
+Box: [185, 2336, 1201, 2586]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r023_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 75.6
+
+re ee oO ee
+In line with these thoughts, the Counci!
+has been working on the problem of the attitude
+of students about standards, The attitude seems
+to be that standards are ‘imposed’ without stu=
+dent sanction and without recognition of student
+opinion.
+esd 7 oe se ka - t
+
+--------------------------------------------------------------------------------
+Region: r024
+Label: article_text | Raw label: plain text
+Confidence: 0.433
+Box: [1840, 2485, 2196, 2572]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r024_article_text_conf_0p43.png
+Should OCR: True
+OCR confidence: 83.75
+
+Chip Gamble, '58
+Renssalaer
+
+--------------------------------------------------------------------------------
+Region: r025
+Label: article_text | Raw label: plain text
+Confidence: 0.964
+Box: [187, 2588, 1204, 2923]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r025_article_text_conf_0p96.png
+Should OCR: True
+OCR confidence: 89.93
+
+To be very specific, regard lights-out?
+Often students study in their closets without
+the slightest feeling of guilt, feeling as though
+the standards are not really their own, If such
+areas were in student government hands, the prob=
+lems could be worked on with more sensitivity,
+for the Councii--being students themselves=—would
+understand the students better than the faculty.
+
+--------------------------------------------------------------------------------
+Region: r026
+Label: article_text | Raw label: plain text
+Confidence: 0.733
+Box: [1280, 2654, 2300, 2781]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r026_article_text_conf_0p73.png
+Should OCR: True
+OCR confidence: 85.56
+
+EDITOR'S NOTE: A list of college addresses by
+class may be obtained from the ISSiNFO upon re=
+quest,
+
+--------------------------------------------------------------------------------
+Region: r027
+Label: article_text | Raw label: plain text
+Confidence: 0.931
+Box: [1281, 2834, 2299, 2964]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r027_article_text_conf_0p93.png
+Should OCR: True
+OCR confidence: 92.38
+
+way of the Town Meeting, could increase student
+participation in standard=making, we could all
+conduct ourselves by values genuinely our own,
+
+--------------------------------------------------------------------------------
+Region: r028
+Label: article_text | Raw label: plain text
+Confidence: 0.940
+Box: [190, 2925, 1205, 3093]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r028_article_text_conf_0p94.png
+Should OCR: True
+OCR confidence: 84.53
+
+Every n man should ‘regulate his. conduct by
+values which are genuinely his. To follow the
+standards of another is to be unfree, If the
+Council, working together with the students by
+
+--------------------------------------------------------------------------------
+Region: r029
+Label: article_text | Raw label: plain text
+Confidence: 0.489
+Box: [1741, 3003, 2299, 3087]
+Crop: data/output_poc/run_20260611_180246/crops/page_003/page_003_r029_article_text_conf_0p49.png
+Should OCR: True
+OCR confidence: 82.0
+
+M, Do Smith IV
+Commissioner of Recreation

@@ -1,0 +1,469 @@
+Page 5 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_180246/rendered_pages/page_005.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: image | Raw label: figure
+Confidence: 0.206
+Box: [191, 296, 736, 505]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r001_image_conf_0p21.png
+Should OCR: False
+OCR confidence: None
+OCR warnings: ['ocr_skipped_for_label']
+
+[no OCR text]
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: unknown | Raw label: abandon
+Confidence: 0.771
+Box: [197, 252, 485, 290]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r002_unknown_conf_0p77.png
+Should OCR: True
+OCR confidence: 91.5
+
+December 1958
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: unknown | Raw label: abandon
+Confidence: 0.393
+Box: [1100, 251, 1352, 294]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r003_unknown_conf_0p39.png
+Should OCR: True
+OCR confidence: 22.5
+
+The. ISSJNEO.
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: unknown | Raw label: abandon
+Confidence: 0.838
+Box: [2110, 255, 2247, 294]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r004_unknown_conf_0p84.png
+Should OCR: True
+OCR confidence: 96.0
+
+Page 5
+
+--------------------------------------------------------------------------------
+Region: r005
+Label: headline | Raw label: title
+Confidence: 0.438
+Box: [955, 315, 1270, 370]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r005_headline_conf_0p44.png
+Should OCR: True
+OCR confidence: 93.0
+
+FROM THE
+
+--------------------------------------------------------------------------------
+Region: r006
+Label: unknown | Raw label: abandon
+Confidence: 0.340
+Box: [1951, 348, 2110, 549]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r006_unknown_conf_0p34.png
+Should OCR: True
+OCR confidence: 64.0
+
+f US
+
+--------------------------------------------------------------------------------
+Region: r007
+Label: headline | Raw label: title
+Confidence: 0.836
+Box: [1127, 379, 1579, 465]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r007_headline_conf_0p84.png
+Should OCR: True
+OCR confidence: 89.0
+
+SIDELINES
+
+--------------------------------------------------------------------------------
+Region: r008
+Label: headline | Raw label: title
+Confidence: 0.911
+Box: [224, 531, 1127, 590]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r008_headline_conf_0p91.png
+Should OCR: True
+OCR confidence: 93.75
+
+SOCCER PREMIERE AT McCALLIE
+
+--------------------------------------------------------------------------------
+Region: r009
+Label: headline | Raw label: title
+Confidence: 0.676
+Box: [1499, 490, 2053, 552]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r009_headline_conf_0p68.png
+Should OCR: True
+OCR confidence: 96.0
+
+JUST BETWEEN US
+
+--------------------------------------------------------------------------------
+Region: r010
+Label: article_text | Raw label: plain text
+Confidence: 0.971
+Box: [1268, 574, 2284, 742]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r010_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 80.35
+
+Two hustling ISS Basketball! Teams started
+the season off in high gear against Columbiana
+two weeks ago when both varsity and “BY” teams
+came through with victories,
+=~ - & sa:
+
+--------------------------------------------------------------------------------
+Region: r011
+Label: article_text | Raw label: plain text
+Confidence: 0.977
+Box: [177, 614, 1193, 905]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r011_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 92.09
+
+Speed, size, experience and good sportsman=
+ship characterized the McCallie soccer team,
+first interscholastic soccer rival of Indian
+Springs, in the game at Chattanooga last Saturday.
+The neophyte ISS squad, playing veterans with an
+all-senior first string, mustered one goal to
+the opponent's four.
+
+--------------------------------------------------------------------------------
+Region: r012
+Label: article_text | Raw label: plain text
+Confidence: 0.962
+Box: [1267, 745, 2283, 869]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r012_article_text_conf_0p96.png
+Should OCR: True
+OCR confidence: 69.95
+
+The final scores were: Columbiana varsity--
+42, Indian Springs varsity--633 Columbiana "B"-—
+40, indian Springs "B"-—56,
+oe a a
+
+--------------------------------------------------------------------------------
+Region: r013
+Label: article_text | Raw label: plain text
+Confidence: 0.972
+Box: [1267, 872, 2283, 1076]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r013_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 82.88
+
+in their second game of the season, played
+at Thompson High, the {SS basketball! teams split
+a double-header—~-the "B" team taking its first
+defeat and the varsity chalking up another vic-—
+tory.
+
+--------------------------------------------------------------------------------
+Region: r014
+Label: article_text | Raw label: plain text
+Confidence: 0.977
+Box: [176, 907, 1195, 1280]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r014_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 89.03
+
+es Se Se
+After winning the toss, ISS elected to de=
+fend the east goal and McCaliie immediately
+set a fast pace, After four minutes of play,
+they scored from the left-wing position ona
+beautiful, twenty-yard shot, Midway in the sec-
+ond quarter, they scored again on a corner kick
+superbly played by the right inside man. Af the
+beginning of the third quarter, McCallie scored
+twice in rapid succession on close goal shots,
+
+--------------------------------------------------------------------------------
+Region: r015
+Label: article_text | Raw label: plain text
+Confidence: 0.979
+Box: [1265, 1079, 2286, 1621]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r015_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 87.75
+
+That the ISS varsity was up against an ex=
+perienced team there was no doubt; and even
+though ISS stayed ahead from the first quarter
+and throughout the game, Thompson was always a
+threat, A significant factor in holding back
+the Thompson opponents was a strong man=to=man
+defense thrown up by ISS and led by Kip Porter.
+Both teams had trouble finding their range dur=
+ing the first half, and ISS led by only 8 points
+at half-time, However, the opposition was still
+off in the last half with ISS catching fire, and
+the final score was 53-34, Ehney Camp led the
+ISS offense with 22 points.
+aa ea
+
+--------------------------------------------------------------------------------
+Region: r016
+Label: article_text | Raw label: plain text
+Confidence: 0.970
+Box: [178, 1284, 1200, 1531]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r016_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 81.05
+
+- After the McCallie third string entered p! ay,
+(ISS was naturally able to compete more effec=
+tively==moving in close on Halfback kicks, After
+McCallie'’s goalie fumbled a well=placed shof,
+Lathrop and Raines cutmaneuvered the opposing
+fullbacks to score for Indian Springs.
+oo
+
+--------------------------------------------------------------------------------
+Region: r017
+Label: article_text | Raw label: plain text
+Confidence: 0.976
+Box: [178, 1535, 1197, 1824]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r017_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 81.35
+
+rs rs Be rr |
+McCal ti ie School. was one of the first mem=
+bers of the Independent School Conference to
+participate in soccer competition, It’s teams
+have, in past years, captured both second and
+third positions in Conference play. This year’s
+team has high hopes and good odds to win the
+Conference Championship,
+
+--------------------------------------------------------------------------------
+Region: r018
+Label: article_text | Raw label: plain text
+Confidence: 0.979
+Box: [1266, 1623, 2288, 2080]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r018_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 84.56
+
+In the "B" game, Thompson definitely out=
+played and out=hustled ISS. Offensively, ISS
+had trouble from the floor and especially from
+the foul lines and defensively, they could not
+even siow down the hard-driving of the aggres-
+sive Thompson team, Also an obstacle to ISS was
+the tight zone defense played by Thompson which
+forced 1SS_ fo shoot from the outside, Failing
+either to hit well from the outside or to re-
+bound the missed shots, the §!SS "B" team lost by
+@ score of 42=34,
+
+--------------------------------------------------------------------------------
+Region: r019
+Label: article_text | Raw label: plain text
+Confidence: 0.969
+Box: [179, 1826, 1198, 2034]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r019_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 83.04
+
+indian Springs has led in developing soccer
+competition among schools in the Birmingham=~
+Shelby County area having scheduled clinic=-type
+games with St, Bernard's and Birmingham Univer=
+sity schools.
+
+--------------------------------------------------------------------------------
+Region: r020
+Label: headline | Raw label: title
+Confidence: 0.889
+Box: [406, 2060, 917, 2114]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r020_headline_conf_0p89.png
+Should OCR: True
+OCR confidence: 94.0
+
+POETIC EXCHANGE
+
+--------------------------------------------------------------------------------
+Region: r021
+Label: article_text | Raw label: plain text
+Confidence: 0.978
+Box: [1269, 2082, 2289, 2376]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r021_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 89.04
+
+Most alumni who visited the campus over the
+Thanksgiving holidays were in time to see ISS's
+first interscholastic game} Familiar faces in-
+cluded Biil Lewis, Joe Pigford, Tommy Lane, John
+& Wilmer Poynor, Arthur Bagby, Bob Hawk, Horace
+Doss, McGhee Porter, Eston Stead, Hardie Meade,
+Ailen Williams, Jerry Pieh and Bob Cleckler,
+
+--------------------------------------------------------------------------------
+Region: r022
+Label: article_text | Raw label: plain text
+Confidence: 0.963
+Box: [180, 2130, 1197, 2294]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r022_article_text_conf_0p96.png
+Should OCR: True
+OCR confidence: 84.3
+
+The following poems were recently exchanged
+between “Anonymous"=~a person living in a place
+known as Cambridge, Mass. (the first poem), and
+Mr. Frank Cantey--our own “Poet Laureate.”
+
+--------------------------------------------------------------------------------
+Region: r023
+Label: article_text | Raw label: plain text
+Confidence: 0.556
+Box: [179, 2336, 795, 2379]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r023_article_text_conf_0p56.png
+Should OCR: True
+OCR confidence: 79.57
+
+To Poet Laureate of I. So. So’
+
+--------------------------------------------------------------------------------
+Region: r024
+Label: headline | Raw label: title
+Confidence: 0.422
+Box: [179, 2336, 795, 2379]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r024_headline_conf_0p42.png
+Should OCR: True
+OCR confidence: 79.57
+
+To Poet Laureate of I. So. So’
+
+--------------------------------------------------------------------------------
+Region: r025
+Label: article_text | Raw label: plain text
+Confidence: 0.707
+Box: [177, 2419, 1203, 2591]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r025_article_text_conf_0p71.png
+Should OCR: True
+OCR confidence: 88.79
+
+Blesses are they, who, with pen in hand,
+Solve the problems of life with verses grand;
+But damned are those who confound their philosophy,
+With obscure expressions like "Q,E.D."
+
+--------------------------------------------------------------------------------
+Region: r026
+Label: article_text | Raw label: plain text
+Confidence: 0.973
+Box: [1270, 2458, 2290, 2755]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r026_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 90.32
+
+Running 29 seconds slower than his best re=
+corded time, Jerry Lanning crossed the finish
+jine twenty-ninth in a field of seventy-six run-
+ners, from eleven schools, in the State Cross
+Country Cempetitionat Shades Valley last Friday.
+Lanning was 83 seconds behind the new State Cham-
+pion, Herschel Mills of Tuscaloosa County High.
+
+--------------------------------------------------------------------------------
+Region: r027
+Label: headline | Raw label: title
+Confidence: 0.269
+Box: [1500, 2411, 1532, 2443]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r027_headline_conf_0p27.png
+Should OCR: True
+OCR confidence: None
+
+[no OCR text]
+
+--------------------------------------------------------------------------------
+Region: r028
+Label: article_text | Raw label: plain text
+Confidence: 0.227
+Box: [2004, 2412, 2035, 2442]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r028_article_text_conf_0p23.png
+Should OCR: True
+OCR confidence: None
+
+[no OCR text]
+
+--------------------------------------------------------------------------------
+Region: r029
+Label: article_text | Raw label: plain text
+Confidence: 0.863
+Box: [957, 2628, 1195, 2671]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r029_article_text_conf_0p86.png
+Should OCR: True
+OCR confidence: 5.0
+
+“anonymous”
+
+--------------------------------------------------------------------------------
+Region: r030
+Label: article_text | Raw label: plain text
+Confidence: 0.615
+Box: [181, 2715, 313, 2757]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r030_article_text_conf_0p61.png
+Should OCR: True
+OCR confidence: 14.0
+
+REPLY:
+
+--------------------------------------------------------------------------------
+Region: r031
+Label: headline | Raw label: title
+Confidence: 0.224
+Box: [181, 2715, 313, 2757]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r031_headline_conf_0p22.png
+Should OCR: True
+OCR confidence: 14.0
+
+REPLY:
+
+--------------------------------------------------------------------------------
+Region: r032
+Label: article_text | Raw label: plain text
+Confidence: 0.787
+Box: [303, 2798, 1010, 2969]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r032_article_text_conf_0p79.png
+Should OCR: True
+OCR confidence: 88.29
+
+To admit the phrase Q. E. D.
+Belongs in the realm of obscuri=T
+Quite definitely is the apo=G
+of sophmoric illitera-C
+
+--------------------------------------------------------------------------------
+Region: r033
+Label: article_text | Raw label: plain text
+Confidence: 0.957
+Box: [1272, 2836, 2290, 3051]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r033_article_text_conf_0p96.png
+Should OCR: True
+OCR confidence: 89.25
+
+An eight man {SS Cross Country Team wil!
+compete in a weekend sports extravaganza at Troy
+State College Saturday. At least 150 runners
+from Florida, Georgia and Alabama are expected
+to participate.
+
+--------------------------------------------------------------------------------
+Region: r034
+Label: article_text | Raw label: plain text
+Confidence: 0.741
+Box: [1083, 3008, 1197, 3049]
+Crop: data/output_poc/run_20260611_180246/crops/page_005/page_005_r034_article_text_conf_0p74.png
+Should OCR: True
+OCR confidence: 91.0
+
+PLISS

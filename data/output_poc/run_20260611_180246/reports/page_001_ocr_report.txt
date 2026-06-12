@@ -1,0 +1,259 @@
+Page 1 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_180246/rendered_pages/page_001.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: image | Raw label: figure
+Confidence: 0.458
+Box: [170, 12, 2345, 1357]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r001_image_conf_0p46.png
+Should OCR: False
+OCR confidence: None
+OCR warnings: ['ocr_skipped_for_label']
+
+[no OCR text]
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: article_text | Raw label: plain text
+Confidence: 0.357
+Box: [202, 1374, 953, 1424]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r002_article_text_conf_0p36.png
+Should OCR: True
+OCR confidence: 85.25
+
+“YEAR'S FIRST PUBLIC PERFORMANCE
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: headline | Raw label: title
+Confidence: 0.938
+Box: [1315, 1389, 2222, 1519]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r003_headline_conf_0p94.png
+Should OCR: True
+OCR confidence: 77.75
+
+WET =
+SOPHOMORES TAKE LEAD
+IN SCHOOLWIDE PROJECT
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: headline | Raw label: title
+Confidence: 0.824
+Box: [280, 1447, 1139, 1507]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r004_headline_conf_0p82.png
+Should OCR: True
+OCR confidence: 95.25
+
+GLEE CLUB AT CANTERBURY
+
+--------------------------------------------------------------------------------
+Region: r005
+Label: article_text | Raw label: plain text
+Confidence: 0.980
+Box: [190, 1558, 1210, 2149]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r005_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 79.71
+
+On Wednesday, December 3, the Glee Club,
+under the direction of Dr, Hoggard, gave a con=
+cert of ‘sacred, secular, and Christmas music for
+the Alabama Federation of Music Clubs at Canter-
+bury Methodist Church, The program was as. fol=
+lows: “Americag" "De Animals Are Comin'“® -a
+spiritual; “Ev'ry Time” —a spiritual; "Vive L’Am=
+our" with Jesse Shearin, soloist; “Pauvre Pier=
+rot’ —Kern, with Mary Lynn Draper, soloist; three
+parts of “Carmina Burana" -Orff; a medley of
+Christmas carols: “Carol of the Drum;" "While
+Shepherds Watched" =a double chorus; “Carol of
+the Bellss" and "O Holy Night," with Mary Lynn
+Draper, soloist.
+a ae mt... CS Por er i ee
+
+--------------------------------------------------------------------------------
+Region: r006
+Label: article_text | Raw label: plain text
+Confidence: 0.975
+Box: [1282, 1555, 2300, 1767]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r006_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 68.74
+
+aid,
+The most extensive project to be undertaken >
+during the year by the entire school=community
+will culminate Thursday, December 18, when the
+annual ISS Christmas Pageant is staged in the
+gymnasium,
+ar a ie er ar cr Pn i a eo
+
+--------------------------------------------------------------------------------
+Region: r007
+Label: article_text | Raw label: plain text
+Confidence: 0.974
+Box: [1280, 1769, 2302, 2102]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r007_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 84.09
+
+\ iio is
+The “Sophomore Class has undertaken the !958
+Pageant as a special project and will supply the
+manual labor and spirit needed to carry out the
+job. In assuming such a responsibility, the
+class hopes to achieve added coherence and to
+learn to assume its share of leadership in the
+community. Steve Coleman, Allan Cruse and Mac
+Moncus will supervise work on the project.
+oo ge... gb
+
+--------------------------------------------------------------------------------
+Region: r008
+Label: article_text | Raw label: plain text
+Confidence: 0.973
+Box: [192, 2150, 1211, 2446]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r008_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 84.76
+
+ens Si a
+Accompanying the Glee Club were Walter
+Moeck, ISS brass teacher, trumpet; Barry Shank,
+ist trumpet with the ‘Birmingham Symphony; and
+William Leon of Howard College, trumpet. Stu=-
+dent accompanists were Neely Bruce, piano; Joe
+Hamner, organ and piano; Jim Haberkorn, organ
+and pianos and David Dillard, French horn.
+
+--------------------------------------------------------------------------------
+Region: r009
+Label: article_text | Raw label: plain text
+Confidence: 0.976
+Box: [1282, 2105, 2303, 2442]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r009_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 81.12
+
+es Re
+Adult conmuni ty members with, specially de=
+signated areas of endeavor ares make-up, Ber=
+nard Doering; stable construction, Bob Moore;
+star construction, Ethel Warren; costumes and
+decoration, faculty wives; music and general co-
+ordination, Lara Hoggard. Needless to say, the
+whole faculty and staff will play major roles in
+the Pageant's success.
+fg ._.. ll lg
+
+--------------------------------------------------------------------------------
+Region: r010
+Label: article_text | Raw label: plain text
+Confidence: 0.962
+Box: [194, 2449, 1212, 2659]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r010_article_text_conf_0p96.png
+Should OCR: True
+OCR confidence: 86.68
+
+Se Sr a
+Dr. Hoggard “mentioned that this concert was
+the first time the Glee Club has sung in public
+prior to the annual Christmas Pageant. Hoggard
+said that the Christmas performance should bene-
+fit from previous experience.
+
+--------------------------------------------------------------------------------
+Region: r011
+Label: article_text | Raw label: plain text
+Confidence: 0.971
+Box: [1285, 2446, 2303, 2697]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r011_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 86.76
+
+At press time, complete pageant programming
+was not available. The following outline’ is
+probable: a brass ensemble concert preceding
+the program, a short Christmas concert by the
+Glee Club, and finally, "The Christmas Crib"——a
+pageant by Roy Ringwald.
+
+--------------------------------------------------------------------------------
+Region: r012
+Label: article_text | Raw label: plain text
+Confidence: 0.968
+Box: [1286, 2699, 2305, 2909]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r012_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 82.62
+
+| ines} Sees as Oo
+The JSS Brass “Ensemble consists of Walter
+Moeck, trumpet, and teacher at ISS; David Dil~
+lard, horns David Rinald, trombone; and Dick
+Morlan, tuba. This group has worked together
+for two years.
+
+--------------------------------------------------------------------------------
+Region: r013
+Label: headline | Raw label: title
+Confidence: 0.884
+Box: [224, 2701, 1244, 2764]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r013_headline_conf_0p88.png
+Should OCR: True
+OCR confidence: 93.33
+
+ISS WILL SOON HEAR WEDDING BELLS
+
+--------------------------------------------------------------------------------
+Region: r014
+Label: article_text | Raw label: plain text
+Confidence: 0.965
+Box: [191, 2785, 1215, 2998]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r014_article_text_conf_0p96.png
+Should OCR: True
+OCR confidence: 89.81
+
+Mr, Bernard Doering announced recently that
+he will be married to Miss Jane O'Connor of Ber=
+ginfield, New Jersey, on December 27. Mr. Doer—
+ing, French and Latin teacner, met Miss O'Connor
+in the summer of 1957 while studying at the Uni~
+
+--------------------------------------------------------------------------------
+Region: r015
+Label: article_text | Raw label: plain text
+Confidence: 0.922
+Box: [1287, 2910, 2307, 2994]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r015_article_text_conf_0p92.png
+Should OCR: True
+OCR confidence: 70.53
+
+So, ON OEE
+Instrumentalists who will accompany the
+Glee Club ares Marian Hardin, happ; ~Patricha
+
+--------------------------------------------------------------------------------
+Region: r016
+Label: unknown | Raw label: abandon
+Confidence: 0.689
+Box: [494, 3019, 946, 3061]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r016_unknown_conf_0p69.png
+Should OCR: True
+OCR confidence: 94.0
+
+(CONTINUED ON PAGE 4)
+
+--------------------------------------------------------------------------------
+Region: r017
+Label: unknown | Raw label: abandon
+Confidence: 0.714
+Box: [1586, 3012, 2033, 3053]
+Crop: data/output_poc/run_20260611_180246/crops/page_001/page_001_r017_unknown_conf_0p71.png
+Should OCR: True
+OCR confidence: 95.5
+
+(CONTINUED ON PAGE 4)

@@ -1,0 +1,339 @@
+Page 7 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_181207/rendered_pages/page_007.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: headline | Raw label: title
+Confidence: 0.374
+Box: [126, 173, 836, 260]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r001_headline_conf_0p37.png
+Should OCR: True
+OCR confidence: 95.0
+
+GRADUATION ISSUE
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: article_text | Raw label: plain text
+Confidence: 0.329
+Box: [2335, 177, 2591, 257]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r002_article_text_conf_0p33.png
+Should OCR: True
+OCR confidence: 95.0
+
+PAGE 7
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: headline | Raw label: title
+Confidence: 0.580
+Box: [119, 292, 1513, 357]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r003_headline_conf_0p58.png
+Should OCR: True
+OCR confidence: 95.09
+
+[Barry Bonds Should Be Inducted into the Baseball Hall of Fame
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: headline | Raw label: title
+Confidence: 0.745
+Box: [122, 384, 456, 439]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r004_headline_conf_0p74.png
+Should OCR: True
+OCR confidence: 52.33
+
+(Timorny Katz ‘29
+
+--------------------------------------------------------------------------------
+Region: r005
+Label: article_text | Raw label: plain text
+Confidence: 0.205
+Box: [120, 456, 915, 1360]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r005_article_text_conf_0p20.png
+Should OCR: True
+OCR confidence: 94.98
+
+here are many points of debate between
+baseball purists and the younger generation
+whether it be regarding rules changes, ifa
+player should have to receive a 90 mile per hour
+pitch to his body for celebrating, and even whether
+lor not Barry Bonds should be in the Hall of Fame.
+Bonds is one of the greatest hitters of all time, as
+e holds the record for most career home runs with
+762. This topic holds little to no debate, what is
+controversial is how deserving is he to be grouped
+ith other baseball legends, as he took steroids the
+second half of his career that heightened his play.
+though Barry Bonds use of steroids improved
+is abilities, The Baseball Hall of Fame should
+induct him because of his accomplishment prior to
+is use of steroids, his matchup against other Hall
+lof Famers, and projected statistics without using
+performance enhancing drugs (PEDs),
+—
+
+--------------------------------------------------------------------------------
+Region: r006
+Label: article_text | Raw label: plain text
+Confidence: 0.780
+Box: [962, 457, 1752, 856]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r006_article_text_conf_0p78.png
+Should OCR: True
+OCR confidence: 95.21
+
+importantly 3 time National League Most Valuable
+Player (NL MVP). Along with this, he managed to
+maintain a batting average over .300 for 5 of these
+seasons. From this 12 year stretch alone, Bonds
+had Hall of Fame numbers, especially when you
+compare them to weaker members of the society.
+As impressive as Bond’s batting statistics are, they
+are not as great as his numbers while on steroids.
+
+--------------------------------------------------------------------------------
+Region: r007
+Label: article_text | Raw label: plain text
+Confidence: 0.391
+Box: [1803, 455, 2613, 1655]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r007_article_text_conf_0p39.png
+Should OCR: True
+OCR confidence: 94.44
+
+signs, or gambling. The Hall of Fame clearly has an
+agenda against more recent players, as they have
+inducted three members of the 1919 White Sox,
+Eddie Collins, Urban Faber, and spitball pitcher,
+Ray Schalk. These three bet for the Reds to win the
+World Series and purposely lost. Gaylord Perry, a
+pitcher in the Hall of Fame, is notorious for doctor-
+ing the baseball while on the mound. In his novel,
+“Mc and The Spitter’, Perry wrote, “Man I tried
+everything... When my wife was having babies the
+doctor would send over all kinds of stuffand Pd try
+that, too. Once I even used fishing line oil” (Perry
+79). One player often praised by baseball purists
+is Mickey Mantle because of his skill, accomplish-
+ments, and traditional style of play. Mantle is a Hall
+of Famer who was inducted even though it was
+known he used steroids. Adam Dunevant, a jour-
+nalist for Bleacher Report writes, “Mickey Mantle
+missed the end of the 1961 season because of an
+infection from an injection site of, you guessed it,
+steroids. But I guess it is different, he was a Yan-
+kee” (Dunevant 2). Mantle proves that steroids
+were not just being abused by players in the 90s,
+but the issue has a deeper root in the sport.
+
+--------------------------------------------------------------------------------
+Region: r008
+Label: article_text | Raw label: plain text
+Confidence: 0.776
+Box: [1805, 1660, 2608, 2207]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r008_article_text_conf_0p78.png
+Should OCR: True
+OCR confidence: 95.83
+
+Barry Bonds with or without steroids, dwarfs the
+accolades, and statistics of the majority of the Hall
+of Fame. Voters should take this into account and
+admit that they have already admitted cheaters in
+the society. Along with this they need to realize that
+the game is changing whether it be the rules, such
+as bigger bases and the introduction of the pitch
+clock or the style of play, as home runs and strike-
+outs are both up. The Baseball Hall of Fame has to
+leave the past behind and stop fighting this losing
+battle with baseball fans.
+
+--------------------------------------------------------------------------------
+Region: r009
+Label: article_text | Raw label: plain text
+Confidence: 0.295
+Box: [967, 2259, 1704, 2360]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r009_article_text_conf_0p29.png
+Should OCR: True
+OCR confidence: 95.5
+
+Cheating has always had a space in the MLB,
+whether it was using sticky substances, stealing
+
+--------------------------------------------------------------------------------
+Region: r010
+Label: article_text | Raw label: plain text
+Confidence: 0.479
+Box: [980, 2260, 1691, 2307]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r010_article_text_conf_0p48.png
+Should OCR: True
+OCR confidence: 95.11
+
+Cheating has always had a space in the MLB,
+
+--------------------------------------------------------------------------------
+Region: r011
+Label: article_text | Raw label: plain text
+Confidence: 0.242
+Box: [965, 2311, 1703, 2359]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r011_article_text_conf_0p24.png
+Should OCR: True
+OCR confidence: 79.78
+
+tl o
+whether it was using sticky substances, stealing
+
+--------------------------------------------------------------------------------
+Region: r012
+Label: headline | Raw label: title
+Confidence: 0.902
+Box: [123, 2380, 971, 2445]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r012_headline_conf_0p90.png
+Should OCR: True
+OCR confidence: 91.67
+
+An Open Letter by Annelise Nordlund
+
+--------------------------------------------------------------------------------
+Region: r013
+Label: headline | Raw label: title
+Confidence: 0.799
+Box: [123, 2473, 565, 2524]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r013_headline_conf_0p80.png
+Should OCR: True
+OCR confidence: 73.67
+
+[ANNELISE NorDLUND “29
+
+--------------------------------------------------------------------------------
+Region: r014
+Label: article_text | Raw label: plain text
+Confidence: 0.894
+Box: [128, 2532, 1860, 2584]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r014_article_text_conf_0p89.png
+Should OCR: True
+OCR confidence: 91.3
+
+“Dance is not a sport,” some might say. “It is just wearing pretty and sparkly tutus,” or maybe, just “entertainment.”
+
+--------------------------------------------------------------------------------
+Region: r015
+Label: article_text | Raw label: plain text
+Confidence: 0.783
+Box: [125, 2628, 430, 2678]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r015_article_text_conf_0p78.png
+Should OCR: True
+OCR confidence: 90.33
+
+Dear ballet skeptics,
+
+--------------------------------------------------------------------------------
+Region: r016
+Label: article_text | Raw label: plain text
+Confidence: 0.669
+Box: [545, 2726, 2535, 2826]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r016_article_text_conf_0p67.png
+Should OCR: True
+OCR confidence: 95.51
+
+nly to change your mind about the topic but to protect you from offending so many other dancers, such as myself. Your words, though si
+dismissive of the art and sport that us dancers put ourselves through every day.
+
+--------------------------------------------------------------------------------
+Region: r017
+Label: article_text | Raw label: plain text
+Confidence: 0.416
+Box: [545, 2869, 2533, 2970]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r017_article_text_conf_0p42.png
+Should OCR: True
+OCR confidence: 94.0
+
+ictionary, section 1.4, a sport is defined as any activity in which skill is required, physical exertion takes place, individuals or teams com
+activity is entertaining. Ballet involves not one, not two, but all of these.
+
+--------------------------------------------------------------------------------
+Region: r018
+Label: article_text | Raw label: plain text
+Confidence: 0.922
+Box: [115, 3015, 2602, 3165]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r018_article_text_conf_0p92.png
+Should OCR: True
+OCR confidence: 93.58
+
+This is not to say that dance is not an art as well - a good dancer is supposed to please and astonish the audience, and make everything look easy - possibly one of the
+hardest things one has to work on. Behind the smiling face of a graceful Odette or a fiery Kitri, there is a person who has worked so incredibly hard to achieve the level
+they are now.
+
+--------------------------------------------------------------------------------
+Region: r019
+Label: article_text | Raw label: plain text
+Confidence: 0.927
+Box: [117, 3206, 2605, 3403]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r019_article_text_conf_0p93.png
+Should OCR: True
+OCR confidence: 95.41
+
+But besides the fact, ballet requires constant physical exertion. You can’t just show up to class every day and expect to get better. Some dancers spend hours in the gym
+land the studio each day, perfecting their extremely physically demanding sport and art form. In a study conducted by InsuranceProviders.com, it was found that dance
+as ranked the most physically demanding job you could have - even above other sports. While ballet was ranked #1, athletes and sports competitors were ranked num
+ber #3, and choreographers were even ranked #9.
+
+--------------------------------------------------------------------------------
+Region: r020
+Label: article_text | Raw label: plain text
+Confidence: 0.874
+Box: [116, 3447, 2607, 3552]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r020_article_text_conf_0p87.png
+Should OCR: True
+OCR confidence: 95.12
+
+Ballet also requires skill. Of course, you can try ballet just for fun, but if you want to be a known artist who actually makes a decent paycheck, you have got to have your
+technique down. Clean technique is the base of a good dancer, and on top of that, you have to make it look like you are floating in the air, and that everything is easy.
+
+--------------------------------------------------------------------------------
+Region: r021
+Label: article_text | Raw label: plain text
+Confidence: 0.905
+Box: [118, 3592, 2606, 3743]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r021_article_text_conf_0p90.png
+Should OCR: True
+OCR confidence: 91.85
+
+d, if nothing else, many participate in extremely competitive ballet competitions as an individual. As a dancer who has competed in many ballet competitions before,
+I can assure you that it is extremely hard to place, yet alone take home the gold medal. Along with technique, you have to learn how to encapsulate your character and
+entertain your audience; the fourth and final part of Oxford’s definition.
+
+--------------------------------------------------------------------------------
+Region: r022
+Label: article_text | Raw label: plain text
+Confidence: 0.920
+Box: [115, 3786, 2611, 3936]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r022_article_text_conf_0p92.png
+Should OCR: True
+OCR confidence: 94.16
+
+ith all of this to say, if this does not yet prove that dance is a sport, there may be something wrong with you. But I strongly encourage you to attend a ballet perfor-
+mance or try a serious ballet class, whenever possible. I would like to see you try to pirouette. I would like to see you try to developé your leg to your ear. I would like to
+see you try to jump as high as Natalia Osipova. I would like to see you try.
+
+--------------------------------------------------------------------------------
+Region: r023
+Label: article_text | Raw label: plain text
+Confidence: 0.530
+Box: [122, 3985, 274, 4027]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r023_article_text_conf_0p53.png
+Should OCR: True
+OCR confidence: 95.0
+
+Sincerely,
+
+--------------------------------------------------------------------------------
+Region: r024
+Label: article_text | Raw label: plain text
+Confidence: 0.570
+Box: [122, 4032, 413, 4080]
+Crop: data/output_poc/run_20260611_181207/crops/page_007/page_007_r024_article_text_conf_0p57.png
+Should OCR: True
+OCR confidence: 70.5
+
+[Annelise Nordlund

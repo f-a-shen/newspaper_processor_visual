@@ -1,0 +1,8505 @@
+{
+  "page": {
+    "page_id": "issue_test_p002",
+    "issue_id": "issue_test",
+    "page_number": 2,
+    "source_path": "data/input/sample.pdf",
+    "source_type": "pdf",
+    "rendered_image_path": "data/output_poc/run_20260611_180246/rendered_pages/page_002.png",
+    "rendered_width": 2500,
+    "rendered_height": 3250,
+    "render_dpi": 250,
+    "rotation": 0,
+    "warnings": []
+  },
+  "detector_config": {
+    "detector_name": "doclayout_yolo",
+    "use_mock_detector": false,
+    "allow_mock_fallback": false,
+    "doclayout_model_path": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+    "doclayout_hf_repo": "juliozhao/DocLayout-YOLO-DocStructBench",
+    "device": "cpu",
+    "img_size": 1024,
+    "confidence_threshold": 0.2,
+    "min_box_area_px": 200,
+    "nms_iou_threshold": 0.85
+  },
+  "ocr_config": {
+    "ocr_enabled": true,
+    "ocr_engine": "tesseract",
+    "ocr_lang": "eng",
+    "ocr_skip_labels": [
+      "image",
+      "separator"
+    ],
+    "ocr_on_unknown": true
+  },
+  "regions": [
+    {
+      "region_id": "r001",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "abandon",
+      "mapped_label": "unknown",
+      "confidence": 0.8709084987640381,
+      "bbox_xyxy_pixels": [
+        209,
+        293,
+        344,
+        331
+      ],
+      "bbox_xyxy_normalized": [
+        0.0836,
+        0.090154,
+        0.1376,
+        0.101846
+      ],
+      "reading_order": 1,
+      "warnings": []
+    },
+    {
+      "region_id": "r002",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "abandon",
+      "mapped_label": "unknown",
+      "confidence": 0.8484439849853516,
+      "bbox_xyxy_pixels": [
+        1113,
+        295,
+        1352,
+        332
+      ],
+      "bbox_xyxy_normalized": [
+        0.4452,
+        0.090769,
+        0.5408,
+        0.102154
+      ],
+      "reading_order": 2,
+      "warnings": []
+    },
+    {
+      "region_id": "r003",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "abandon",
+      "mapped_label": "unknown",
+      "confidence": 0.8320091366767883,
+      "bbox_xyxy_pixels": [
+        1970,
+        298,
+        2257,
+        331
+      ],
+      "bbox_xyxy_normalized": [
+        0.788,
+        0.091692,
+        0.9028,
+        0.101846
+      ],
+      "reading_order": 3,
+      "warnings": []
+    },
+    {
+      "region_id": "r004",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "title",
+      "mapped_label": "headline",
+      "confidence": 0.41095176339149475,
+      "bbox_xyxy_pixels": [
+        1428,
+        393,
+        2145,
+        614
+      ],
+      "bbox_xyxy_normalized": [
+        0.5712,
+        0.120923,
+        0.858,
+        0.188923
+      ],
+      "reading_order": 4,
+      "warnings": []
+    },
+    {
+      "region_id": "r005",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "title",
+      "mapped_label": "headline",
+      "confidence": 0.7143595218658447,
+      "bbox_xyxy_pixels": [
+        223,
+        420,
+        947,
+        473
+      ],
+      "bbox_xyxy_normalized": [
+        0.0892,
+        0.129231,
+        0.3788,
+        0.145538
+      ],
+      "reading_order": 5,
+      "warnings": []
+    },
+    {
+      "region_id": "r006",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "title",
+      "mapped_label": "headline",
+      "confidence": 0.9211026430130005,
+      "bbox_xyxy_pixels": [
+        274,
+        531,
+        1110,
+        593
+      ],
+      "bbox_xyxy_normalized": [
+        0.1096,
+        0.163385,
+        0.444,
+        0.182462
+      ],
+      "reading_order": 6,
+      "warnings": []
+    },
+    {
+      "region_id": "r007",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9797298908233643,
+      "bbox_xyxy_pixels": [
+        211,
+        653,
+        1227,
+        1154
+      ],
+      "bbox_xyxy_normalized": [
+        0.0844,
+        0.200923,
+        0.4908,
+        0.355077
+      ],
+      "reading_order": 7,
+      "warnings": []
+    },
+    {
+      "region_id": "r008",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "title",
+      "mapped_label": "headline",
+      "confidence": 0.9177789688110352,
+      "bbox_xyxy_pixels": [
+        1345,
+        651,
+        2233,
+        713
+      ],
+      "bbox_xyxy_normalized": [
+        0.538,
+        0.200308,
+        0.8932,
+        0.219385
+      ],
+      "reading_order": 8,
+      "warnings": []
+    },
+    {
+      "region_id": "r009",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9792405366897583,
+      "bbox_xyxy_pixels": [
+        1305,
+        740,
+        2321,
+        989
+      ],
+      "bbox_xyxy_normalized": [
+        0.522,
+        0.227692,
+        0.9284,
+        0.304308
+      ],
+      "reading_order": 9,
+      "warnings": []
+    },
+    {
+      "region_id": "r010",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.977799117565155,
+      "bbox_xyxy_pixels": [
+        1304,
+        992,
+        2322,
+        1366
+      ],
+      "bbox_xyxy_normalized": [
+        0.5216,
+        0.305231,
+        0.9288,
+        0.420308
+      ],
+      "reading_order": 10,
+      "warnings": []
+    },
+    {
+      "region_id": "r011",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9788067936897278,
+      "bbox_xyxy_pixels": [
+        213,
+        1156,
+        1228,
+        1408
+      ],
+      "bbox_xyxy_normalized": [
+        0.0852,
+        0.355692,
+        0.4912,
+        0.433231
+      ],
+      "reading_order": 11,
+      "warnings": []
+    },
+    {
+      "region_id": "r012",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.861702024936676,
+      "bbox_xyxy_pixels": [
+        1303,
+        1370,
+        2321,
+        1452
+      ],
+      "bbox_xyxy_normalized": [
+        0.5212,
+        0.421538,
+        0.9284,
+        0.446769
+      ],
+      "reading_order": 12,
+      "warnings": []
+    },
+    {
+      "region_id": "r013",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9774693846702576,
+      "bbox_xyxy_pixels": [
+        213,
+        1410,
+        1228,
+        1661
+      ],
+      "bbox_xyxy_normalized": [
+        0.0852,
+        0.433846,
+        0.4912,
+        0.511077
+      ],
+      "reading_order": 13,
+      "warnings": []
+    },
+    {
+      "region_id": "r014",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9751204252243042,
+      "bbox_xyxy_pixels": [
+        1300,
+        1451,
+        2323,
+        2249
+      ],
+      "bbox_xyxy_normalized": [
+        0.52,
+        0.446462,
+        0.9292,
+        0.692
+      ],
+      "reading_order": 14,
+      "warnings": []
+    },
+    {
+      "region_id": "r015",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "title",
+      "mapped_label": "headline",
+      "confidence": 0.9170359969139099,
+      "bbox_xyxy_pixels": [
+        247,
+        1686,
+        1211,
+        1744
+      ],
+      "bbox_xyxy_normalized": [
+        0.0988,
+        0.518769,
+        0.4844,
+        0.536615
+      ],
+      "reading_order": 15,
+      "warnings": []
+    },
+    {
+      "region_id": "r016",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9766801595687866,
+      "bbox_xyxy_pixels": [
+        213,
+        1786,
+        1228,
+        2079
+      ],
+      "bbox_xyxy_normalized": [
+        0.0852,
+        0.549538,
+        0.4912,
+        0.639692
+      ],
+      "reading_order": 16,
+      "warnings": []
+    },
+    {
+      "region_id": "r017",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9763208031654358,
+      "bbox_xyxy_pixels": [
+        214,
+        2081,
+        1229,
+        2415
+      ],
+      "bbox_xyxy_normalized": [
+        0.0856,
+        0.640308,
+        0.4916,
+        0.743077
+      ],
+      "reading_order": 17,
+      "warnings": []
+    },
+    {
+      "region_id": "r018",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9772929549217224,
+      "bbox_xyxy_pixels": [
+        1303,
+        2250,
+        2322,
+        2587
+      ],
+      "bbox_xyxy_normalized": [
+        0.5212,
+        0.692308,
+        0.9288,
+        0.796
+      ],
+      "reading_order": 18,
+      "warnings": []
+    },
+    {
+      "region_id": "r019",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9782354831695557,
+      "bbox_xyxy_pixels": [
+        213,
+        2418,
+        1230,
+        2793
+      ],
+      "bbox_xyxy_normalized": [
+        0.0852,
+        0.744,
+        0.492,
+        0.859385
+      ],
+      "reading_order": 19,
+      "warnings": []
+    },
+    {
+      "region_id": "r020",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.8903557062149048,
+      "bbox_xyxy_pixels": [
+        2041,
+        2628,
+        2322,
+        2670
+      ],
+      "bbox_xyxy_normalized": [
+        0.8164,
+        0.808615,
+        0.9288,
+        0.821538
+      ],
+      "reading_order": 20,
+      "warnings": []
+    },
+    {
+      "region_id": "r021",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "title",
+      "mapped_label": "headline",
+      "confidence": 0.8889100551605225,
+      "bbox_xyxy_pixels": [
+        1504,
+        2721,
+        2115,
+        2781
+      ],
+      "bbox_xyxy_normalized": [
+        0.6016,
+        0.837231,
+        0.846,
+        0.855692
+      ],
+      "reading_order": 21,
+      "warnings": []
+    },
+    {
+      "region_id": "r022",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9345794916152954,
+      "bbox_xyxy_pixels": [
+        214,
+        2796,
+        1230,
+        2883
+      ],
+      "bbox_xyxy_normalized": [
+        0.0856,
+        0.860308,
+        0.492,
+        0.887077
+      ],
+      "reading_order": 22,
+      "warnings": []
+    },
+    {
+      "region_id": "r023",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9256839156150818,
+      "bbox_xyxy_pixels": [
+        1304,
+        2796,
+        2322,
+        2965
+      ],
+      "bbox_xyxy_normalized": [
+        0.5216,
+        0.860308,
+        0.9288,
+        0.912308
+      ],
+      "reading_order": 23,
+      "warnings": []
+    },
+    {
+      "region_id": "r024",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9444162249565125,
+      "bbox_xyxy_pixels": [
+        216,
+        2927,
+        1231,
+        3097
+      ],
+      "bbox_xyxy_normalized": [
+        0.0864,
+        0.900615,
+        0.4924,
+        0.952923
+      ],
+      "reading_order": 24,
+      "warnings": []
+    },
+    {
+      "region_id": "r025",
+      "page_id": "issue_test_p002",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.8604851365089417,
+      "bbox_xyxy_pixels": [
+        1305,
+        2968,
+        2322,
+        3092
+      ],
+      "bbox_xyxy_normalized": [
+        0.522,
+        0.913231,
+        0.9288,
+        0.951385
+      ],
+      "reading_order": 25,
+      "warnings": []
+    }
+  ],
+  "crops": [
+    {
+      "crop_id": "c_r001",
+      "region_id": "r001",
+      "page_id": "issue_test_p002",
+      "mapped_label": "unknown",
+      "original_bbox_xyxy_pixels": [
+        209,
+        293,
+        344,
+        331
+      ],
+      "padded_bbox_xyxy_pixels": [
+        197,
+        281,
+        356,
+        343
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        197,
+        281,
+        356,
+        343
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r001_unknown_conf_0p87.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r002",
+      "region_id": "r002",
+      "page_id": "issue_test_p002",
+      "mapped_label": "unknown",
+      "original_bbox_xyxy_pixels": [
+        1113,
+        295,
+        1352,
+        332
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1101,
+        283,
+        1364,
+        344
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1101,
+        283,
+        1364,
+        344
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r002_unknown_conf_0p85.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r003",
+      "region_id": "r003",
+      "page_id": "issue_test_p002",
+      "mapped_label": "unknown",
+      "original_bbox_xyxy_pixels": [
+        1970,
+        298,
+        2257,
+        331
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1958,
+        286,
+        2269,
+        343
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1958,
+        286,
+        2269,
+        343
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r003_unknown_conf_0p83.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r004",
+      "region_id": "r004",
+      "page_id": "issue_test_p002",
+      "mapped_label": "headline",
+      "original_bbox_xyxy_pixels": [
+        1428,
+        393,
+        2145,
+        614
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1418,
+        383,
+        2155,
+        624
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1418,
+        383,
+        2155,
+        624
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r004_headline_conf_0p41.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r005",
+      "region_id": "r005",
+      "page_id": "issue_test_p002",
+      "mapped_label": "headline",
+      "original_bbox_xyxy_pixels": [
+        223,
+        420,
+        947,
+        473
+      ],
+      "padded_bbox_xyxy_pixels": [
+        213,
+        410,
+        957,
+        483
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        213,
+        410,
+        957,
+        483
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r005_headline_conf_0p71.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r006",
+      "region_id": "r006",
+      "page_id": "issue_test_p002",
+      "mapped_label": "headline",
+      "original_bbox_xyxy_pixels": [
+        274,
+        531,
+        1110,
+        593
+      ],
+      "padded_bbox_xyxy_pixels": [
+        264,
+        521,
+        1120,
+        603
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        264,
+        521,
+        1120,
+        603
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r006_headline_conf_0p92.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r007",
+      "region_id": "r007",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        211,
+        653,
+        1227,
+        1154
+      ],
+      "padded_bbox_xyxy_pixels": [
+        197,
+        639,
+        1241,
+        1168
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        197,
+        639,
+        1241,
+        1168
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r007_article_text_conf_0p98.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r008",
+      "region_id": "r008",
+      "page_id": "issue_test_p002",
+      "mapped_label": "headline",
+      "original_bbox_xyxy_pixels": [
+        1345,
+        651,
+        2233,
+        713
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1335,
+        641,
+        2243,
+        723
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1335,
+        641,
+        2243,
+        723
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r008_headline_conf_0p92.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r009",
+      "region_id": "r009",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1305,
+        740,
+        2321,
+        989
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1291,
+        726,
+        2335,
+        1003
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1291,
+        726,
+        2335,
+        1003
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r009_article_text_conf_0p98.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r010",
+      "region_id": "r010",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1304,
+        992,
+        2322,
+        1366
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1290,
+        978,
+        2336,
+        1380
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1290,
+        978,
+        2336,
+        1380
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r010_article_text_conf_0p98.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r011",
+      "region_id": "r011",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        213,
+        1156,
+        1228,
+        1408
+      ],
+      "padded_bbox_xyxy_pixels": [
+        199,
+        1142,
+        1242,
+        1422
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        199,
+        1142,
+        1242,
+        1422
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r011_article_text_conf_0p98.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r012",
+      "region_id": "r012",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1303,
+        1370,
+        2321,
+        1452
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1289,
+        1356,
+        2335,
+        1466
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1289,
+        1356,
+        2335,
+        1466
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r012_article_text_conf_0p86.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r013",
+      "region_id": "r013",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        213,
+        1410,
+        1228,
+        1661
+      ],
+      "padded_bbox_xyxy_pixels": [
+        199,
+        1396,
+        1242,
+        1675
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        199,
+        1396,
+        1242,
+        1675
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r013_article_text_conf_0p98.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r014",
+      "region_id": "r014",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1300,
+        1451,
+        2323,
+        2249
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1286,
+        1437,
+        2337,
+        2263
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1286,
+        1437,
+        2337,
+        2263
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r014_article_text_conf_0p98.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r015",
+      "region_id": "r015",
+      "page_id": "issue_test_p002",
+      "mapped_label": "headline",
+      "original_bbox_xyxy_pixels": [
+        247,
+        1686,
+        1211,
+        1744
+      ],
+      "padded_bbox_xyxy_pixels": [
+        237,
+        1676,
+        1221,
+        1754
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        237,
+        1676,
+        1221,
+        1754
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r015_headline_conf_0p92.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r016",
+      "region_id": "r016",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        213,
+        1786,
+        1228,
+        2079
+      ],
+      "padded_bbox_xyxy_pixels": [
+        199,
+        1772,
+        1242,
+        2093
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        199,
+        1772,
+        1242,
+        2093
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r016_article_text_conf_0p98.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r017",
+      "region_id": "r017",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        214,
+        2081,
+        1229,
+        2415
+      ],
+      "padded_bbox_xyxy_pixels": [
+        200,
+        2067,
+        1243,
+        2429
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        200,
+        2067,
+        1243,
+        2429
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r017_article_text_conf_0p98.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r018",
+      "region_id": "r018",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1303,
+        2250,
+        2322,
+        2587
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1289,
+        2236,
+        2336,
+        2601
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1289,
+        2236,
+        2336,
+        2601
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r018_article_text_conf_0p98.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r019",
+      "region_id": "r019",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        213,
+        2418,
+        1230,
+        2793
+      ],
+      "padded_bbox_xyxy_pixels": [
+        199,
+        2404,
+        1244,
+        2807
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        199,
+        2404,
+        1244,
+        2807
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r019_article_text_conf_0p98.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r020",
+      "region_id": "r020",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        2041,
+        2628,
+        2322,
+        2670
+      ],
+      "padded_bbox_xyxy_pixels": [
+        2027,
+        2614,
+        2336,
+        2684
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        2027,
+        2614,
+        2336,
+        2684
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r020_article_text_conf_0p89.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r021",
+      "region_id": "r021",
+      "page_id": "issue_test_p002",
+      "mapped_label": "headline",
+      "original_bbox_xyxy_pixels": [
+        1504,
+        2721,
+        2115,
+        2781
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1494,
+        2711,
+        2125,
+        2791
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1494,
+        2711,
+        2125,
+        2791
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r021_headline_conf_0p89.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r022",
+      "region_id": "r022",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        214,
+        2796,
+        1230,
+        2883
+      ],
+      "padded_bbox_xyxy_pixels": [
+        200,
+        2782,
+        1244,
+        2897
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        200,
+        2782,
+        1244,
+        2897
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r022_article_text_conf_0p93.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r023",
+      "region_id": "r023",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1304,
+        2796,
+        2322,
+        2965
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1290,
+        2782,
+        2336,
+        2979
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1290,
+        2782,
+        2336,
+        2979
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r023_article_text_conf_0p93.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r024",
+      "region_id": "r024",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        216,
+        2927,
+        1231,
+        3097
+      ],
+      "padded_bbox_xyxy_pixels": [
+        202,
+        2913,
+        1245,
+        3111
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        202,
+        2913,
+        1245,
+        3111
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r024_article_text_conf_0p94.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r025",
+      "region_id": "r025",
+      "page_id": "issue_test_p002",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1305,
+        2968,
+        2322,
+        3092
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1291,
+        2954,
+        2336,
+        3106
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1291,
+        2954,
+        2336,
+        3106
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r025_article_text_conf_0p86.png",
+      "should_ocr": true,
+      "warnings": []
+    }
+  ],
+  "ocr_results": [
+    {
+      "crop_id": "c_r001",
+      "region_id": "r001",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Page 2\n",
+      "clean_text": "Page 2",
+      "mean_confidence": 89.0,
+      "word_boxes": [
+        {
+          "text": "Page",
+          "conf": 89.0,
+          "left": 19,
+          "top": 16,
+          "width": 80,
+          "height": 35
+        },
+        {
+          "text": "2",
+          "conf": 89.0,
+          "left": 124,
+          "top": 16,
+          "width": 17,
+          "height": 25
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r002",
+      "region_id": "r002",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "The ISSINFO\n",
+      "clean_text": "The ISSINFO",
+      "mean_confidence": 60.5,
+      "word_boxes": [
+        {
+          "text": "The",
+          "conf": 70.0,
+          "left": 16,
+          "top": 17,
+          "width": 60,
+          "height": 26
+        },
+        {
+          "text": "ISSINFO",
+          "conf": 51.0,
+          "left": 107,
+          "top": 18,
+          "width": 138,
+          "height": 25
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r003",
+      "region_id": "r003",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "December 1958\n",
+      "clean_text": "December 1958",
+      "mean_confidence": 91.0,
+      "word_boxes": [
+        {
+          "text": "December",
+          "conf": 96.0,
+          "left": 18,
+          "top": 15,
+          "width": 167,
+          "height": 25
+        },
+        {
+          "text": "1958",
+          "conf": 86.0,
+          "left": 217,
+          "top": 15,
+          "width": 74,
+          "height": 25
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r004",
+      "region_id": "r004",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "THE COMMUNTY SPEAKS\nIN THE\n\nFORUM\n",
+      "clean_text": "THE COMMUNTY SPEAKS\nIN THE\nFORUM",
+      "mean_confidence": 94.33,
+      "word_boxes": [
+        {
+          "text": "THE",
+          "conf": 92.0,
+          "left": 17,
+          "top": 26,
+          "width": 102,
+          "height": 40
+        },
+        {
+          "text": "COMMUNTY",
+          "conf": 91.0,
+          "left": 161,
+          "top": 24,
+          "width": 293,
+          "height": 41
+        },
+        {
+          "text": "SPEAKS",
+          "conf": 96.0,
+          "left": 507,
+          "top": 24,
+          "width": 208,
+          "height": 41
+        },
+        {
+          "text": "IN",
+          "conf": 96.0,
+          "left": 124,
+          "top": 89,
+          "width": 46,
+          "height": 40
+        },
+        {
+          "text": "THE",
+          "conf": 95.0,
+          "left": 197,
+          "top": 88,
+          "width": 107,
+          "height": 40
+        },
+        {
+          "text": "FORUM",
+          "conf": 96.0,
+          "left": 213,
+          "top": 155,
+          "width": 270,
+          "height": 64
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r005",
+      "region_id": "r005",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "FROM THE EDITOR'S DESK...\n",
+      "clean_text": "FROM THE EDITOR'S DESK...",
+      "mean_confidence": 93.75,
+      "word_boxes": [
+        {
+          "text": "FROM",
+          "conf": 96.0,
+          "left": 11,
+          "top": 22,
+          "width": 128,
+          "height": 31
+        },
+        {
+          "text": "THE",
+          "conf": 96.0,
+          "left": 183,
+          "top": 21,
+          "width": 86,
+          "height": 32
+        },
+        {
+          "text": "EDITOR'S",
+          "conf": 95.0,
+          "left": 308,
+          "top": 18,
+          "width": 212,
+          "height": 36
+        },
+        {
+          "text": "DESK...",
+          "conf": 88.0,
+          "left": 564,
+          "top": 20,
+          "width": 166,
+          "height": 33
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r006",
+      "region_id": "r006",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "—AN AREA OF FREEDOM WON\n",
+      "clean_text": "—AN AREA OF FREEDOM WON",
+      "mean_confidence": 94.2,
+      "word_boxes": [
+        {
+          "text": "—AN",
+          "conf": 88.0,
+          "left": 12,
+          "top": 21,
+          "width": 118,
+          "height": 43
+        },
+        {
+          "text": "AREA",
+          "conf": 96.0,
+          "left": 184,
+          "top": 21,
+          "width": 143,
+          "height": 41
+        },
+        {
+          "text": "OF",
+          "conf": 96.0,
+          "left": 356,
+          "top": 22,
+          "width": 65,
+          "height": 39
+        },
+        {
+          "text": "FREEDOM",
+          "conf": 96.0,
+          "left": 443,
+          "top": 21,
+          "width": 246,
+          "height": 40
+        },
+        {
+          "text": "WON",
+          "conf": 95.0,
+          "left": 725,
+          "top": 21,
+          "width": 112,
+          "height": 40
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r007",
+      "region_id": "r007",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "One year ago, the faculty made a concession\nof extra study time to members of the Senior\nclass by extending the time of “Sights out.\"\nThe study situation would be self-enforced and\nsubject to being taken away if it was not used\nin.a responsible manner. The ‘faculty's decision\nwas that each year this privilege could be earn=\ned by the Senior class, yet there was no inten=\ntion of permitting other classes to have this\nprivilege until they became Seniors. This de=\ncision was reversed two weeks ago when the fa=\nculty granted this same privilege to Juniors.\n",
+      "clean_text": "One year ago, the faculty made a concession\nof extra study time to members of the Senior\nclass by extending the time of “Sights out.\"\nThe study situation would be self-enforced and\nsubject to being taken away if it was not used\nin.a responsible manner. The ‘faculty's decision\nwas that each year this privilege could be earn=\ned by the Senior class, yet there was no inten=\ntion of permitting other classes to have this\nprivilege until they became Seniors. This de=\ncision was reversed two weeks ago when the fa=\nculty granted this same privilege to Juniors.",
+      "mean_confidence": 90.62,
+      "word_boxes": [
+        {
+          "text": "One",
+          "conf": 96.0,
+          "left": 125,
+          "top": 20,
+          "width": 61,
+          "height": 25
+        },
+        {
+          "text": "year",
+          "conf": 96.0,
+          "left": 211,
+          "top": 27,
+          "width": 77,
+          "height": 27
+        },
+        {
+          "text": "ago,",
+          "conf": 96.0,
+          "left": 316,
+          "top": 27,
+          "width": 75,
+          "height": 31
+        },
+        {
+          "text": "the",
+          "conf": 95.0,
+          "left": 423,
+          "top": 21,
+          "width": 55,
+          "height": 26
+        },
+        {
+          "text": "faculty",
+          "conf": 95.0,
+          "left": 508,
+          "top": 21,
+          "width": 137,
+          "height": 35
+        },
+        {
+          "text": "made",
+          "conf": 96.0,
+          "left": 669,
+          "top": 23,
+          "width": 82,
+          "height": 26
+        },
+        {
+          "text": "a",
+          "conf": 96.0,
+          "left": 778,
+          "top": 30,
+          "width": 15,
+          "height": 19
+        },
+        {
+          "text": "concession",
+          "conf": 95.0,
+          "left": 819,
+          "top": 22,
+          "width": 203,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 21,
+          "top": 62,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "extra",
+          "conf": 92.0,
+          "left": 86,
+          "top": 62,
+          "width": 99,
+          "height": 26
+        },
+        {
+          "text": "study",
+          "conf": 92.0,
+          "left": 232,
+          "top": 63,
+          "width": 99,
+          "height": 33
+        },
+        {
+          "text": "time",
+          "conf": 94.0,
+          "left": 360,
+          "top": 63,
+          "width": 77,
+          "height": 25
+        },
+        {
+          "text": "to",
+          "conf": 94.0,
+          "left": 486,
+          "top": 64,
+          "width": 35,
+          "height": 24
+        },
+        {
+          "text": "members",
+          "conf": 92.0,
+          "left": 565,
+          "top": 65,
+          "width": 145,
+          "height": 25
+        },
+        {
+          "text": "of",
+          "conf": 92.0,
+          "left": 755,
+          "top": 65,
+          "width": 37,
+          "height": 23
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 822,
+          "top": 66,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "Senior",
+          "conf": 96.0,
+          "left": 902,
+          "top": 65,
+          "width": 121,
+          "height": 25
+        },
+        {
+          "text": "class",
+          "conf": 92.0,
+          "left": 20,
+          "top": 103,
+          "width": 102,
+          "height": 27
+        },
+        {
+          "text": "by",
+          "conf": 94.0,
+          "left": 170,
+          "top": 105,
+          "width": 35,
+          "height": 33
+        },
+        {
+          "text": "extending",
+          "conf": 87.0,
+          "left": 232,
+          "top": 104,
+          "width": 182,
+          "height": 35
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 464,
+          "top": 106,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "time",
+          "conf": 95.0,
+          "left": 548,
+          "top": 105,
+          "width": 77,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 649,
+          "top": 106,
+          "width": 36,
+          "height": 26
+        },
+        {
+          "text": "“Sights",
+          "conf": 47.0,
+          "left": 735,
+          "top": 105,
+          "width": 142,
+          "height": 36
+        },
+        {
+          "text": "out.\"",
+          "conf": 74.0,
+          "left": 921,
+          "top": 107,
+          "width": 101,
+          "height": 27
+        },
+        {
+          "text": "The",
+          "conf": 96.0,
+          "left": 19,
+          "top": 144,
+          "width": 61,
+          "height": 27
+        },
+        {
+          "text": "study",
+          "conf": 96.0,
+          "left": 106,
+          "top": 147,
+          "width": 100,
+          "height": 33
+        },
+        {
+          "text": "situation",
+          "conf": 95.0,
+          "left": 232,
+          "top": 146,
+          "width": 182,
+          "height": 27
+        },
+        {
+          "text": "would",
+          "conf": 96.0,
+          "left": 439,
+          "top": 147,
+          "width": 101,
+          "height": 26
+        },
+        {
+          "text": "be",
+          "conf": 79.0,
+          "left": 568,
+          "top": 149,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "self-enforced",
+          "conf": 24.0,
+          "left": 650,
+          "top": 148,
+          "width": 267,
+          "height": 26
+        },
+        {
+          "text": "and",
+          "conf": 94.0,
+          "left": 965,
+          "top": 151,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "subject",
+          "conf": 96.0,
+          "left": 20,
+          "top": 186,
+          "width": 142,
+          "height": 36
+        },
+        {
+          "text": "to",
+          "conf": 95.0,
+          "left": 191,
+          "top": 188,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "being",
+          "conf": 91.0,
+          "left": 253,
+          "top": 187,
+          "width": 98,
+          "height": 36
+        },
+        {
+          "text": "taken",
+          "conf": 91.0,
+          "left": 401,
+          "top": 189,
+          "width": 96,
+          "height": 26
+        },
+        {
+          "text": "away",
+          "conf": 93.0,
+          "left": 526,
+          "top": 195,
+          "width": 77,
+          "height": 29
+        },
+        {
+          "text": "if",
+          "conf": 96.0,
+          "left": 655,
+          "top": 188,
+          "width": 30,
+          "height": 28
+        },
+        {
+          "text": "it",
+          "conf": 96.0,
+          "left": 718,
+          "top": 189,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "was",
+          "conf": 96.0,
+          "left": 775,
+          "top": 197,
+          "width": 60,
+          "height": 20
+        },
+        {
+          "text": "not",
+          "conf": 95.0,
+          "left": 861,
+          "top": 191,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "used",
+          "conf": 96.0,
+          "left": 944,
+          "top": 192,
+          "width": 77,
+          "height": 25
+        },
+        {
+          "text": "in.a",
+          "conf": 88.0,
+          "left": 26,
+          "top": 228,
+          "width": 74,
+          "height": 27
+        },
+        {
+          "text": "responsible",
+          "conf": 96.0,
+          "left": 126,
+          "top": 230,
+          "width": 226,
+          "height": 32
+        },
+        {
+          "text": "manner.",
+          "conf": 84.0,
+          "left": 375,
+          "top": 237,
+          "width": 140,
+          "height": 20
+        },
+        {
+          "text": "The",
+          "conf": 96.0,
+          "left": 565,
+          "top": 231,
+          "width": 60,
+          "height": 25
+        },
+        {
+          "text": "‘faculty's",
+          "conf": 0.0,
+          "left": 655,
+          "top": 232,
+          "width": 180,
+          "height": 33
+        },
+        {
+          "text": "decision",
+          "conf": 96.0,
+          "left": 861,
+          "top": 232,
+          "width": 161,
+          "height": 26
+        },
+        {
+          "text": "was",
+          "conf": 96.0,
+          "left": 19,
+          "top": 276,
+          "width": 61,
+          "height": 20
+        },
+        {
+          "text": "that",
+          "conf": 95.0,
+          "left": 108,
+          "top": 270,
+          "width": 75,
+          "height": 26
+        },
+        {
+          "text": "each",
+          "conf": 96.0,
+          "left": 210,
+          "top": 272,
+          "width": 78,
+          "height": 24
+        },
+        {
+          "text": "year",
+          "conf": 96.0,
+          "left": 316,
+          "top": 278,
+          "width": 77,
+          "height": 27
+        },
+        {
+          "text": "this",
+          "conf": 96.0,
+          "left": 423,
+          "top": 270,
+          "width": 76,
+          "height": 28
+        },
+        {
+          "text": "privilege",
+          "conf": 95.0,
+          "left": 525,
+          "top": 271,
+          "width": 184,
+          "height": 35
+        },
+        {
+          "text": "could",
+          "conf": 95.0,
+          "left": 734,
+          "top": 273,
+          "width": 100,
+          "height": 25
+        },
+        {
+          "text": "be",
+          "conf": 93.0,
+          "left": 862,
+          "top": 274,
+          "width": 36,
+          "height": 25
+        },
+        {
+          "text": "earn=",
+          "conf": 91.0,
+          "left": 923,
+          "top": 280,
+          "width": 102,
+          "height": 20
+        },
+        {
+          "text": "ed",
+          "conf": 94.0,
+          "left": 22,
+          "top": 314,
+          "width": 34,
+          "height": 22
+        },
+        {
+          "text": "by",
+          "conf": 94.0,
+          "left": 86,
+          "top": 313,
+          "width": 35,
+          "height": 32
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 149,
+          "top": 313,
+          "width": 57,
+          "height": 24
+        },
+        {
+          "text": "Senior",
+          "conf": 96.0,
+          "left": 230,
+          "top": 312,
+          "width": 121,
+          "height": 25
+        },
+        {
+          "text": "class,",
+          "conf": 96.0,
+          "left": 377,
+          "top": 313,
+          "width": 119,
+          "height": 32
+        },
+        {
+          "text": "yet",
+          "conf": 96.0,
+          "left": 546,
+          "top": 315,
+          "width": 56,
+          "height": 32
+        },
+        {
+          "text": "there",
+          "conf": 96.0,
+          "left": 632,
+          "top": 315,
+          "width": 98,
+          "height": 24
+        },
+        {
+          "text": "was",
+          "conf": 95.0,
+          "left": 754,
+          "top": 321,
+          "width": 60,
+          "height": 19
+        },
+        {
+          "text": "no",
+          "conf": 93.0,
+          "left": 840,
+          "top": 322,
+          "width": 37,
+          "height": 18
+        },
+        {
+          "text": "inten=",
+          "conf": 90.0,
+          "left": 907,
+          "top": 314,
+          "width": 116,
+          "height": 26
+        },
+        {
+          "text": "tion",
+          "conf": 96.0,
+          "left": 22,
+          "top": 351,
+          "width": 77,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 124,
+          "top": 353,
+          "width": 36,
+          "height": 25
+        },
+        {
+          "text": "permitting",
+          "conf": 95.0,
+          "left": 188,
+          "top": 352,
+          "width": 204,
+          "height": 36
+        },
+        {
+          "text": "other",
+          "conf": 95.0,
+          "left": 438,
+          "top": 354,
+          "width": 102,
+          "height": 26
+        },
+        {
+          "text": "classes",
+          "conf": 94.0,
+          "left": 566,
+          "top": 355,
+          "width": 142,
+          "height": 26
+        },
+        {
+          "text": "to",
+          "conf": 94.0,
+          "left": 758,
+          "top": 356,
+          "width": 34,
+          "height": 26
+        },
+        {
+          "text": "have",
+          "conf": 67.0,
+          "left": 818,
+          "top": 357,
+          "width": 80,
+          "height": 25
+        },
+        {
+          "text": "this",
+          "conf": 84.0,
+          "left": 946,
+          "top": 356,
+          "width": 76,
+          "height": 27
+        },
+        {
+          "text": "privilege",
+          "conf": 95.0,
+          "left": 20,
+          "top": 394,
+          "width": 185,
+          "height": 35
+        },
+        {
+          "text": "until",
+          "conf": 95.0,
+          "left": 251,
+          "top": 396,
+          "width": 94,
+          "height": 26
+        },
+        {
+          "text": "they",
+          "conf": 96.0,
+          "left": 378,
+          "top": 397,
+          "width": 78,
+          "height": 33
+        },
+        {
+          "text": "became",
+          "conf": 96.0,
+          "left": 483,
+          "top": 398,
+          "width": 121,
+          "height": 25
+        },
+        {
+          "text": "Seniors.",
+          "conf": 95.0,
+          "left": 648,
+          "top": 398,
+          "width": 161,
+          "height": 27
+        },
+        {
+          "text": "This",
+          "conf": 92.0,
+          "left": 858,
+          "top": 398,
+          "width": 81,
+          "height": 26
+        },
+        {
+          "text": "de=",
+          "conf": 82.0,
+          "left": 964,
+          "top": 400,
+          "width": 59,
+          "height": 24
+        },
+        {
+          "text": "cision",
+          "conf": 95.0,
+          "left": 20,
+          "top": 437,
+          "width": 121,
+          "height": 27
+        },
+        {
+          "text": "was",
+          "conf": 96.0,
+          "left": 166,
+          "top": 444,
+          "width": 60,
+          "height": 20
+        },
+        {
+          "text": "reversed",
+          "conf": 90.0,
+          "left": 251,
+          "top": 440,
+          "width": 162,
+          "height": 25
+        },
+        {
+          "text": "two",
+          "conf": 90.0,
+          "left": 463,
+          "top": 439,
+          "width": 57,
+          "height": 26
+        },
+        {
+          "text": "weeks",
+          "conf": 96.0,
+          "left": 544,
+          "top": 440,
+          "width": 102,
+          "height": 25
+        },
+        {
+          "text": "ago",
+          "conf": 96.0,
+          "left": 672,
+          "top": 447,
+          "width": 57,
+          "height": 26
+        },
+        {
+          "text": "when",
+          "conf": 72.0,
+          "left": 753,
+          "top": 441,
+          "width": 80,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 61.0,
+          "left": 884,
+          "top": 441,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "fa=",
+          "conf": 71.0,
+          "left": 968,
+          "top": 441,
+          "width": 56,
+          "height": 26
+        },
+        {
+          "text": "culty",
+          "conf": 96.0,
+          "left": 20,
+          "top": 479,
+          "width": 100,
+          "height": 34
+        },
+        {
+          "text": "granted",
+          "conf": 96.0,
+          "left": 147,
+          "top": 480,
+          "width": 140,
+          "height": 33
+        },
+        {
+          "text": "this",
+          "conf": 96.0,
+          "left": 317,
+          "top": 479,
+          "width": 77,
+          "height": 27
+        },
+        {
+          "text": "same",
+          "conf": 96.0,
+          "left": 420,
+          "top": 487,
+          "width": 78,
+          "height": 20
+        },
+        {
+          "text": "privilege",
+          "conf": 95.0,
+          "left": 524,
+          "top": 481,
+          "width": 185,
+          "height": 33
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 737,
+          "top": 482,
+          "width": 34,
+          "height": 25
+        },
+        {
+          "text": "Juniors.",
+          "conf": 95.0,
+          "left": 799,
+          "top": 480,
+          "width": 157,
+          "height": 29
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r008",
+      "region_id": "r008",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "ACTIONS AS BOLD AS WORDS\n",
+      "clean_text": "ACTIONS AS BOLD AS WORDS",
+      "mean_confidence": 95.2,
+      "word_boxes": [
+        {
+          "text": "ACTIONS",
+          "conf": 93.0,
+          "left": 15,
+          "top": 20,
+          "width": 232,
+          "height": 43
+        },
+        {
+          "text": "AS",
+          "conf": 96.0,
+          "left": 302,
+          "top": 19,
+          "width": 67,
+          "height": 43
+        },
+        {
+          "text": "BOLD",
+          "conf": 96.0,
+          "left": 412,
+          "top": 20,
+          "width": 144,
+          "height": 42
+        },
+        {
+          "text": "AS",
+          "conf": 95.0,
+          "left": 607,
+          "top": 18,
+          "width": 67,
+          "height": 44
+        },
+        {
+          "text": "WORDS",
+          "conf": 96.0,
+          "left": 705,
+          "top": 18,
+          "width": 182,
+          "height": 44
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r009",
+      "region_id": "r009",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "The ideal that government af Indian Springs\nshall be truly a partnership between adolescent\nand adult is a bold and imaginative concept, ac-—\ncepted wholeheartediy by all members of the com-\nmunity. The effort to attain the ideal is not\nnearly as bold as the concept itself.\n",
+      "clean_text": "The ideal that government af Indian Springs\nshall be truly a partnership between adolescent\nand adult is a bold and imaginative concept, ac-—\ncepted wholeheartediy by all members of the com-\nmunity. The effort to attain the ideal is not\nnearly as bold as the concept itself.",
+      "mean_confidence": 89.87,
+      "word_boxes": [
+        {
+          "text": "The",
+          "conf": 94.0,
+          "left": 119,
+          "top": 21,
+          "width": 62,
+          "height": 27
+        },
+        {
+          "text": "ideal",
+          "conf": 91.0,
+          "left": 211,
+          "top": 21,
+          "width": 91,
+          "height": 27
+        },
+        {
+          "text": "that",
+          "conf": 96.0,
+          "left": 335,
+          "top": 22,
+          "width": 76,
+          "height": 27
+        },
+        {
+          "text": "government",
+          "conf": 95.0,
+          "left": 438,
+          "top": 22,
+          "width": 204,
+          "height": 34
+        },
+        {
+          "text": "af",
+          "conf": 93.0,
+          "left": 670,
+          "top": 22,
+          "width": 35,
+          "height": 27
+        },
+        {
+          "text": "Indian",
+          "conf": 81.0,
+          "left": 738,
+          "top": 22,
+          "width": 114,
+          "height": 27
+        },
+        {
+          "text": "Springs",
+          "conf": 96.0,
+          "left": 878,
+          "top": 22,
+          "width": 144,
+          "height": 35
+        },
+        {
+          "text": "shall",
+          "conf": 71.0,
+          "left": 19,
+          "top": 64,
+          "width": 93,
+          "height": 25
+        },
+        {
+          "text": "be",
+          "conf": 95.0,
+          "left": 145,
+          "top": 66,
+          "width": 35,
+          "height": 23
+        },
+        {
+          "text": "truly",
+          "conf": 95.0,
+          "left": 208,
+          "top": 64,
+          "width": 99,
+          "height": 34
+        },
+        {
+          "text": "a",
+          "conf": 95.0,
+          "left": 334,
+          "top": 73,
+          "width": 15,
+          "height": 17
+        },
+        {
+          "text": "partnership",
+          "conf": 91.0,
+          "left": 375,
+          "top": 63,
+          "width": 225,
+          "height": 35
+        },
+        {
+          "text": "between",
+          "conf": 91.0,
+          "left": 650,
+          "top": 65,
+          "width": 139,
+          "height": 25
+        },
+        {
+          "text": "adolescent",
+          "conf": 96.0,
+          "left": 817,
+          "top": 65,
+          "width": 203,
+          "height": 26
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 19,
+          "top": 106,
+          "width": 56,
+          "height": 26
+        },
+        {
+          "text": "adult",
+          "conf": 95.0,
+          "left": 102,
+          "top": 106,
+          "width": 97,
+          "height": 26
+        },
+        {
+          "text": "is",
+          "conf": 96.0,
+          "left": 232,
+          "top": 105,
+          "width": 32,
+          "height": 27
+        },
+        {
+          "text": "a",
+          "conf": 95.0,
+          "left": 291,
+          "top": 114,
+          "width": 16,
+          "height": 19
+        },
+        {
+          "text": "bold",
+          "conf": 95.0,
+          "left": 334,
+          "top": 105,
+          "width": 77,
+          "height": 26
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 438,
+          "top": 108,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "imaginative",
+          "conf": 96.0,
+          "left": 526,
+          "top": 105,
+          "width": 222,
+          "height": 35
+        },
+        {
+          "text": "concept,",
+          "conf": 93.0,
+          "left": 774,
+          "top": 107,
+          "width": 160,
+          "height": 34
+        },
+        {
+          "text": "ac-—",
+          "conf": 44.0,
+          "left": 964,
+          "top": 114,
+          "width": 59,
+          "height": 19
+        },
+        {
+          "text": "cepted",
+          "conf": 93.0,
+          "left": 17,
+          "top": 148,
+          "width": 120,
+          "height": 32
+        },
+        {
+          "text": "wholeheartediy",
+          "conf": 90.0,
+          "left": 162,
+          "top": 147,
+          "width": 292,
+          "height": 34
+        },
+        {
+          "text": "by",
+          "conf": 96.0,
+          "left": 481,
+          "top": 149,
+          "width": 35,
+          "height": 32
+        },
+        {
+          "text": "all",
+          "conf": 49.0,
+          "left": 544,
+          "top": 148,
+          "width": 51,
+          "height": 26
+        },
+        {
+          "text": "members",
+          "conf": 96.0,
+          "left": 625,
+          "top": 149,
+          "width": 145,
+          "height": 24
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 794,
+          "top": 149,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "the",
+          "conf": 93.0,
+          "left": 861,
+          "top": 149,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "com-",
+          "conf": 87.0,
+          "left": 942,
+          "top": 155,
+          "width": 81,
+          "height": 18
+        },
+        {
+          "text": "munity.",
+          "conf": 84.0,
+          "left": 15,
+          "top": 187,
+          "width": 140,
+          "height": 35
+        },
+        {
+          "text": "The",
+          "conf": 94.0,
+          "left": 204,
+          "top": 188,
+          "width": 61,
+          "height": 26
+        },
+        {
+          "text": "effort",
+          "conf": 91.0,
+          "left": 291,
+          "top": 189,
+          "width": 119,
+          "height": 25
+        },
+        {
+          "text": "to",
+          "conf": 91.0,
+          "left": 461,
+          "top": 189,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "attain",
+          "conf": 73.0,
+          "left": 522,
+          "top": 187,
+          "width": 120,
+          "height": 28
+        },
+        {
+          "text": "the",
+          "conf": 81.0,
+          "left": 693,
+          "top": 189,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "ideal",
+          "conf": 93.0,
+          "left": 779,
+          "top": 188,
+          "width": 89,
+          "height": 27
+        },
+        {
+          "text": "is",
+          "conf": 94.0,
+          "left": 905,
+          "top": 188,
+          "width": 33,
+          "height": 27
+        },
+        {
+          "text": "not",
+          "conf": 96.0,
+          "left": 964,
+          "top": 189,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "nearly",
+          "conf": 95.0,
+          "left": 18,
+          "top": 229,
+          "width": 120,
+          "height": 33
+        },
+        {
+          "text": "as",
+          "conf": 95.0,
+          "left": 164,
+          "top": 237,
+          "width": 37,
+          "height": 18
+        },
+        {
+          "text": "bold",
+          "conf": 75.0,
+          "left": 228,
+          "top": 229,
+          "width": 78,
+          "height": 26
+        },
+        {
+          "text": "as",
+          "conf": 96.0,
+          "left": 334,
+          "top": 238,
+          "width": 36,
+          "height": 18
+        },
+        {
+          "text": "the",
+          "conf": 95.0,
+          "left": 398,
+          "top": 231,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "concept",
+          "conf": 95.0,
+          "left": 479,
+          "top": 231,
+          "width": 142,
+          "height": 32
+        },
+        {
+          "text": "itself.",
+          "conf": 90.0,
+          "left": 653,
+          "top": 230,
+          "width": 133,
+          "height": 27
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r010",
+      "region_id": "r010",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "oF I BE\n\nIt is certainly true that our governmental\nsystem as it now exists is an outcome of exper-—\njence in a continuing effort to widen’ the area\nof common agreement among us. It represents an\nattainment of checks and balances necessary for\neffective operation of democratic government.\nYet there is evidence that if is making increas-\ningly difficult cooperative endeavor of adoles=\ncent and adult citizens of the community.\n",
+      "clean_text": "oF I BE\nIt is certainly true that our governmental\nsystem as it now exists is an outcome of exper-—\njence in a continuing effort to widen’ the area\nof common agreement among us. It represents an\nattainment of checks and balances necessary for\neffective operation of democratic government.\nYet there is evidence that if is making increas-\ningly difficult cooperative endeavor of adoles=\ncent and adult citizens of the community.",
+      "mean_confidence": 84.37,
+      "word_boxes": [
+        {
+          "text": "oF",
+          "conf": 11.0,
+          "left": 109,
+          "top": 0,
+          "width": 24,
+          "height": 10
+        },
+        {
+          "text": "I",
+          "conf": 0.0,
+          "left": 230,
+          "top": 0,
+          "width": 76,
+          "height": 3
+        },
+        {
+          "text": "BE",
+          "conf": 35.0,
+          "left": 586,
+          "top": 0,
+          "width": 201,
+          "height": 11
+        },
+        {
+          "text": "It",
+          "conf": 52.0,
+          "left": 130,
+          "top": 19,
+          "width": 29,
+          "height": 26
+        },
+        {
+          "text": "is",
+          "conf": 94.0,
+          "left": 191,
+          "top": 18,
+          "width": 34,
+          "height": 27
+        },
+        {
+          "text": "certainly",
+          "conf": 95.0,
+          "left": 249,
+          "top": 19,
+          "width": 185,
+          "height": 35
+        },
+        {
+          "text": "true",
+          "conf": 86.0,
+          "left": 463,
+          "top": 20,
+          "width": 77,
+          "height": 25
+        },
+        {
+          "text": "that",
+          "conf": 86.0,
+          "left": 589,
+          "top": 20,
+          "width": 74,
+          "height": 26
+        },
+        {
+          "text": "our",
+          "conf": 96.0,
+          "left": 690,
+          "top": 26,
+          "width": 59,
+          "height": 19
+        },
+        {
+          "text": "governmental",
+          "conf": 63.0,
+          "left": 777,
+          "top": 20,
+          "width": 241,
+          "height": 33
+        },
+        {
+          "text": "system",
+          "conf": 96.0,
+          "left": 20,
+          "top": 63,
+          "width": 122,
+          "height": 31
+        },
+        {
+          "text": "as",
+          "conf": 96.0,
+          "left": 167,
+          "top": 69,
+          "width": 37,
+          "height": 18
+        },
+        {
+          "text": "it",
+          "conf": 94.0,
+          "left": 233,
+          "top": 61,
+          "width": 32,
+          "height": 26
+        },
+        {
+          "text": "now",
+          "conf": 96.0,
+          "left": 292,
+          "top": 68,
+          "width": 60,
+          "height": 19
+        },
+        {
+          "text": "exists",
+          "conf": 93.0,
+          "left": 377,
+          "top": 61,
+          "width": 121,
+          "height": 27
+        },
+        {
+          "text": "is",
+          "conf": 67.0,
+          "left": 549,
+          "top": 61,
+          "width": 33,
+          "height": 27
+        },
+        {
+          "text": "an",
+          "conf": 95.0,
+          "left": 608,
+          "top": 69,
+          "width": 36,
+          "height": 19
+        },
+        {
+          "text": "outcome",
+          "conf": 93.0,
+          "left": 670,
+          "top": 63,
+          "width": 143,
+          "height": 24
+        },
+        {
+          "text": "of",
+          "conf": 93.0,
+          "left": 838,
+          "top": 63,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "exper-—",
+          "conf": 39.0,
+          "left": 903,
+          "top": 69,
+          "width": 122,
+          "height": 27
+        },
+        {
+          "text": "jence",
+          "conf": 16.0,
+          "left": 24,
+          "top": 102,
+          "width": 96,
+          "height": 27
+        },
+        {
+          "text": "in",
+          "conf": 93.0,
+          "left": 150,
+          "top": 102,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "a",
+          "conf": 93.0,
+          "left": 209,
+          "top": 112,
+          "width": 15,
+          "height": 18
+        },
+        {
+          "text": "continuing",
+          "conf": 78.0,
+          "left": 250,
+          "top": 103,
+          "width": 205,
+          "height": 34
+        },
+        {
+          "text": "effort",
+          "conf": 94.0,
+          "left": 482,
+          "top": 104,
+          "width": 118,
+          "height": 26
+        },
+        {
+          "text": "to",
+          "conf": 94.0,
+          "left": 652,
+          "top": 104,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "widen’",
+          "conf": 42.0,
+          "left": 711,
+          "top": 103,
+          "width": 101,
+          "height": 26
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 863,
+          "top": 104,
+          "width": 56,
+          "height": 26
+        },
+        {
+          "text": "area",
+          "conf": 96.0,
+          "left": 945,
+          "top": 110,
+          "width": 78,
+          "height": 21
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 18,
+          "top": 145,
+          "width": 36,
+          "height": 25
+        },
+        {
+          "text": "common",
+          "conf": 95.0,
+          "left": 81,
+          "top": 152,
+          "width": 121,
+          "height": 18
+        },
+        {
+          "text": "agreement",
+          "conf": 95.0,
+          "left": 230,
+          "top": 147,
+          "width": 182,
+          "height": 32
+        },
+        {
+          "text": "among",
+          "conf": 96.0,
+          "left": 440,
+          "top": 152,
+          "width": 99,
+          "height": 27
+        },
+        {
+          "text": "us.",
+          "conf": 94.0,
+          "left": 566,
+          "top": 153,
+          "width": 53,
+          "height": 20
+        },
+        {
+          "text": "It",
+          "conf": 33.0,
+          "left": 697,
+          "top": 146,
+          "width": 30,
+          "height": 25
+        },
+        {
+          "text": "represents",
+          "conf": 96.0,
+          "left": 754,
+          "top": 146,
+          "width": 207,
+          "height": 33
+        },
+        {
+          "text": "an",
+          "conf": 96.0,
+          "left": 988,
+          "top": 153,
+          "width": 35,
+          "height": 19
+        },
+        {
+          "text": "attainment",
+          "conf": 94.0,
+          "left": 20,
+          "top": 186,
+          "width": 202,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 248,
+          "top": 187,
+          "width": 37,
+          "height": 26
+        },
+        {
+          "text": "checks",
+          "conf": 96.0,
+          "left": 313,
+          "top": 188,
+          "width": 122,
+          "height": 25
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 461,
+          "top": 188,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "balances",
+          "conf": 95.0,
+          "left": 545,
+          "top": 186,
+          "width": 163,
+          "height": 28
+        },
+        {
+          "text": "necessary",
+          "conf": 90.0,
+          "left": 754,
+          "top": 193,
+          "width": 185,
+          "height": 28
+        },
+        {
+          "text": "for",
+          "conf": 96.0,
+          "left": 967,
+          "top": 188,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "effective",
+          "conf": 95.0,
+          "left": 20,
+          "top": 228,
+          "width": 184,
+          "height": 27
+        },
+        {
+          "text": "operation",
+          "conf": 96.0,
+          "left": 228,
+          "top": 229,
+          "width": 184,
+          "height": 34
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 459,
+          "top": 230,
+          "width": 36,
+          "height": 25
+        },
+        {
+          "text": "democratic",
+          "conf": 93.0,
+          "left": 544,
+          "top": 229,
+          "width": 206,
+          "height": 27
+        },
+        {
+          "text": "government.",
+          "conf": 75.0,
+          "left": 798,
+          "top": 230,
+          "width": 221,
+          "height": 33
+        },
+        {
+          "text": "Yet",
+          "conf": 96.0,
+          "left": 18,
+          "top": 270,
+          "width": 58,
+          "height": 26
+        },
+        {
+          "text": "there",
+          "conf": 96.0,
+          "left": 106,
+          "top": 271,
+          "width": 98,
+          "height": 25
+        },
+        {
+          "text": "is",
+          "conf": 92.0,
+          "left": 233,
+          "top": 270,
+          "width": 34,
+          "height": 26
+        },
+        {
+          "text": "evidence",
+          "conf": 96.0,
+          "left": 293,
+          "top": 270,
+          "width": 163,
+          "height": 26
+        },
+        {
+          "text": "that",
+          "conf": 94.0,
+          "left": 484,
+          "top": 271,
+          "width": 74,
+          "height": 25
+        },
+        {
+          "text": "if",
+          "conf": 95.0,
+          "left": 591,
+          "top": 270,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "is",
+          "conf": 93.0,
+          "left": 654,
+          "top": 270,
+          "width": 33,
+          "height": 27
+        },
+        {
+          "text": "making",
+          "conf": 93.0,
+          "left": 711,
+          "top": 270,
+          "width": 123,
+          "height": 35
+        },
+        {
+          "text": "increas-",
+          "conf": 51.0,
+          "left": 865,
+          "top": 270,
+          "width": 159,
+          "height": 27
+        },
+        {
+          "text": "ingly",
+          "conf": 96.0,
+          "left": 24,
+          "top": 313,
+          "width": 96,
+          "height": 34
+        },
+        {
+          "text": "difficult",
+          "conf": 80.0,
+          "left": 145,
+          "top": 313,
+          "width": 183,
+          "height": 26
+        },
+        {
+          "text": "cooperative",
+          "conf": 95.0,
+          "left": 376,
+          "top": 313,
+          "width": 226,
+          "height": 34
+        },
+        {
+          "text": "endeavor",
+          "conf": 95.0,
+          "left": 629,
+          "top": 315,
+          "width": 163,
+          "height": 24
+        },
+        {
+          "text": "of",
+          "conf": 93.0,
+          "left": 817,
+          "top": 314,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "adoles=",
+          "conf": 62.0,
+          "left": 881,
+          "top": 313,
+          "width": 145,
+          "height": 26
+        },
+        {
+          "text": "cent",
+          "conf": 95.0,
+          "left": 18,
+          "top": 355,
+          "width": 79,
+          "height": 26
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 125,
+          "top": 356,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "adult",
+          "conf": 92.0,
+          "left": 209,
+          "top": 355,
+          "width": 97,
+          "height": 27
+        },
+        {
+          "text": "citizens",
+          "conf": 94.0,
+          "left": 334,
+          "top": 354,
+          "width": 164,
+          "height": 28
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 522,
+          "top": 356,
+          "width": 36,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 588,
+          "top": 355,
+          "width": 57,
+          "height": 26
+        },
+        {
+          "text": "community.",
+          "conf": 95.0,
+          "left": 670,
+          "top": 354,
+          "width": 202,
+          "height": 35
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r011",
+      "region_id": "r011",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "‘This \"token, of trust” vested in the Juniors\nreflects an assurance of a living value set\nforth in our Constitution--namely, that the fa=\nculty's policy is to give the largest measure of\nfreedom to students commensurate with the\nsponsibility which they show.\n\noe\n\nre=-\n",
+      "clean_text": "‘This \"token, of trust” vested in the Juniors\nreflects an assurance of a living value set\nforth in our Constitution--namely, that the fa=\nculty's policy is to give the largest measure of\nfreedom to students commensurate with the\nsponsibility which they show.\noe\nre=-",
+      "mean_confidence": 83.82,
+      "word_boxes": [
+        {
+          "text": "‘This",
+          "conf": 68.0,
+          "left": 104,
+          "top": 0,
+          "width": 100,
+          "height": 45
+        },
+        {
+          "text": "\"token,",
+          "conf": 37.0,
+          "left": 230,
+          "top": 0,
+          "width": 134,
+          "height": 45
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 375,
+          "top": 0,
+          "width": 35,
+          "height": 44
+        },
+        {
+          "text": "trust”",
+          "conf": 0.0,
+          "left": 441,
+          "top": 0,
+          "width": 132,
+          "height": 46
+        },
+        {
+          "text": "vested",
+          "conf": 95.0,
+          "left": 585,
+          "top": 0,
+          "width": 121,
+          "height": 46
+        },
+        {
+          "text": "in",
+          "conf": 95.0,
+          "left": 738,
+          "top": 19,
+          "width": 30,
+          "height": 27
+        },
+        {
+          "text": "the",
+          "conf": 95.0,
+          "left": 798,
+          "top": 21,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "Juniors",
+          "conf": 96.0,
+          "left": 882,
+          "top": 20,
+          "width": 140,
+          "height": 27
+        },
+        {
+          "text": "reflects",
+          "conf": 83.0,
+          "left": 19,
+          "top": 60,
+          "width": 163,
+          "height": 26
+        },
+        {
+          "text": "an",
+          "conf": 83.0,
+          "left": 229,
+          "top": 68,
+          "width": 36,
+          "height": 19
+        },
+        {
+          "text": "assurance",
+          "conf": 92.0,
+          "left": 313,
+          "top": 68,
+          "width": 184,
+          "height": 20
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 542,
+          "top": 63,
+          "width": 37,
+          "height": 25
+        },
+        {
+          "text": "a",
+          "conf": 87.0,
+          "left": 608,
+          "top": 71,
+          "width": 15,
+          "height": 18
+        },
+        {
+          "text": "living",
+          "conf": 87.0,
+          "left": 676,
+          "top": 62,
+          "width": 114,
+          "height": 34
+        },
+        {
+          "text": "value",
+          "conf": 94.0,
+          "left": 837,
+          "top": 63,
+          "width": 101,
+          "height": 27
+        },
+        {
+          "text": "set",
+          "conf": 96.0,
+          "left": 963,
+          "top": 64,
+          "width": 57,
+          "height": 26
+        },
+        {
+          "text": "forth",
+          "conf": 96.0,
+          "left": 23,
+          "top": 102,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "text": "in",
+          "conf": 93.0,
+          "left": 149,
+          "top": 102,
+          "width": 32,
+          "height": 26
+        },
+        {
+          "text": "our",
+          "conf": 93.0,
+          "left": 207,
+          "top": 109,
+          "width": 59,
+          "height": 19
+        },
+        {
+          "text": "Constitution--namely,",
+          "conf": 53.0,
+          "left": 290,
+          "top": 102,
+          "width": 436,
+          "height": 36
+        },
+        {
+          "text": "that",
+          "conf": 95.0,
+          "left": 777,
+          "top": 105,
+          "width": 75,
+          "height": 26
+        },
+        {
+          "text": "the",
+          "conf": 93.0,
+          "left": 882,
+          "top": 106,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "fa=",
+          "conf": 85.0,
+          "left": 967,
+          "top": 105,
+          "width": 56,
+          "height": 27
+        },
+        {
+          "text": "culty's",
+          "conf": 68.0,
+          "left": 19,
+          "top": 145,
+          "width": 142,
+          "height": 34
+        },
+        {
+          "text": "policy",
+          "conf": 96.0,
+          "left": 187,
+          "top": 145,
+          "width": 121,
+          "height": 34
+        },
+        {
+          "text": "is",
+          "conf": 96.0,
+          "left": 339,
+          "top": 145,
+          "width": 33,
+          "height": 27
+        },
+        {
+          "text": "to",
+          "conf": 95.0,
+          "left": 399,
+          "top": 146,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "give",
+          "conf": 95.0,
+          "left": 460,
+          "top": 146,
+          "width": 79,
+          "height": 33
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 567,
+          "top": 147,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "largest",
+          "conf": 96.0,
+          "left": 656,
+          "top": 147,
+          "width": 134,
+          "height": 33
+        },
+        {
+          "text": "measure",
+          "conf": 96.0,
+          "left": 815,
+          "top": 154,
+          "width": 144,
+          "height": 20
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 983,
+          "top": 149,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "freedom",
+          "conf": 95.0,
+          "left": 23,
+          "top": 187,
+          "width": 139,
+          "height": 26
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 189,
+          "top": 187,
+          "width": 35,
+          "height": 26
+        },
+        {
+          "text": "students",
+          "conf": 95.0,
+          "left": 250,
+          "top": 188,
+          "width": 164,
+          "height": 26
+        },
+        {
+          "text": "commensurate",
+          "conf": 95.0,
+          "left": 459,
+          "top": 189,
+          "width": 250,
+          "height": 26
+        },
+        {
+          "text": "with",
+          "conf": 94.0,
+          "left": 752,
+          "top": 188,
+          "width": 80,
+          "height": 26
+        },
+        {
+          "text": "the",
+          "conf": 89.0,
+          "left": 862,
+          "top": 190,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "sponsibility",
+          "conf": 92.0,
+          "left": 20,
+          "top": 229,
+          "width": 255,
+          "height": 51
+        },
+        {
+          "text": "which",
+          "conf": 71.0,
+          "left": 278,
+          "top": 230,
+          "width": 124,
+          "height": 50
+        },
+        {
+          "text": "they",
+          "conf": 53.0,
+          "left": 403,
+          "top": 231,
+          "width": 110,
+          "height": 49
+        },
+        {
+          "text": "show.",
+          "conf": 95.0,
+          "left": 524,
+          "top": 233,
+          "width": 95,
+          "height": 47
+        },
+        {
+          "text": "oe",
+          "conf": 21.0,
+          "left": 122,
+          "top": 271,
+          "width": 35,
+          "height": 9
+        },
+        {
+          "text": "re=-",
+          "conf": 50.0,
+          "left": 963,
+          "top": 196,
+          "width": 60,
+          "height": 19
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r012",
+      "region_id": "r012",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Is it possible that we need a new point of\nview for implementing our ideal of government?\n",
+      "clean_text": "Is it possible that we need a new point of\nview for implementing our ideal of government?",
+      "mean_confidence": 94.18,
+      "word_boxes": [
+        {
+          "text": "Is",
+          "conf": 83.0,
+          "left": 130,
+          "top": 19,
+          "width": 32,
+          "height": 26
+        },
+        {
+          "text": "it",
+          "conf": 94.0,
+          "left": 191,
+          "top": 19,
+          "width": 32,
+          "height": 26
+        },
+        {
+          "text": "possible",
+          "conf": 94.0,
+          "left": 251,
+          "top": 19,
+          "width": 164,
+          "height": 34
+        },
+        {
+          "text": "that",
+          "conf": 94.0,
+          "left": 463,
+          "top": 20,
+          "width": 75,
+          "height": 26
+        },
+        {
+          "text": "we",
+          "conf": 96.0,
+          "left": 564,
+          "top": 26,
+          "width": 40,
+          "height": 19
+        },
+        {
+          "text": "need",
+          "conf": 96.0,
+          "left": 630,
+          "top": 21,
+          "width": 78,
+          "height": 24
+        },
+        {
+          "text": "a",
+          "conf": 95.0,
+          "left": 735,
+          "top": 27,
+          "width": 16,
+          "height": 18
+        },
+        {
+          "text": "new",
+          "conf": 95.0,
+          "left": 776,
+          "top": 25,
+          "width": 62,
+          "height": 20
+        },
+        {
+          "text": "point",
+          "conf": 95.0,
+          "left": 861,
+          "top": 18,
+          "width": 99,
+          "height": 34
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 986,
+          "top": 20,
+          "width": 38,
+          "height": 25
+        },
+        {
+          "text": "view",
+          "conf": 94.0,
+          "left": 19,
+          "top": 60,
+          "width": 82,
+          "height": 26
+        },
+        {
+          "text": "for",
+          "conf": 94.0,
+          "left": 128,
+          "top": 61,
+          "width": 56,
+          "height": 34
+        },
+        {
+          "text": "implementing",
+          "conf": 95.0,
+          "left": 213,
+          "top": 60,
+          "width": 244,
+          "height": 35
+        },
+        {
+          "text": "our",
+          "conf": 95.0,
+          "left": 502,
+          "top": 68,
+          "width": 59,
+          "height": 19
+        },
+        {
+          "text": "ideal",
+          "conf": 93.0,
+          "left": 592,
+          "top": 60,
+          "width": 91,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 712,
+          "top": 61,
+          "width": 38,
+          "height": 25
+        },
+        {
+          "text": "government?",
+          "conf": 96.0,
+          "left": 778,
+          "top": 60,
+          "width": 226,
+          "height": 35
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r013",
+      "region_id": "r013",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Whatever may be written on paper, or spoken\nin words, has little significance beside our ac-\ntions, for it is our actions which give meaning\nto our words. It is not its words, but the\nfaith that a faculty places in its students\nwhich we hold and prize?\n",
+      "clean_text": "Whatever may be written on paper, or spoken\nin words, has little significance beside our ac-\ntions, for it is our actions which give meaning\nto our words. It is not its words, but the\nfaith that a faculty places in its students\nwhich we hold and prize?",
+      "mean_confidence": 91.25,
+      "word_boxes": [
+        {
+          "text": "Whatever",
+          "conf": 96.0,
+          "left": 122,
+          "top": 17,
+          "width": 165,
+          "height": 27
+        },
+        {
+          "text": "may",
+          "conf": 96.0,
+          "left": 311,
+          "top": 24,
+          "width": 59,
+          "height": 28
+        },
+        {
+          "text": "be",
+          "conf": 96.0,
+          "left": 398,
+          "top": 19,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "written",
+          "conf": 95.0,
+          "left": 457,
+          "top": 17,
+          "width": 144,
+          "height": 27
+        },
+        {
+          "text": "on",
+          "conf": 96.0,
+          "left": 627,
+          "top": 25,
+          "width": 37,
+          "height": 19
+        },
+        {
+          "text": "paper,",
+          "conf": 96.0,
+          "left": 692,
+          "top": 26,
+          "width": 118,
+          "height": 27
+        },
+        {
+          "text": "or",
+          "conf": 96.0,
+          "left": 837,
+          "top": 26,
+          "width": 38,
+          "height": 19
+        },
+        {
+          "text": "spoken",
+          "conf": 96.0,
+          "left": 902,
+          "top": 20,
+          "width": 118,
+          "height": 33
+        },
+        {
+          "text": "in",
+          "conf": 96.0,
+          "left": 23,
+          "top": 58,
+          "width": 31,
+          "height": 26
+        },
+        {
+          "text": "words,",
+          "conf": 95.0,
+          "left": 79,
+          "top": 61,
+          "width": 121,
+          "height": 30
+        },
+        {
+          "text": "has",
+          "conf": 96.0,
+          "left": 229,
+          "top": 60,
+          "width": 59,
+          "height": 26
+        },
+        {
+          "text": "little",
+          "conf": 96.0,
+          "left": 319,
+          "top": 59,
+          "width": 116,
+          "height": 26
+        },
+        {
+          "text": "significance",
+          "conf": 96.0,
+          "left": 461,
+          "top": 59,
+          "width": 248,
+          "height": 35
+        },
+        {
+          "text": "beside",
+          "conf": 96.0,
+          "left": 735,
+          "top": 60,
+          "width": 120,
+          "height": 27
+        },
+        {
+          "text": "our",
+          "conf": 92.0,
+          "left": 878,
+          "top": 68,
+          "width": 60,
+          "height": 19
+        },
+        {
+          "text": "ac-",
+          "conf": 24.0,
+          "left": 964,
+          "top": 69,
+          "width": 58,
+          "height": 19
+        },
+        {
+          "text": "tions,",
+          "conf": 95.0,
+          "left": 21,
+          "top": 100,
+          "width": 116,
+          "height": 33
+        },
+        {
+          "text": "for",
+          "conf": 95.0,
+          "left": 190,
+          "top": 101,
+          "width": 55,
+          "height": 26
+        },
+        {
+          "text": "it",
+          "conf": 95.0,
+          "left": 275,
+          "top": 101,
+          "width": 31,
+          "height": 26
+        },
+        {
+          "text": "is",
+          "conf": 93.0,
+          "left": 338,
+          "top": 101,
+          "width": 33,
+          "height": 27
+        },
+        {
+          "text": "our",
+          "conf": 96.0,
+          "left": 396,
+          "top": 109,
+          "width": 58,
+          "height": 19
+        },
+        {
+          "text": "actions",
+          "conf": 96.0,
+          "left": 482,
+          "top": 102,
+          "width": 142,
+          "height": 27
+        },
+        {
+          "text": "which",
+          "conf": 96.0,
+          "left": 648,
+          "top": 102,
+          "width": 100,
+          "height": 26
+        },
+        {
+          "text": "give",
+          "conf": 95.0,
+          "left": 775,
+          "top": 102,
+          "width": 79,
+          "height": 35
+        },
+        {
+          "text": "meaning",
+          "conf": 95.0,
+          "left": 878,
+          "top": 102,
+          "width": 143,
+          "height": 36
+        },
+        {
+          "text": "to",
+          "conf": 95.0,
+          "left": 21,
+          "top": 144,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "our",
+          "conf": 95.0,
+          "left": 80,
+          "top": 151,
+          "width": 59,
+          "height": 19
+        },
+        {
+          "text": "words.",
+          "conf": 75.0,
+          "left": 163,
+          "top": 146,
+          "width": 119,
+          "height": 25
+        },
+        {
+          "text": "It",
+          "conf": 94.0,
+          "left": 340,
+          "top": 145,
+          "width": 29,
+          "height": 25
+        },
+        {
+          "text": "is",
+          "conf": 95.0,
+          "left": 401,
+          "top": 144,
+          "width": 33,
+          "height": 27
+        },
+        {
+          "text": "not",
+          "conf": 88.0,
+          "left": 459,
+          "top": 146,
+          "width": 57,
+          "height": 24
+        },
+        {
+          "text": "its",
+          "conf": 86.0,
+          "left": 570,
+          "top": 144,
+          "width": 54,
+          "height": 28
+        },
+        {
+          "text": "words,",
+          "conf": 92.0,
+          "left": 669,
+          "top": 147,
+          "width": 119,
+          "height": 31
+        },
+        {
+          "text": "but",
+          "conf": 83.0,
+          "left": 859,
+          "top": 146,
+          "width": 56,
+          "height": 26
+        },
+        {
+          "text": "the",
+          "conf": 70.0,
+          "left": 966,
+          "top": 147,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "faith",
+          "conf": 96.0,
+          "left": 21,
+          "top": 185,
+          "width": 95,
+          "height": 27
+        },
+        {
+          "text": "that",
+          "conf": 95.0,
+          "left": 146,
+          "top": 187,
+          "width": 76,
+          "height": 26
+        },
+        {
+          "text": "a",
+          "conf": 90.0,
+          "left": 271,
+          "top": 195,
+          "width": 16,
+          "height": 18
+        },
+        {
+          "text": "faculty",
+          "conf": 90.0,
+          "left": 315,
+          "top": 186,
+          "width": 139,
+          "height": 35
+        },
+        {
+          "text": "places",
+          "conf": 94.0,
+          "left": 502,
+          "top": 188,
+          "width": 121,
+          "height": 33
+        },
+        {
+          "text": "in",
+          "conf": 96.0,
+          "left": 675,
+          "top": 187,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "its",
+          "conf": 87.0,
+          "left": 758,
+          "top": 188,
+          "width": 54,
+          "height": 26
+        },
+        {
+          "text": "students",
+          "conf": 87.0,
+          "left": 859,
+          "top": 189,
+          "width": 161,
+          "height": 26
+        },
+        {
+          "text": "which",
+          "conf": 96.0,
+          "left": 16,
+          "top": 227,
+          "width": 101,
+          "height": 27
+        },
+        {
+          "text": "we",
+          "conf": 96.0,
+          "left": 142,
+          "top": 234,
+          "width": 40,
+          "height": 20
+        },
+        {
+          "text": "hold",
+          "conf": 96.0,
+          "left": 208,
+          "top": 228,
+          "width": 78,
+          "height": 26
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 314,
+          "top": 230,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "prize?",
+          "conf": 74.0,
+          "left": 396,
+          "top": 228,
+          "width": 118,
+          "height": 35
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r014",
+      "region_id": "r014",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "eee als Pee ee ve OI 2 ns\n\n\"We have the habit of talking and apparently,\nof thinking in terms of \"students\" and “faculty”\nwhen approaching our problems of government. The\nemphasis appears to be more on our being a school\nthan on our being a community. To be sure, if\nwe were not a school we would not be a community.\nBut if we think of ourselves primarily as a\nschool, if seems likely that our government can\nbe no more than a school government, an adjunct\nto the usual structure of school administration\nand direction, Problems of government stem more\nnaturally from the fact that we are a community.\nAnd solution of the problems might come more\neasily and cooperatively if we considered our-\nselves first a community, envisioning our roles\nas student and feacher to be our principle \"“In-\ndustry.\" After ail, there is a substantial\nelement of our population whichis neither faculty\nnor student body.\n\nmy - oo. pp... gg\n",
+      "clean_text": "eee als Pee ee ve OI 2 ns\n\"We have the habit of talking and apparently,\nof thinking in terms of \"students\" and “faculty”\nwhen approaching our problems of government. The\nemphasis appears to be more on our being a school\nthan on our being a community. To be sure, if\nwe were not a school we would not be a community.\nBut if we think of ourselves primarily as a\nschool, if seems likely that our government can\nbe no more than a school government, an adjunct\nto the usual structure of school administration\nand direction, Problems of government stem more\nnaturally from the fact that we are a community.\nAnd solution of the problems might come more\neasily and cooperatively if we considered our-\nselves first a community, envisioning our roles\nas student and feacher to be our principle \"“In-\ndustry.\" After ail, there is a substantial\nelement of our population whichis neither faculty\nnor student body.\nmy - oo. pp... gg",
+      "mean_confidence": 85.46,
+      "word_boxes": [
+        {
+          "text": "eee",
+          "conf": 6.0,
+          "left": 27,
+          "top": 0,
+          "width": 64,
+          "height": 5
+        },
+        {
+          "text": "als",
+          "conf": 25.0,
+          "left": 149,
+          "top": 0,
+          "width": 26,
+          "height": 18
+        },
+        {
+          "text": "Pee",
+          "conf": 44.0,
+          "left": 239,
+          "top": 0,
+          "width": 88,
+          "height": 14
+        },
+        {
+          "text": "ee",
+          "conf": 43.0,
+          "left": 331,
+          "top": 0,
+          "width": 59,
+          "height": 6
+        },
+        {
+          "text": "ve",
+          "conf": 47.0,
+          "left": 506,
+          "top": 0,
+          "width": 47,
+          "height": 6
+        },
+        {
+          "text": "OI",
+          "conf": 47.0,
+          "left": 596,
+          "top": 0,
+          "width": 136,
+          "height": 6
+        },
+        {
+          "text": "2",
+          "conf": 0.0,
+          "left": 778,
+          "top": 0,
+          "width": 9,
+          "height": 18
+        },
+        {
+          "text": "ns",
+          "conf": 29.0,
+          "left": 782,
+          "top": 0,
+          "width": 142,
+          "height": 14
+        },
+        {
+          "text": "\"We",
+          "conf": 18.0,
+          "left": 97,
+          "top": 0,
+          "width": 69,
+          "height": 47
+        },
+        {
+          "text": "have",
+          "conf": 96.0,
+          "left": 191,
+          "top": 0,
+          "width": 80,
+          "height": 47
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 299,
+          "top": 23,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "habit",
+          "conf": 96.0,
+          "left": 380,
+          "top": 0,
+          "width": 99,
+          "height": 48
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 505,
+          "top": 23,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "talking",
+          "conf": 94.0,
+          "left": 571,
+          "top": 21,
+          "width": 141,
+          "height": 35
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 738,
+          "top": 0,
+          "width": 57,
+          "height": 48
+        },
+        {
+          "text": "apparently,",
+          "conf": 96.0,
+          "left": 822,
+          "top": 0,
+          "width": 203,
+          "height": 61
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 21,
+          "top": 64,
+          "width": 37,
+          "height": 25
+        },
+        {
+          "text": "thinking",
+          "conf": 96.0,
+          "left": 88,
+          "top": 63,
+          "width": 161,
+          "height": 35
+        },
+        {
+          "text": "in",
+          "conf": 92.0,
+          "left": 279,
+          "top": 63,
+          "width": 32,
+          "height": 27
+        },
+        {
+          "text": "terms",
+          "conf": 95.0,
+          "left": 341,
+          "top": 65,
+          "width": 98,
+          "height": 25
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 463,
+          "top": 65,
+          "width": 38,
+          "height": 25
+        },
+        {
+          "text": "\"students\"",
+          "conf": 52.0,
+          "left": 528,
+          "top": 64,
+          "width": 204,
+          "height": 27
+        },
+        {
+          "text": "and",
+          "conf": 94.0,
+          "left": 760,
+          "top": 65,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "“faculty”",
+          "conf": 45.0,
+          "left": 844,
+          "top": 63,
+          "width": 184,
+          "height": 35
+        },
+        {
+          "text": "when",
+          "conf": 96.0,
+          "left": 21,
+          "top": 107,
+          "width": 80,
+          "height": 25
+        },
+        {
+          "text": "approaching",
+          "conf": 95.0,
+          "left": 128,
+          "top": 106,
+          "width": 226,
+          "height": 34
+        },
+        {
+          "text": "our",
+          "conf": 96.0,
+          "left": 379,
+          "top": 113,
+          "width": 59,
+          "height": 19
+        },
+        {
+          "text": "problems",
+          "conf": 96.0,
+          "left": 464,
+          "top": 107,
+          "width": 163,
+          "height": 33
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 651,
+          "top": 107,
+          "width": 38,
+          "height": 25
+        },
+        {
+          "text": "government.",
+          "conf": 53.0,
+          "left": 717,
+          "top": 68,
+          "width": 221,
+          "height": 77
+        },
+        {
+          "text": "The",
+          "conf": 96.0,
+          "left": 967,
+          "top": 106,
+          "width": 61,
+          "height": 27
+        },
+        {
+          "text": "emphasis",
+          "conf": 95.0,
+          "left": 22,
+          "top": 148,
+          "width": 164,
+          "height": 34
+        },
+        {
+          "text": "appears",
+          "conf": 96.0,
+          "left": 212,
+          "top": 156,
+          "width": 142,
+          "height": 27
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 382,
+          "top": 150,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "be",
+          "conf": 96.0,
+          "left": 445,
+          "top": 151,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "more",
+          "conf": 96.0,
+          "left": 503,
+          "top": 156,
+          "width": 82,
+          "height": 19
+        },
+        {
+          "text": "on",
+          "conf": 96.0,
+          "left": 609,
+          "top": 156,
+          "width": 38,
+          "height": 18
+        },
+        {
+          "text": "our",
+          "conf": 96.0,
+          "left": 672,
+          "top": 156,
+          "width": 60,
+          "height": 19
+        },
+        {
+          "text": "being",
+          "conf": 56.0,
+          "left": 760,
+          "top": 149,
+          "width": 119,
+          "height": 34
+        },
+        {
+          "text": "a",
+          "conf": 56.0,
+          "left": 863,
+          "top": 144,
+          "width": 19,
+          "height": 43
+        },
+        {
+          "text": "school",
+          "conf": 95.0,
+          "left": 906,
+          "top": 149,
+          "width": 117,
+          "height": 26
+        },
+        {
+          "text": "than",
+          "conf": 94.0,
+          "left": 24,
+          "top": 191,
+          "width": 77,
+          "height": 26
+        },
+        {
+          "text": "on",
+          "conf": 94.0,
+          "left": 126,
+          "top": 198,
+          "width": 37,
+          "height": 18
+        },
+        {
+          "text": "our",
+          "conf": 96.0,
+          "left": 188,
+          "top": 198,
+          "width": 60,
+          "height": 19
+        },
+        {
+          "text": "being",
+          "conf": 92.0,
+          "left": 276,
+          "top": 190,
+          "width": 99,
+          "height": 35
+        },
+        {
+          "text": "a",
+          "conf": 92.0,
+          "left": 422,
+          "top": 199,
+          "width": 15,
+          "height": 18
+        },
+        {
+          "text": "community.",
+          "conf": 80.0,
+          "left": 464,
+          "top": 190,
+          "width": 202,
+          "height": 36
+        },
+        {
+          "text": "To",
+          "conf": 96.0,
+          "left": 715,
+          "top": 190,
+          "width": 39,
+          "height": 27
+        },
+        {
+          "text": "be",
+          "conf": 95.0,
+          "left": 781,
+          "top": 192,
+          "width": 37,
+          "height": 25
+        },
+        {
+          "text": "sure,",
+          "conf": 96.0,
+          "left": 843,
+          "top": 198,
+          "width": 97,
+          "height": 26
+        },
+        {
+          "text": "if",
+          "conf": 95.0,
+          "left": 994,
+          "top": 190,
+          "width": 32,
+          "height": 27
+        },
+        {
+          "text": "we",
+          "conf": 96.0,
+          "left": 20,
+          "top": 239,
+          "width": 40,
+          "height": 19
+        },
+        {
+          "text": "were",
+          "conf": 96.0,
+          "left": 83,
+          "top": 239,
+          "width": 82,
+          "height": 19
+        },
+        {
+          "text": "not",
+          "conf": 96.0,
+          "left": 190,
+          "top": 233,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "a",
+          "conf": 95.0,
+          "left": 275,
+          "top": 241,
+          "width": 16,
+          "height": 19
+        },
+        {
+          "text": "school",
+          "conf": 95.0,
+          "left": 317,
+          "top": 233,
+          "width": 115,
+          "height": 26
+        },
+        {
+          "text": "we",
+          "conf": 96.0,
+          "left": 462,
+          "top": 240,
+          "width": 40,
+          "height": 19
+        },
+        {
+          "text": "would",
+          "conf": 96.0,
+          "left": 524,
+          "top": 233,
+          "width": 101,
+          "height": 26
+        },
+        {
+          "text": "not",
+          "conf": 94.0,
+          "left": 653,
+          "top": 234,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "be",
+          "conf": 96.0,
+          "left": 738,
+          "top": 235,
+          "width": 37,
+          "height": 23
+        },
+        {
+          "text": "a",
+          "conf": 95.0,
+          "left": 801,
+          "top": 241,
+          "width": 15,
+          "height": 19
+        },
+        {
+          "text": "community.",
+          "conf": 90.0,
+          "left": 841,
+          "top": 232,
+          "width": 194,
+          "height": 36
+        },
+        {
+          "text": "But",
+          "conf": 95.0,
+          "left": 21,
+          "top": 275,
+          "width": 58,
+          "height": 25
+        },
+        {
+          "text": "if",
+          "conf": 91.0,
+          "left": 110,
+          "top": 274,
+          "width": 31,
+          "height": 26
+        },
+        {
+          "text": "we",
+          "conf": 95.0,
+          "left": 187,
+          "top": 281,
+          "width": 40,
+          "height": 19
+        },
+        {
+          "text": "think",
+          "conf": 95.0,
+          "left": 255,
+          "top": 275,
+          "width": 98,
+          "height": 25
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 378,
+          "top": 276,
+          "width": 37,
+          "height": 25
+        },
+        {
+          "text": "ourselves",
+          "conf": 93.0,
+          "left": 462,
+          "top": 276,
+          "width": 186,
+          "height": 25
+        },
+        {
+          "text": "primarily",
+          "conf": 93.0,
+          "left": 695,
+          "top": 275,
+          "width": 184,
+          "height": 34
+        },
+        {
+          "text": "as",
+          "conf": 90.0,
+          "left": 927,
+          "top": 283,
+          "width": 37,
+          "height": 19
+        },
+        {
+          "text": "a",
+          "conf": 90.0,
+          "left": 1012,
+          "top": 284,
+          "width": 14,
+          "height": 17
+        },
+        {
+          "text": "school,",
+          "conf": 94.0,
+          "left": 22,
+          "top": 316,
+          "width": 139,
+          "height": 33
+        },
+        {
+          "text": "if",
+          "conf": 65.0,
+          "left": 215,
+          "top": 315,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "seems",
+          "conf": 96.0,
+          "left": 274,
+          "top": 323,
+          "width": 102,
+          "height": 19
+        },
+        {
+          "text": "likely",
+          "conf": 77.0,
+          "left": 407,
+          "top": 316,
+          "width": 114,
+          "height": 34
+        },
+        {
+          "text": "that",
+          "conf": 93.0,
+          "left": 549,
+          "top": 317,
+          "width": 75,
+          "height": 26
+        },
+        {
+          "text": "our",
+          "conf": 96.0,
+          "left": 651,
+          "top": 324,
+          "width": 59,
+          "height": 18
+        },
+        {
+          "text": "government",
+          "conf": 96.0,
+          "left": 738,
+          "top": 318,
+          "width": 203,
+          "height": 33
+        },
+        {
+          "text": "can",
+          "conf": 96.0,
+          "left": 968,
+          "top": 324,
+          "width": 58,
+          "height": 20
+        },
+        {
+          "text": "be",
+          "conf": 94.0,
+          "left": 23,
+          "top": 360,
+          "width": 37,
+          "height": 24
+        },
+        {
+          "text": "no",
+          "conf": 94.0,
+          "left": 85,
+          "top": 366,
+          "width": 37,
+          "height": 18
+        },
+        {
+          "text": "more",
+          "conf": 95.0,
+          "left": 146,
+          "top": 365,
+          "width": 82,
+          "height": 19
+        },
+        {
+          "text": "than",
+          "conf": 90.0,
+          "left": 255,
+          "top": 359,
+          "width": 76,
+          "height": 26
+        },
+        {
+          "text": "a",
+          "conf": 94.0,
+          "left": 360,
+          "top": 367,
+          "width": 15,
+          "height": 18
+        },
+        {
+          "text": "school",
+          "conf": 95.0,
+          "left": 401,
+          "top": 359,
+          "width": 115,
+          "height": 26
+        },
+        {
+          "text": "government,",
+          "conf": 93.0,
+          "left": 548,
+          "top": 360,
+          "width": 223,
+          "height": 32
+        },
+        {
+          "text": "an",
+          "conf": 93.0,
+          "left": 821,
+          "top": 366,
+          "width": 36,
+          "height": 19
+        },
+        {
+          "text": "adjunct",
+          "conf": 95.0,
+          "left": 884,
+          "top": 359,
+          "width": 142,
+          "height": 34
+        },
+        {
+          "text": "to",
+          "conf": 95.0,
+          "left": 25,
+          "top": 401,
+          "width": 34,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 95.0,
+          "left": 88,
+          "top": 402,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "usual",
+          "conf": 96.0,
+          "left": 169,
+          "top": 401,
+          "width": 94,
+          "height": 26
+        },
+        {
+          "text": "structure",
+          "conf": 84.0,
+          "left": 296,
+          "top": 401,
+          "width": 184,
+          "height": 26
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 524,
+          "top": 402,
+          "width": 38,
+          "height": 25
+        },
+        {
+          "text": "school",
+          "conf": 86.0,
+          "left": 590,
+          "top": 401,
+          "width": 115,
+          "height": 26
+        },
+        {
+          "text": "administration",
+          "conf": 95.0,
+          "left": 738,
+          "top": 401,
+          "width": 288,
+          "height": 27
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 23,
+          "top": 443,
+          "width": 56,
+          "height": 26
+        },
+        {
+          "text": "direction,",
+          "conf": 95.0,
+          "left": 106,
+          "top": 442,
+          "width": 201,
+          "height": 29
+        },
+        {
+          "text": "Problems",
+          "conf": 95.0,
+          "left": 358,
+          "top": 443,
+          "width": 164,
+          "height": 26
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 546,
+          "top": 444,
+          "width": 36,
+          "height": 25
+        },
+        {
+          "text": "government",
+          "conf": 96.0,
+          "left": 611,
+          "top": 444,
+          "width": 204,
+          "height": 33
+        },
+        {
+          "text": "stem",
+          "conf": 96.0,
+          "left": 843,
+          "top": 444,
+          "width": 80,
+          "height": 25
+        },
+        {
+          "text": "more",
+          "conf": 96.0,
+          "left": 946,
+          "top": 450,
+          "width": 82,
+          "height": 19
+        },
+        {
+          "text": "naturally",
+          "conf": 95.0,
+          "left": 22,
+          "top": 484,
+          "width": 184,
+          "height": 34
+        },
+        {
+          "text": "from",
+          "conf": 96.0,
+          "left": 236,
+          "top": 485,
+          "width": 78,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 340,
+          "top": 485,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "fact",
+          "conf": 95.0,
+          "left": 426,
+          "top": 485,
+          "width": 73,
+          "height": 26
+        },
+        {
+          "text": "that",
+          "conf": 94.0,
+          "left": 529,
+          "top": 485,
+          "width": 74,
+          "height": 26
+        },
+        {
+          "text": "we",
+          "conf": 96.0,
+          "left": 629,
+          "top": 491,
+          "width": 40,
+          "height": 20
+        },
+        {
+          "text": "are",
+          "conf": 96.0,
+          "left": 696,
+          "top": 492,
+          "width": 58,
+          "height": 19
+        },
+        {
+          "text": "a",
+          "conf": 94.0,
+          "left": 780,
+          "top": 493,
+          "width": 16,
+          "height": 18
+        },
+        {
+          "text": "community.",
+          "conf": 89.0,
+          "left": 821,
+          "top": 485,
+          "width": 204,
+          "height": 34
+        },
+        {
+          "text": "And",
+          "conf": 90.0,
+          "left": 20,
+          "top": 527,
+          "width": 60,
+          "height": 24
+        },
+        {
+          "text": "solution",
+          "conf": 88.0,
+          "left": 128,
+          "top": 525,
+          "width": 161,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 93.0,
+          "left": 336,
+          "top": 527,
+          "width": 37,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 71.0,
+          "left": 403,
+          "top": 527,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "problems",
+          "conf": 96.0,
+          "left": 485,
+          "top": 526,
+          "width": 163,
+          "height": 34
+        },
+        {
+          "text": "might",
+          "conf": 95.0,
+          "left": 693,
+          "top": 526,
+          "width": 101,
+          "height": 34
+        },
+        {
+          "text": "come",
+          "conf": 94.0,
+          "left": 841,
+          "top": 534,
+          "width": 81,
+          "height": 18
+        },
+        {
+          "text": "more",
+          "conf": 95.0,
+          "left": 946,
+          "top": 533,
+          "width": 82,
+          "height": 20
+        },
+        {
+          "text": "easily",
+          "conf": 93.0,
+          "left": 23,
+          "top": 567,
+          "width": 120,
+          "height": 34
+        },
+        {
+          "text": "and",
+          "conf": 93.0,
+          "left": 190,
+          "top": 569,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "cooperatively",
+          "conf": 80.0,
+          "left": 274,
+          "top": 567,
+          "width": 268,
+          "height": 35
+        },
+        {
+          "text": "if",
+          "conf": 93.0,
+          "left": 594,
+          "top": 568,
+          "width": 31,
+          "height": 25
+        },
+        {
+          "text": "we",
+          "conf": 96.0,
+          "left": 651,
+          "top": 574,
+          "width": 39,
+          "height": 19
+        },
+        {
+          "text": "considered",
+          "conf": 90.0,
+          "left": 716,
+          "top": 567,
+          "width": 204,
+          "height": 27
+        },
+        {
+          "text": "our-",
+          "conf": 25.0,
+          "left": 947,
+          "top": 575,
+          "width": 82,
+          "height": 18
+        },
+        {
+          "text": "selves",
+          "conf": 95.0,
+          "left": 24,
+          "top": 609,
+          "width": 120,
+          "height": 26
+        },
+        {
+          "text": "first",
+          "conf": 95.0,
+          "left": 172,
+          "top": 608,
+          "width": 96,
+          "height": 27
+        },
+        {
+          "text": "a",
+          "conf": 95.0,
+          "left": 296,
+          "top": 617,
+          "width": 16,
+          "height": 19
+        },
+        {
+          "text": "community,",
+          "conf": 95.0,
+          "left": 338,
+          "top": 609,
+          "width": 202,
+          "height": 35
+        },
+        {
+          "text": "envisioning",
+          "conf": 92.0,
+          "left": 590,
+          "top": 609,
+          "width": 226,
+          "height": 35
+        },
+        {
+          "text": "our",
+          "conf": 96.0,
+          "left": 840,
+          "top": 616,
+          "width": 60,
+          "height": 19
+        },
+        {
+          "text": "roles",
+          "conf": 96.0,
+          "left": 927,
+          "top": 610,
+          "width": 102,
+          "height": 26
+        },
+        {
+          "text": "as",
+          "conf": 95.0,
+          "left": 24,
+          "top": 658,
+          "width": 37,
+          "height": 19
+        },
+        {
+          "text": "student",
+          "conf": 96.0,
+          "left": 86,
+          "top": 652,
+          "width": 140,
+          "height": 25
+        },
+        {
+          "text": "and",
+          "conf": 93.0,
+          "left": 255,
+          "top": 653,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "feacher",
+          "conf": 90.0,
+          "left": 341,
+          "top": 652,
+          "width": 139,
+          "height": 25
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 508,
+          "top": 652,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "be",
+          "conf": 96.0,
+          "left": 570,
+          "top": 652,
+          "width": 36,
+          "height": 25
+        },
+        {
+          "text": "our",
+          "conf": 96.0,
+          "left": 631,
+          "top": 658,
+          "width": 60,
+          "height": 19
+        },
+        {
+          "text": "principle",
+          "conf": 92.0,
+          "left": 717,
+          "top": 650,
+          "width": 185,
+          "height": 36
+        },
+        {
+          "text": "\"“In-",
+          "conf": 20.0,
+          "left": 949,
+          "top": 651,
+          "width": 80,
+          "height": 26
+        },
+        {
+          "text": "dustry.\"",
+          "conf": 94.0,
+          "left": 23,
+          "top": 694,
+          "width": 162,
+          "height": 33
+        },
+        {
+          "text": "After",
+          "conf": 94.0,
+          "left": 231,
+          "top": 693,
+          "width": 102,
+          "height": 26
+        },
+        {
+          "text": "ail,",
+          "conf": 67.0,
+          "left": 381,
+          "top": 693,
+          "width": 75,
+          "height": 33
+        },
+        {
+          "text": "there",
+          "conf": 84.0,
+          "left": 508,
+          "top": 694,
+          "width": 98,
+          "height": 25
+        },
+        {
+          "text": "is",
+          "conf": 93.0,
+          "left": 658,
+          "top": 692,
+          "width": 33,
+          "height": 28
+        },
+        {
+          "text": "a",
+          "conf": 71.0,
+          "left": 739,
+          "top": 702,
+          "width": 14,
+          "height": 18
+        },
+        {
+          "text": "substantial",
+          "conf": 66.0,
+          "left": 802,
+          "top": 693,
+          "width": 222,
+          "height": 27
+        },
+        {
+          "text": "element",
+          "conf": 94.0,
+          "left": 24,
+          "top": 735,
+          "width": 191,
+          "height": 26
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 181,
+          "top": 730,
+          "width": 41,
+          "height": 44
+        },
+        {
+          "text": "our",
+          "conf": 96.0,
+          "left": 232,
+          "top": 742,
+          "width": 60,
+          "height": 19
+        },
+        {
+          "text": "population",
+          "conf": 79.0,
+          "left": 318,
+          "top": 734,
+          "width": 204,
+          "height": 35
+        },
+        {
+          "text": "whichis",
+          "conf": 93.0,
+          "left": 541,
+          "top": 734,
+          "width": 150,
+          "height": 27
+        },
+        {
+          "text": "neither",
+          "conf": 96.0,
+          "left": 717,
+          "top": 734,
+          "width": 142,
+          "height": 27
+        },
+        {
+          "text": "faculty",
+          "conf": 96.0,
+          "left": 888,
+          "top": 735,
+          "width": 141,
+          "height": 35
+        },
+        {
+          "text": "nor",
+          "conf": 95.0,
+          "left": 23,
+          "top": 783,
+          "width": 58,
+          "height": 19
+        },
+        {
+          "text": "student",
+          "conf": 96.0,
+          "left": 107,
+          "top": 777,
+          "width": 140,
+          "height": 25
+        },
+        {
+          "text": "body.",
+          "conf": 95.0,
+          "left": 276,
+          "top": 778,
+          "width": 95,
+          "height": 32
+        },
+        {
+          "text": "my",
+          "conf": 44.0,
+          "left": 428,
+          "top": 807,
+          "width": 12,
+          "height": 19
+        },
+        {
+          "text": "-",
+          "conf": 38.0,
+          "left": 490,
+          "top": 817,
+          "width": 6,
+          "height": 7
+        },
+        {
+          "text": "oo.",
+          "conf": 18.0,
+          "left": 574,
+          "top": 817,
+          "width": 27,
+          "height": 9
+        },
+        {
+          "text": "pp...",
+          "conf": 27.0,
+          "left": 638,
+          "top": 819,
+          "width": 9,
+          "height": 7
+        },
+        {
+          "text": "gg",
+          "conf": 19.0,
+          "left": 720,
+          "top": 807,
+          "width": 14,
+          "height": 19
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r015",
+      "region_id": "r015",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "—AN AREA OF FREEDOM ABUSED\n",
+      "clean_text": "—AN AREA OF FREEDOM ABUSED",
+      "mean_confidence": 93.8,
+      "word_boxes": [
+        {
+          "text": "—AN",
+          "conf": 89.0,
+          "left": 14,
+          "top": 18,
+          "width": 131,
+          "height": 42
+        },
+        {
+          "text": "AREA",
+          "conf": 95.0,
+          "left": 184,
+          "top": 18,
+          "width": 141,
+          "height": 42
+        },
+        {
+          "text": "OF",
+          "conf": 95.0,
+          "left": 370,
+          "top": 18,
+          "width": 68,
+          "height": 41
+        },
+        {
+          "text": "FREEDOM",
+          "conf": 95.0,
+          "left": 481,
+          "top": 17,
+          "width": 259,
+          "height": 42
+        },
+        {
+          "text": "ABUSED",
+          "conf": 95.0,
+          "left": 779,
+          "top": 18,
+          "width": 187,
+          "height": 41
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r016",
+      "region_id": "r016",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "\"If the library problem is not resolved by\nJanuary, I'm going to take the problem to Dr,\nArmstrong and request faculty action!\" Miss\nBaird stated. “Students are taking books from\nthe library without checking them out, and | have\nmany complaints every day about noise and other\ndisturbances in the library,\" she explained.\n",
+      "clean_text": "\"If the library problem is not resolved by\nJanuary, I'm going to take the problem to Dr,\nArmstrong and request faculty action!\" Miss\nBaird stated. “Students are taking books from\nthe library without checking them out, and | have\nmany complaints every day about noise and other\ndisturbances in the library,\" she explained.",
+      "mean_confidence": 89.15,
+      "word_boxes": [
+        {
+          "text": "\"If",
+          "conf": 79.0,
+          "left": 123,
+          "top": 20,
+          "width": 55,
+          "height": 26
+        },
+        {
+          "text": "the",
+          "conf": 90.0,
+          "left": 209,
+          "top": 20,
+          "width": 57,
+          "height": 26
+        },
+        {
+          "text": "library",
+          "conf": 51.0,
+          "left": 319,
+          "top": 20,
+          "width": 135,
+          "height": 35
+        },
+        {
+          "text": "problem",
+          "conf": 95.0,
+          "left": 480,
+          "top": 21,
+          "width": 145,
+          "height": 34
+        },
+        {
+          "text": "is",
+          "conf": 95.0,
+          "left": 654,
+          "top": 21,
+          "width": 33,
+          "height": 26
+        },
+        {
+          "text": "not",
+          "conf": 96.0,
+          "left": 712,
+          "top": 23,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "resolved",
+          "conf": 96.0,
+          "left": 796,
+          "top": 22,
+          "width": 161,
+          "height": 26
+        },
+        {
+          "text": "by",
+          "conf": 96.0,
+          "left": 985,
+          "top": 24,
+          "width": 36,
+          "height": 33
+        },
+        {
+          "text": "January,",
+          "conf": 95.0,
+          "left": 21,
+          "top": 63,
+          "width": 157,
+          "height": 33
+        },
+        {
+          "text": "I'm",
+          "conf": 31.0,
+          "left": 233,
+          "top": 63,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "going",
+          "conf": 92.0,
+          "left": 312,
+          "top": 62,
+          "width": 100,
+          "height": 35
+        },
+        {
+          "text": "to",
+          "conf": 93.0,
+          "left": 461,
+          "top": 64,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "take",
+          "conf": 96.0,
+          "left": 525,
+          "top": 64,
+          "width": 78,
+          "height": 26
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 631,
+          "top": 65,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "problem",
+          "conf": 88.0,
+          "left": 712,
+          "top": 64,
+          "width": 143,
+          "height": 33
+        },
+        {
+          "text": "to",
+          "conf": 85.0,
+          "left": 902,
+          "top": 65,
+          "width": 35,
+          "height": 26
+        },
+        {
+          "text": "Dr,",
+          "conf": 76.0,
+          "left": 960,
+          "top": 66,
+          "width": 56,
+          "height": 26
+        },
+        {
+          "text": "Armstrong",
+          "conf": 91.0,
+          "left": 17,
+          "top": 105,
+          "width": 185,
+          "height": 34
+        },
+        {
+          "text": "and",
+          "conf": 91.0,
+          "left": 250,
+          "top": 106,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "request",
+          "conf": 92.0,
+          "left": 354,
+          "top": 106,
+          "width": 140,
+          "height": 33
+        },
+        {
+          "text": "faculty",
+          "conf": 93.0,
+          "left": 547,
+          "top": 106,
+          "width": 140,
+          "height": 35
+        },
+        {
+          "text": "action!\"",
+          "conf": 88.0,
+          "left": 713,
+          "top": 105,
+          "width": 162,
+          "height": 28
+        },
+        {
+          "text": "Miss",
+          "conf": 91.0,
+          "left": 939,
+          "top": 106,
+          "width": 82,
+          "height": 27
+        },
+        {
+          "text": "Baird",
+          "conf": 96.0,
+          "left": 20,
+          "top": 146,
+          "width": 98,
+          "height": 26
+        },
+        {
+          "text": "stated.",
+          "conf": 81.0,
+          "left": 146,
+          "top": 147,
+          "width": 137,
+          "height": 28
+        },
+        {
+          "text": "“Students",
+          "conf": 71.0,
+          "left": 333,
+          "top": 147,
+          "width": 186,
+          "height": 26
+        },
+        {
+          "text": "are",
+          "conf": 92.0,
+          "left": 566,
+          "top": 155,
+          "width": 58,
+          "height": 19
+        },
+        {
+          "text": "taking",
+          "conf": 96.0,
+          "left": 652,
+          "top": 148,
+          "width": 118,
+          "height": 34
+        },
+        {
+          "text": "books",
+          "conf": 48.0,
+          "left": 798,
+          "top": 149,
+          "width": 99,
+          "height": 26
+        },
+        {
+          "text": "from",
+          "conf": 88.0,
+          "left": 946,
+          "top": 150,
+          "width": 77,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 22,
+          "top": 189,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "library",
+          "conf": 95.0,
+          "left": 110,
+          "top": 188,
+          "width": 135,
+          "height": 35
+        },
+        {
+          "text": "without",
+          "conf": 96.0,
+          "left": 269,
+          "top": 188,
+          "width": 141,
+          "height": 27
+        },
+        {
+          "text": "checking",
+          "conf": 96.0,
+          "left": 437,
+          "top": 189,
+          "width": 165,
+          "height": 35
+        },
+        {
+          "text": "them",
+          "conf": 96.0,
+          "left": 631,
+          "top": 190,
+          "width": 78,
+          "height": 25
+        },
+        {
+          "text": "out,",
+          "conf": 96.0,
+          "left": 732,
+          "top": 191,
+          "width": 70,
+          "height": 32
+        },
+        {
+          "text": "and",
+          "conf": 94.0,
+          "left": 830,
+          "top": 192,
+          "width": 50,
+          "height": 25
+        },
+        {
+          "text": "|",
+          "conf": 93.0,
+          "left": 907,
+          "top": 190,
+          "width": 5,
+          "height": 26
+        },
+        {
+          "text": "have",
+          "conf": 96.0,
+          "left": 943,
+          "top": 191,
+          "width": 80,
+          "height": 26
+        },
+        {
+          "text": "many",
+          "conf": 96.0,
+          "left": 18,
+          "top": 237,
+          "width": 81,
+          "height": 27
+        },
+        {
+          "text": "complaints",
+          "conf": 96.0,
+          "left": 125,
+          "top": 230,
+          "width": 205,
+          "height": 34
+        },
+        {
+          "text": "every",
+          "conf": 96.0,
+          "left": 355,
+          "top": 238,
+          "width": 99,
+          "height": 27
+        },
+        {
+          "text": "day",
+          "conf": 92.0,
+          "left": 480,
+          "top": 232,
+          "width": 59,
+          "height": 33
+        },
+        {
+          "text": "about",
+          "conf": 92.0,
+          "left": 587,
+          "top": 233,
+          "width": 98,
+          "height": 24
+        },
+        {
+          "text": "noise",
+          "conf": 96.0,
+          "left": 713,
+          "top": 231,
+          "width": 100,
+          "height": 27
+        },
+        {
+          "text": "and",
+          "conf": 95.0,
+          "left": 839,
+          "top": 234,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "other",
+          "conf": 95.0,
+          "left": 921,
+          "top": 233,
+          "width": 101,
+          "height": 25
+        },
+        {
+          "text": "disturbances",
+          "conf": 96.0,
+          "left": 21,
+          "top": 271,
+          "width": 247,
+          "height": 28
+        },
+        {
+          "text": "in",
+          "conf": 94.0,
+          "left": 297,
+          "top": 272,
+          "width": 31,
+          "height": 26
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 357,
+          "top": 273,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "library,\"",
+          "conf": 84.0,
+          "left": 445,
+          "top": 272,
+          "width": 179,
+          "height": 35
+        },
+        {
+          "text": "she",
+          "conf": 96.0,
+          "left": 650,
+          "top": 274,
+          "width": 58,
+          "height": 25
+        },
+        {
+          "text": "explained.",
+          "conf": 75.0,
+          "left": 735,
+          "top": 273,
+          "width": 199,
+          "height": 35
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r017",
+      "region_id": "r017",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "EE EE\n\n\"Students do not feel that the library\nstandards are their own,\" commented Mayor Allan\nCruse. “When government deputies ask a boy to be\nquiet, they are laughed at: No one s- ems to feel\nguilty about abuse of library privileges-~and as\nlong as students feel library regulations are un=\nimportant, your Counci! is helpless to solve the\nproblem,\"\n",
+      "clean_text": "EE EE\n\"Students do not feel that the library\nstandards are their own,\" commented Mayor Allan\nCruse. “When government deputies ask a boy to be\nquiet, they are laughed at: No one s- ems to feel\nguilty about abuse of library privileges-~and as\nlong as students feel library regulations are un=\nimportant, your Counci! is helpless to solve the\nproblem,\"",
+      "mean_confidence": 86.13,
+      "word_boxes": [
+        {
+          "text": "EE",
+          "conf": 42.0,
+          "left": 23,
+          "top": 0,
+          "width": 524,
+          "height": 4
+        },
+        {
+          "text": "EE",
+          "conf": 44.0,
+          "left": 736,
+          "top": 0,
+          "width": 197,
+          "height": 13
+        },
+        {
+          "text": "\"Students",
+          "conf": 90.0,
+          "left": 127,
+          "top": 19,
+          "width": 181,
+          "height": 26
+        },
+        {
+          "text": "do",
+          "conf": 96.0,
+          "left": 354,
+          "top": 21,
+          "width": 37,
+          "height": 24
+        },
+        {
+          "text": "not",
+          "conf": 92.0,
+          "left": 438,
+          "top": 21,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "feel",
+          "conf": 94.0,
+          "left": 547,
+          "top": 20,
+          "width": 71,
+          "height": 26
+        },
+        {
+          "text": "that",
+          "conf": 84.0,
+          "left": 673,
+          "top": 21,
+          "width": 74,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 90.0,
+          "left": 799,
+          "top": 21,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "library",
+          "conf": 95.0,
+          "left": 886,
+          "top": 20,
+          "width": 135,
+          "height": 35
+        },
+        {
+          "text": "standards",
+          "conf": 96.0,
+          "left": 21,
+          "top": 62,
+          "width": 184,
+          "height": 26
+        },
+        {
+          "text": "are",
+          "conf": 96.0,
+          "left": 231,
+          "top": 69,
+          "width": 56,
+          "height": 19
+        },
+        {
+          "text": "their",
+          "conf": 96.0,
+          "left": 315,
+          "top": 61,
+          "width": 97,
+          "height": 27
+        },
+        {
+          "text": "own,\"",
+          "conf": 86.0,
+          "left": 437,
+          "top": 62,
+          "width": 101,
+          "height": 33
+        },
+        {
+          "text": "commented",
+          "conf": 95.0,
+          "left": 585,
+          "top": 64,
+          "width": 184,
+          "height": 25
+        },
+        {
+          "text": "Mayor",
+          "conf": 96.0,
+          "left": 793,
+          "top": 64,
+          "width": 103,
+          "height": 33
+        },
+        {
+          "text": "Allan",
+          "conf": 86.0,
+          "left": 920,
+          "top": 63,
+          "width": 100,
+          "height": 27
+        },
+        {
+          "text": "Cruse.",
+          "conf": 74.0,
+          "left": 19,
+          "top": 103,
+          "width": 119,
+          "height": 27
+        },
+        {
+          "text": "“When",
+          "conf": 89.0,
+          "left": 168,
+          "top": 103,
+          "width": 98,
+          "height": 26
+        },
+        {
+          "text": "government",
+          "conf": 95.0,
+          "left": 293,
+          "top": 105,
+          "width": 201,
+          "height": 32
+        },
+        {
+          "text": "deputies",
+          "conf": 96.0,
+          "left": 522,
+          "top": 104,
+          "width": 164,
+          "height": 34
+        },
+        {
+          "text": "ask",
+          "conf": 96.0,
+          "left": 713,
+          "top": 105,
+          "width": 56,
+          "height": 26
+        },
+        {
+          "text": "a",
+          "conf": 96.0,
+          "left": 796,
+          "top": 113,
+          "width": 15,
+          "height": 17
+        },
+        {
+          "text": "boy",
+          "conf": 96.0,
+          "left": 839,
+          "top": 106,
+          "width": 57,
+          "height": 33
+        },
+        {
+          "text": "to",
+          "conf": 83.0,
+          "left": 924,
+          "top": 106,
+          "width": 35,
+          "height": 24
+        },
+        {
+          "text": "be",
+          "conf": 96.0,
+          "left": 985,
+          "top": 106,
+          "width": 36,
+          "height": 25
+        },
+        {
+          "text": "quiet,",
+          "conf": 96.0,
+          "left": 21,
+          "top": 144,
+          "width": 118,
+          "height": 34
+        },
+        {
+          "text": "they",
+          "conf": 96.0,
+          "left": 171,
+          "top": 145,
+          "width": 75,
+          "height": 33
+        },
+        {
+          "text": "are",
+          "conf": 96.0,
+          "left": 272,
+          "top": 152,
+          "width": 57,
+          "height": 20
+        },
+        {
+          "text": "laughed",
+          "conf": 90.0,
+          "left": 360,
+          "top": 145,
+          "width": 137,
+          "height": 34
+        },
+        {
+          "text": "at:",
+          "conf": 67.0,
+          "left": 523,
+          "top": 146,
+          "width": 53,
+          "height": 26
+        },
+        {
+          "text": "No",
+          "conf": 95.0,
+          "left": 605,
+          "top": 147,
+          "width": 38,
+          "height": 24
+        },
+        {
+          "text": "one",
+          "conf": 92.0,
+          "left": 668,
+          "top": 153,
+          "width": 61,
+          "height": 19
+        },
+        {
+          "text": "s-",
+          "conf": 0.0,
+          "left": 754,
+          "top": 154,
+          "width": 16,
+          "height": 18
+        },
+        {
+          "text": "ems",
+          "conf": 28.0,
+          "left": 797,
+          "top": 153,
+          "width": 57,
+          "height": 19
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 882,
+          "top": 147,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "feel",
+          "conf": 94.0,
+          "left": 945,
+          "top": 146,
+          "width": 71,
+          "height": 26
+        },
+        {
+          "text": "guilty",
+          "conf": 96.0,
+          "left": 21,
+          "top": 186,
+          "width": 121,
+          "height": 34
+        },
+        {
+          "text": "about",
+          "conf": 96.0,
+          "left": 168,
+          "top": 188,
+          "width": 97,
+          "height": 24
+        },
+        {
+          "text": "abuse",
+          "conf": 96.0,
+          "left": 294,
+          "top": 188,
+          "width": 98,
+          "height": 25
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 416,
+          "top": 188,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "library",
+          "conf": 92.0,
+          "left": 486,
+          "top": 187,
+          "width": 136,
+          "height": 34
+        },
+        {
+          "text": "privileges-~and",
+          "conf": 65.0,
+          "left": 648,
+          "top": 187,
+          "width": 310,
+          "height": 34
+        },
+        {
+          "text": "as",
+          "conf": 97.0,
+          "left": 985,
+          "top": 195,
+          "width": 37,
+          "height": 20
+        },
+        {
+          "text": "long",
+          "conf": 81.0,
+          "left": 26,
+          "top": 229,
+          "width": 73,
+          "height": 34
+        },
+        {
+          "text": "as",
+          "conf": 95.0,
+          "left": 127,
+          "top": 237,
+          "width": 36,
+          "height": 19
+        },
+        {
+          "text": "students",
+          "conf": 95.0,
+          "left": 189,
+          "top": 230,
+          "width": 161,
+          "height": 25
+        },
+        {
+          "text": "feel",
+          "conf": 95.0,
+          "left": 380,
+          "top": 229,
+          "width": 69,
+          "height": 26
+        },
+        {
+          "text": "library",
+          "conf": 95.0,
+          "left": 486,
+          "top": 229,
+          "width": 136,
+          "height": 34
+        },
+        {
+          "text": "regulations",
+          "conf": 96.0,
+          "left": 648,
+          "top": 229,
+          "width": 294,
+          "height": 34
+        },
+        {
+          "text": "are",
+          "conf": 93.0,
+          "left": 890,
+          "top": 225,
+          "width": 56,
+          "height": 42
+        },
+        {
+          "text": "un=",
+          "conf": 69.0,
+          "left": 964,
+          "top": 237,
+          "width": 59,
+          "height": 18
+        },
+        {
+          "text": "important,",
+          "conf": 96.0,
+          "left": 25,
+          "top": 271,
+          "width": 198,
+          "height": 35
+        },
+        {
+          "text": "your",
+          "conf": 93.0,
+          "left": 252,
+          "top": 279,
+          "width": 77,
+          "height": 26
+        },
+        {
+          "text": "Counci!",
+          "conf": 78.0,
+          "left": 352,
+          "top": 271,
+          "width": 137,
+          "height": 27
+        },
+        {
+          "text": "is",
+          "conf": 95.0,
+          "left": 526,
+          "top": 271,
+          "width": 33,
+          "height": 27
+        },
+        {
+          "text": "helpless",
+          "conf": 61.0,
+          "left": 585,
+          "top": 272,
+          "width": 163,
+          "height": 34
+        },
+        {
+          "text": "to",
+          "conf": 73.0,
+          "left": 775,
+          "top": 273,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "solve",
+          "conf": 96.0,
+          "left": 837,
+          "top": 273,
+          "width": 101,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 90.0,
+          "left": 965,
+          "top": 273,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "problem,\"",
+          "conf": 80.0,
+          "left": 18,
+          "top": 314,
+          "width": 186,
+          "height": 35
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r018",
+      "region_id": "r018",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Such a point of view in forming our govern\nmental bodies and establishing their roles in\nthe effective operation of our community suggests\na responsibility anda votce for alig adult,\nadolescent, teacher, student, and worker A\ntrue partnership might well be unavoidable,\nWould not such an approach be more in keeping\nwith the boldness of our concept?\n",
+      "clean_text": "Such a point of view in forming our govern\nmental bodies and establishing their roles in\nthe effective operation of our community suggests\na responsibility anda votce for alig adult,\nadolescent, teacher, student, and worker A\ntrue partnership might well be unavoidable,\nWould not such an approach be more in keeping\nwith the boldness of our concept?",
+      "mean_confidence": 86.25,
+      "word_boxes": [
+        {
+          "text": "Such",
+          "conf": 95.0,
+          "left": 123,
+          "top": 20,
+          "width": 80,
+          "height": 25
+        },
+        {
+          "text": "a",
+          "conf": 96.0,
+          "left": 231,
+          "top": 27,
+          "width": 15,
+          "height": 18
+        },
+        {
+          "text": "point",
+          "conf": 96.0,
+          "left": 273,
+          "top": 18,
+          "width": 98,
+          "height": 34
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 397,
+          "top": 20,
+          "width": 36,
+          "height": 25
+        },
+        {
+          "text": "view",
+          "conf": 95.0,
+          "left": 461,
+          "top": 18,
+          "width": 81,
+          "height": 27
+        },
+        {
+          "text": "in",
+          "conf": 93.0,
+          "left": 571,
+          "top": 18,
+          "width": 32,
+          "height": 27
+        },
+        {
+          "text": "forming",
+          "conf": 95.0,
+          "left": 633,
+          "top": 18,
+          "width": 138,
+          "height": 35
+        },
+        {
+          "text": "our",
+          "conf": 80.0,
+          "left": 796,
+          "top": 26,
+          "width": 59,
+          "height": 19
+        },
+        {
+          "text": "govern",
+          "conf": 0.0,
+          "left": 883,
+          "top": 26,
+          "width": 144,
+          "height": 27
+        },
+        {
+          "text": "mental",
+          "conf": 95.0,
+          "left": 18,
+          "top": 61,
+          "width": 117,
+          "height": 27
+        },
+        {
+          "text": "bodies",
+          "conf": 94.0,
+          "left": 168,
+          "top": 61,
+          "width": 121,
+          "height": 26
+        },
+        {
+          "text": "and",
+          "conf": 94.0,
+          "left": 336,
+          "top": 63,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "establishing",
+          "conf": 93.0,
+          "left": 440,
+          "top": 61,
+          "width": 247,
+          "height": 35
+        },
+        {
+          "text": "their",
+          "conf": 90.0,
+          "left": 737,
+          "top": 61,
+          "width": 98,
+          "height": 27
+        },
+        {
+          "text": "roles",
+          "conf": 93.0,
+          "left": 860,
+          "top": 62,
+          "width": 102,
+          "height": 26
+        },
+        {
+          "text": "in",
+          "conf": 95.0,
+          "left": 993,
+          "top": 61,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 23,
+          "top": 104,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "effective",
+          "conf": 96.0,
+          "left": 104,
+          "top": 103,
+          "width": 185,
+          "height": 27
+        },
+        {
+          "text": "operation",
+          "conf": 88.0,
+          "left": 312,
+          "top": 104,
+          "width": 185,
+          "height": 34
+        },
+        {
+          "text": "of",
+          "conf": 88.0,
+          "left": 514,
+          "top": 105,
+          "width": 34,
+          "height": 25
+        },
+        {
+          "text": "our",
+          "conf": 96.0,
+          "left": 572,
+          "top": 111,
+          "width": 52,
+          "height": 19
+        },
+        {
+          "text": "community",
+          "conf": 96.0,
+          "left": 650,
+          "top": 104,
+          "width": 185,
+          "height": 35
+        },
+        {
+          "text": "suggests",
+          "conf": 96.0,
+          "left": 861,
+          "top": 106,
+          "width": 164,
+          "height": 33
+        },
+        {
+          "text": "a",
+          "conf": 59.0,
+          "left": 21,
+          "top": 154,
+          "width": 15,
+          "height": 18
+        },
+        {
+          "text": "responsibility",
+          "conf": 59.0,
+          "left": 62,
+          "top": 146,
+          "width": 289,
+          "height": 34
+        },
+        {
+          "text": "anda",
+          "conf": 38.0,
+          "left": 399,
+          "top": 148,
+          "width": 99,
+          "height": 25
+        },
+        {
+          "text": "votce",
+          "conf": 38.0,
+          "left": 523,
+          "top": 146,
+          "width": 102,
+          "height": 27
+        },
+        {
+          "text": "for",
+          "conf": 91.0,
+          "left": 674,
+          "top": 147,
+          "width": 55,
+          "height": 26
+        },
+        {
+          "text": "alig",
+          "conf": 53.0,
+          "left": 777,
+          "top": 147,
+          "width": 75,
+          "height": 32
+        },
+        {
+          "text": "adult,",
+          "conf": 30.0,
+          "left": 903,
+          "top": 147,
+          "width": 119,
+          "height": 33
+        },
+        {
+          "text": "adolescent,",
+          "conf": 95.0,
+          "left": 21,
+          "top": 188,
+          "width": 223,
+          "height": 33
+        },
+        {
+          "text": "teacher,",
+          "conf": 95.0,
+          "left": 295,
+          "top": 189,
+          "width": 158,
+          "height": 32
+        },
+        {
+          "text": "student,",
+          "conf": 93.0,
+          "left": 503,
+          "top": 190,
+          "width": 161,
+          "height": 32
+        },
+        {
+          "text": "and",
+          "conf": 85.0,
+          "left": 714,
+          "top": 191,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "worker",
+          "conf": 85.0,
+          "left": 817,
+          "top": 190,
+          "width": 123,
+          "height": 26
+        },
+        {
+          "text": "A",
+          "conf": 96.0,
+          "left": 1007,
+          "top": 191,
+          "width": 19,
+          "height": 25
+        },
+        {
+          "text": "true",
+          "conf": 77.0,
+          "left": 23,
+          "top": 230,
+          "width": 77,
+          "height": 26
+        },
+        {
+          "text": "partnership",
+          "conf": 87.0,
+          "left": 146,
+          "top": 229,
+          "width": 226,
+          "height": 36
+        },
+        {
+          "text": "might",
+          "conf": 94.0,
+          "left": 417,
+          "top": 230,
+          "width": 100,
+          "height": 34
+        },
+        {
+          "text": "well",
+          "conf": 95.0,
+          "left": 564,
+          "top": 231,
+          "width": 76,
+          "height": 26
+        },
+        {
+          "text": "be",
+          "conf": 93.0,
+          "left": 694,
+          "top": 232,
+          "width": 36,
+          "height": 25
+        },
+        {
+          "text": "unavoidable,",
+          "conf": 85.0,
+          "left": 776,
+          "top": 231,
+          "width": 245,
+          "height": 29
+        },
+        {
+          "text": "Would",
+          "conf": 96.0,
+          "left": 17,
+          "top": 271,
+          "width": 102,
+          "height": 26
+        },
+        {
+          "text": "not",
+          "conf": 91.0,
+          "left": 145,
+          "top": 273,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "such",
+          "conf": 91.0,
+          "left": 250,
+          "top": 273,
+          "width": 78,
+          "height": 25
+        },
+        {
+          "text": "an",
+          "conf": 95.0,
+          "left": 356,
+          "top": 279,
+          "width": 35,
+          "height": 20
+        },
+        {
+          "text": "approach",
+          "conf": 94.0,
+          "left": 419,
+          "top": 274,
+          "width": 161,
+          "height": 33
+        },
+        {
+          "text": "be",
+          "conf": 96.0,
+          "left": 629,
+          "top": 274,
+          "width": 37,
+          "height": 25
+        },
+        {
+          "text": "more",
+          "conf": 91.0,
+          "left": 689,
+          "top": 279,
+          "width": 83,
+          "height": 20
+        },
+        {
+          "text": "in",
+          "conf": 91.0,
+          "left": 823,
+          "top": 272,
+          "width": 31,
+          "height": 26
+        },
+        {
+          "text": "keeping",
+          "conf": 95.0,
+          "left": 881,
+          "top": 273,
+          "width": 143,
+          "height": 35
+        },
+        {
+          "text": "with",
+          "conf": 96.0,
+          "left": 18,
+          "top": 313,
+          "width": 80,
+          "height": 27
+        },
+        {
+          "text": "the",
+          "conf": 93.0,
+          "left": 127,
+          "top": 315,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "boldness",
+          "conf": 96.0,
+          "left": 209,
+          "top": 314,
+          "width": 163,
+          "height": 26
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 396,
+          "top": 315,
+          "width": 37,
+          "height": 25
+        },
+        {
+          "text": "our",
+          "conf": 96.0,
+          "left": 459,
+          "top": 322,
+          "width": 59,
+          "height": 18
+        },
+        {
+          "text": "concept?",
+          "conf": 95.0,
+          "left": 544,
+          "top": 315,
+          "width": 163,
+          "height": 34
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r019",
+      "region_id": "r019",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "re\nThese two statements reflect the proportion\nto which indifference toward our library respon=\nsibilities has grown, Unless we can come to\nrealize and respect the freedoms of our library,\nand to take the initiative for upholding them, the\nfaculty will be driven to buf one alternative-=\n--closing the library after school hours, and\nfaculty supervision of those times when the li-\nbrary is unlocked!\n",
+      "clean_text": "re\nThese two statements reflect the proportion\nto which indifference toward our library respon=\nsibilities has grown, Unless we can come to\nrealize and respect the freedoms of our library,\nand to take the initiative for upholding them, the\nfaculty will be driven to buf one alternative-=\n--closing the library after school hours, and\nfaculty supervision of those times when the li-\nbrary is unlocked!",
+      "mean_confidence": 89.72,
+      "word_boxes": [
+        {
+          "text": "re",
+          "conf": 15.0,
+          "left": 19,
+          "top": 0,
+          "width": 161,
+          "height": 12
+        },
+        {
+          "text": "These",
+          "conf": 96.0,
+          "left": 125,
+          "top": 19,
+          "width": 103,
+          "height": 26
+        },
+        {
+          "text": "two",
+          "conf": 96.0,
+          "left": 256,
+          "top": 20,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "statements",
+          "conf": 96.0,
+          "left": 338,
+          "top": 21,
+          "width": 202,
+          "height": 25
+        },
+        {
+          "text": "reflect",
+          "conf": 96.0,
+          "left": 566,
+          "top": 20,
+          "width": 140,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 736,
+          "top": 21,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "proportion",
+          "conf": 96.0,
+          "left": 817,
+          "top": 19,
+          "width": 204,
+          "height": 34
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 22,
+          "top": 62,
+          "width": 36,
+          "height": 26
+        },
+        {
+          "text": "which",
+          "conf": 96.0,
+          "left": 82,
+          "top": 61,
+          "width": 102,
+          "height": 27
+        },
+        {
+          "text": "indifference",
+          "conf": 96.0,
+          "left": 216,
+          "top": 60,
+          "width": 241,
+          "height": 27
+        },
+        {
+          "text": "toward",
+          "conf": 81.0,
+          "left": 483,
+          "top": 62,
+          "width": 118,
+          "height": 26
+        },
+        {
+          "text": "our",
+          "conf": 95.0,
+          "left": 626,
+          "top": 68,
+          "width": 59,
+          "height": 19
+        },
+        {
+          "text": "library",
+          "conf": 93.0,
+          "left": 717,
+          "top": 61,
+          "width": 137,
+          "height": 35
+        },
+        {
+          "text": "respon=",
+          "conf": 78.0,
+          "left": 880,
+          "top": 68,
+          "width": 143,
+          "height": 28
+        },
+        {
+          "text": "sibilities",
+          "conf": 96.0,
+          "left": 19,
+          "top": 103,
+          "width": 208,
+          "height": 27
+        },
+        {
+          "text": "has",
+          "conf": 96.0,
+          "left": 253,
+          "top": 105,
+          "width": 58,
+          "height": 25
+        },
+        {
+          "text": "grown,",
+          "conf": 96.0,
+          "left": 337,
+          "top": 110,
+          "width": 114,
+          "height": 27
+        },
+        {
+          "text": "Unless",
+          "conf": 57.0,
+          "left": 501,
+          "top": 104,
+          "width": 122,
+          "height": 26
+        },
+        {
+          "text": "we",
+          "conf": 95.0,
+          "left": 668,
+          "top": 110,
+          "width": 39,
+          "height": 19
+        },
+        {
+          "text": "can",
+          "conf": 95.0,
+          "left": 752,
+          "top": 110,
+          "width": 58,
+          "height": 20
+        },
+        {
+          "text": "come",
+          "conf": 78.0,
+          "left": 858,
+          "top": 110,
+          "width": 81,
+          "height": 20
+        },
+        {
+          "text": "to",
+          "conf": 78.0,
+          "left": 987,
+          "top": 105,
+          "width": 35,
+          "height": 24
+        },
+        {
+          "text": "realize",
+          "conf": 95.0,
+          "left": 19,
+          "top": 146,
+          "width": 144,
+          "height": 27
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 190,
+          "top": 147,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "respect",
+          "conf": 96.0,
+          "left": 274,
+          "top": 146,
+          "width": 139,
+          "height": 34
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 442,
+          "top": 146,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "freedoms",
+          "conf": 96.0,
+          "left": 527,
+          "top": 146,
+          "width": 159,
+          "height": 26
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 710,
+          "top": 147,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "our",
+          "conf": 96.0,
+          "left": 772,
+          "top": 153,
+          "width": 60,
+          "height": 18
+        },
+        {
+          "text": "library,",
+          "conf": 94.0,
+          "left": 865,
+          "top": 145,
+          "width": 154,
+          "height": 35
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 19,
+          "top": 189,
+          "width": 57,
+          "height": 26
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 105,
+          "top": 189,
+          "width": 36,
+          "height": 26
+        },
+        {
+          "text": "take",
+          "conf": 96.0,
+          "left": 170,
+          "top": 189,
+          "width": 78,
+          "height": 26
+        },
+        {
+          "text": "the",
+          "conf": 93.0,
+          "left": 276,
+          "top": 189,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "initiative",
+          "conf": 93.0,
+          "left": 353,
+          "top": 187,
+          "width": 181,
+          "height": 28
+        },
+        {
+          "text": "for",
+          "conf": 96.0,
+          "left": 570,
+          "top": 189,
+          "width": 54,
+          "height": 25
+        },
+        {
+          "text": "upholding",
+          "conf": 89.0,
+          "left": 649,
+          "top": 187,
+          "width": 183,
+          "height": 35
+        },
+        {
+          "text": "them,",
+          "conf": 95.0,
+          "left": 851,
+          "top": 183,
+          "width": 87,
+          "height": 44
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 966,
+          "top": 189,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "faculty",
+          "conf": 95.0,
+          "left": 23,
+          "top": 230,
+          "width": 139,
+          "height": 35
+        },
+        {
+          "text": "will",
+          "conf": 94.0,
+          "left": 187,
+          "top": 230,
+          "width": 77,
+          "height": 26
+        },
+        {
+          "text": "be",
+          "conf": 86.0,
+          "left": 297,
+          "top": 232,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "driven",
+          "conf": 86.0,
+          "left": 378,
+          "top": 230,
+          "width": 119,
+          "height": 26
+        },
+        {
+          "text": "to",
+          "conf": 95.0,
+          "left": 526,
+          "top": 231,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "buf",
+          "conf": 67.0,
+          "left": 588,
+          "top": 231,
+          "width": 54,
+          "height": 25
+        },
+        {
+          "text": "one",
+          "conf": 92.0,
+          "left": 668,
+          "top": 237,
+          "width": 60,
+          "height": 19
+        },
+        {
+          "text": "alternative-=",
+          "conf": 69.0,
+          "left": 753,
+          "top": 230,
+          "width": 270,
+          "height": 26
+        },
+        {
+          "text": "--closing",
+          "conf": 74.0,
+          "left": 17,
+          "top": 272,
+          "width": 188,
+          "height": 35
+        },
+        {
+          "text": "the",
+          "conf": 95.0,
+          "left": 255,
+          "top": 273,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "library",
+          "conf": 79.0,
+          "left": 364,
+          "top": 272,
+          "width": 135,
+          "height": 35
+        },
+        {
+          "text": "after",
+          "conf": 95.0,
+          "left": 547,
+          "top": 273,
+          "width": 98,
+          "height": 26
+        },
+        {
+          "text": "school",
+          "conf": 95.0,
+          "left": 671,
+          "top": 272,
+          "width": 114,
+          "height": 26
+        },
+        {
+          "text": "hours,",
+          "conf": 96.0,
+          "left": 816,
+          "top": 273,
+          "width": 120,
+          "height": 32
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 964,
+          "top": 274,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "faculty",
+          "conf": 95.0,
+          "left": 23,
+          "top": 315,
+          "width": 139,
+          "height": 33
+        },
+        {
+          "text": "supervision",
+          "conf": 93.0,
+          "left": 189,
+          "top": 314,
+          "width": 226,
+          "height": 34
+        },
+        {
+          "text": "of",
+          "conf": 93.0,
+          "left": 462,
+          "top": 315,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "those",
+          "conf": 80.0,
+          "left": 527,
+          "top": 314,
+          "width": 98,
+          "height": 26
+        },
+        {
+          "text": "times",
+          "conf": 95.0,
+          "left": 653,
+          "top": 314,
+          "width": 96,
+          "height": 26
+        },
+        {
+          "text": "when",
+          "conf": 96.0,
+          "left": 773,
+          "top": 315,
+          "width": 80,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 93.0,
+          "left": 882,
+          "top": 315,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "li-",
+          "conf": 59.0,
+          "left": 971,
+          "top": 314,
+          "width": 52,
+          "height": 26
+        },
+        {
+          "text": "brary",
+          "conf": 96.0,
+          "left": 22,
+          "top": 358,
+          "width": 98,
+          "height": 33
+        },
+        {
+          "text": "is",
+          "conf": 95.0,
+          "left": 151,
+          "top": 356,
+          "width": 33,
+          "height": 27
+        },
+        {
+          "text": "unlocked!",
+          "conf": 91.0,
+          "left": 210,
+          "top": 357,
+          "width": 180,
+          "height": 26
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r020",
+      "region_id": "r020",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "-Frank Cantey\n",
+      "clean_text": "-Frank Cantey",
+      "mean_confidence": 71.5,
+      "word_boxes": [
+        {
+          "text": "-Frank",
+          "conf": 47.0,
+          "left": 16,
+          "top": 22,
+          "width": 121,
+          "height": 26
+        },
+        {
+          "text": "Cantey",
+          "conf": 96.0,
+          "left": 164,
+          "top": 22,
+          "width": 124,
+          "height": 34
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r021",
+      "region_id": "r021",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "VALUES OF OUR OWN\n",
+      "clean_text": "VALUES OF OUR OWN",
+      "mean_confidence": 95.75,
+      "word_boxes": [
+        {
+          "text": "VALUES",
+          "conf": 96.0,
+          "left": 17,
+          "top": 19,
+          "width": 207,
+          "height": 43
+        },
+        {
+          "text": "OF",
+          "conf": 95.0,
+          "left": 264,
+          "top": 19,
+          "width": 65,
+          "height": 42
+        },
+        {
+          "text": "OUR",
+          "conf": 96.0,
+          "left": 361,
+          "top": 19,
+          "width": 100,
+          "height": 42
+        },
+        {
+          "text": "OWN",
+          "conf": 96.0,
+          "left": 501,
+          "top": 19,
+          "width": 114,
+          "height": 43
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r022",
+      "region_id": "r022",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "| ee\nAre the freedoms which ISS gives to students\nreally creating responsible citizenship?\n\na eEO7O\n",
+      "clean_text": "| ee\nAre the freedoms which ISS gives to students\nreally creating responsible citizenship?\na eEO7O",
+      "mean_confidence": 69.38,
+      "word_boxes": [
+        {
+          "text": "|",
+          "conf": 23.0,
+          "left": 102,
+          "top": 0,
+          "width": 6,
+          "height": 17
+        },
+        {
+          "text": "ee",
+          "conf": 25.0,
+          "left": 151,
+          "top": 0,
+          "width": 83,
+          "height": 5
+        },
+        {
+          "text": "Are",
+          "conf": 96.0,
+          "left": 122,
+          "top": 22,
+          "width": 61,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 212,
+          "top": 21,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "freedoms",
+          "conf": 96.0,
+          "left": 297,
+          "top": 21,
+          "width": 160,
+          "height": 26
+        },
+        {
+          "text": "which",
+          "conf": 95.0,
+          "left": 481,
+          "top": 20,
+          "width": 101,
+          "height": 26
+        },
+        {
+          "text": "ISS",
+          "conf": 94.0,
+          "left": 604,
+          "top": 21,
+          "width": 50,
+          "height": 25
+        },
+        {
+          "text": "gives",
+          "conf": 96.0,
+          "left": 672,
+          "top": 20,
+          "width": 98,
+          "height": 34
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 798,
+          "top": 21,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "students",
+          "conf": 7.0,
+          "left": 860,
+          "top": 21,
+          "width": 162,
+          "height": 25
+        },
+        {
+          "text": "really",
+          "conf": 95.0,
+          "left": 20,
+          "top": 64,
+          "width": 120,
+          "height": 34
+        },
+        {
+          "text": "creating",
+          "conf": 95.0,
+          "left": 166,
+          "top": 63,
+          "width": 165,
+          "height": 34
+        },
+        {
+          "text": "responsible",
+          "conf": 96.0,
+          "left": 357,
+          "top": 63,
+          "width": 227,
+          "height": 34
+        },
+        {
+          "text": "citizenship?",
+          "conf": 96.0,
+          "left": 609,
+          "top": 62,
+          "width": 244,
+          "height": 36
+        },
+        {
+          "text": "a",
+          "conf": 2.0,
+          "left": 16,
+          "top": 105,
+          "width": 1028,
+          "height": 10
+        },
+        {
+          "text": "eEO7O",
+          "conf": 2.0,
+          "left": 980,
+          "top": 95,
+          "width": 64,
+          "height": 20
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r023",
+      "region_id": "r023",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "We at Indian Springs take pridein a govern=\nment that very closely approaches a democratic\none, Our government is more than a figurehead,\nboth in specific duties and in overall functions.\n",
+      "clean_text": "We at Indian Springs take pridein a govern=\nment that very closely approaches a democratic\none, Our government is more than a figurehead,\nboth in specific duties and in overall functions.",
+      "mean_confidence": 93.29,
+      "word_boxes": [
+        {
+          "text": "We",
+          "conf": 95.0,
+          "left": 121,
+          "top": 21,
+          "width": 41,
+          "height": 26
+        },
+        {
+          "text": "at",
+          "conf": 95.0,
+          "left": 187,
+          "top": 21,
+          "width": 35,
+          "height": 26
+        },
+        {
+          "text": "Indian",
+          "conf": 90.0,
+          "left": 255,
+          "top": 20,
+          "width": 116,
+          "height": 27
+        },
+        {
+          "text": "Springs",
+          "conf": 96.0,
+          "left": 396,
+          "top": 20,
+          "width": 143,
+          "height": 35
+        },
+        {
+          "text": "take",
+          "conf": 93.0,
+          "left": 568,
+          "top": 21,
+          "width": 78,
+          "height": 26
+        },
+        {
+          "text": "pridein",
+          "conf": 91.0,
+          "left": 671,
+          "top": 20,
+          "width": 148,
+          "height": 35
+        },
+        {
+          "text": "a",
+          "conf": 90.0,
+          "left": 840,
+          "top": 30,
+          "width": 15,
+          "height": 18
+        },
+        {
+          "text": "govern=",
+          "conf": 88.0,
+          "left": 882,
+          "top": 28,
+          "width": 144,
+          "height": 27
+        },
+        {
+          "text": "ment",
+          "conf": 95.0,
+          "left": 18,
+          "top": 64,
+          "width": 79,
+          "height": 25
+        },
+        {
+          "text": "that",
+          "conf": 89.0,
+          "left": 126,
+          "top": 64,
+          "width": 75,
+          "height": 26
+        },
+        {
+          "text": "very",
+          "conf": 95.0,
+          "left": 249,
+          "top": 70,
+          "width": 81,
+          "height": 27
+        },
+        {
+          "text": "closely",
+          "conf": 96.0,
+          "left": 355,
+          "top": 63,
+          "width": 142,
+          "height": 35
+        },
+        {
+          "text": "approaches",
+          "conf": 91.0,
+          "left": 524,
+          "top": 65,
+          "width": 207,
+          "height": 33
+        },
+        {
+          "text": "a",
+          "conf": 91.0,
+          "left": 777,
+          "top": 73,
+          "width": 15,
+          "height": 17
+        },
+        {
+          "text": "democratic",
+          "conf": 95.0,
+          "left": 819,
+          "top": 64,
+          "width": 207,
+          "height": 27
+        },
+        {
+          "text": "one,",
+          "conf": 95.0,
+          "left": 19,
+          "top": 112,
+          "width": 77,
+          "height": 21
+        },
+        {
+          "text": "Our",
+          "conf": 96.0,
+          "left": 144,
+          "top": 106,
+          "width": 59,
+          "height": 25
+        },
+        {
+          "text": "government",
+          "conf": 94.0,
+          "left": 230,
+          "top": 106,
+          "width": 204,
+          "height": 33
+        },
+        {
+          "text": "is",
+          "conf": 91.0,
+          "left": 487,
+          "top": 105,
+          "width": 32,
+          "height": 27
+        },
+        {
+          "text": "more",
+          "conf": 96.0,
+          "left": 542,
+          "top": 113,
+          "width": 83,
+          "height": 19
+        },
+        {
+          "text": "than",
+          "conf": 96.0,
+          "left": 654,
+          "top": 107,
+          "width": 75,
+          "height": 26
+        },
+        {
+          "text": "a",
+          "conf": 96.0,
+          "left": 757,
+          "top": 115,
+          "width": 15,
+          "height": 17
+        },
+        {
+          "text": "figurehead,",
+          "conf": 96.0,
+          "left": 802,
+          "top": 106,
+          "width": 220,
+          "height": 34
+        },
+        {
+          "text": "both",
+          "conf": 96.0,
+          "left": 22,
+          "top": 149,
+          "width": 77,
+          "height": 25
+        },
+        {
+          "text": "in",
+          "conf": 95.0,
+          "left": 129,
+          "top": 147,
+          "width": 32,
+          "height": 26
+        },
+        {
+          "text": "specific",
+          "conf": 90.0,
+          "left": 188,
+          "top": 147,
+          "width": 164,
+          "height": 35
+        },
+        {
+          "text": "duties",
+          "conf": 95.0,
+          "left": 377,
+          "top": 147,
+          "width": 122,
+          "height": 28
+        },
+        {
+          "text": "and",
+          "conf": 90.0,
+          "left": 524,
+          "top": 150,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "in",
+          "conf": 90.0,
+          "left": 601,
+          "top": 148,
+          "width": 28,
+          "height": 25
+        },
+        {
+          "text": "overall",
+          "conf": 93.0,
+          "left": 648,
+          "top": 149,
+          "width": 139,
+          "height": 26
+        },
+        {
+          "text": "functions.",
+          "conf": 93.0,
+          "left": 821,
+          "top": 149,
+          "width": 200,
+          "height": 28
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r024",
+      "region_id": "r024",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "A clinic soccer game\n\nwith St. Bernard's Schoo! was cheered with enthu-\n\nsiasm by student and faculfy spectators. Scores:\ni-O, St. Bernard's: B-teams, 7=!, {1SS%\n\niSS-~Nionday, Dec. 8.\n\nA-teams,\n",
+      "clean_text": "A clinic soccer game\nwith St. Bernard's Schoo! was cheered with enthu-\nsiasm by student and faculfy spectators. Scores:\ni-O, St. Bernard's: B-teams, 7=!, {1SS%\niSS-~Nionday, Dec. 8.\nA-teams,",
+      "mean_confidence": 81.69,
+      "word_boxes": [
+        {
+          "text": "A",
+          "conf": 93.0,
+          "left": 607,
+          "top": 23,
+          "width": 19,
+          "height": 23
+        },
+        {
+          "text": "clinic",
+          "conf": 95.0,
+          "left": 650,
+          "top": 21,
+          "width": 121,
+          "height": 26
+        },
+        {
+          "text": "soccer",
+          "conf": 95.0,
+          "left": 797,
+          "top": 28,
+          "width": 120,
+          "height": 19
+        },
+        {
+          "text": "game",
+          "conf": 96.0,
+          "left": 944,
+          "top": 28,
+          "width": 79,
+          "height": 27
+        },
+        {
+          "text": "with",
+          "conf": 96.0,
+          "left": 18,
+          "top": 66,
+          "width": 80,
+          "height": 26
+        },
+        {
+          "text": "St.",
+          "conf": 95.0,
+          "left": 123,
+          "top": 67,
+          "width": 46,
+          "height": 25
+        },
+        {
+          "text": "Bernard's",
+          "conf": 71.0,
+          "left": 188,
+          "top": 65,
+          "width": 185,
+          "height": 26
+        },
+        {
+          "text": "Schoo!",
+          "conf": 81.0,
+          "left": 398,
+          "top": 64,
+          "width": 116,
+          "height": 26
+        },
+        {
+          "text": "was",
+          "conf": 96.0,
+          "left": 545,
+          "top": 71,
+          "width": 60,
+          "height": 19
+        },
+        {
+          "text": "cheered",
+          "conf": 96.0,
+          "left": 629,
+          "top": 65,
+          "width": 140,
+          "height": 24
+        },
+        {
+          "text": "with",
+          "conf": 93.0,
+          "left": 795,
+          "top": 63,
+          "width": 79,
+          "height": 26
+        },
+        {
+          "text": "enthu-",
+          "conf": 44.0,
+          "left": 902,
+          "top": 64,
+          "width": 121,
+          "height": 24
+        },
+        {
+          "text": "siasm",
+          "conf": 91.0,
+          "left": 21,
+          "top": 107,
+          "width": 101,
+          "height": 27
+        },
+        {
+          "text": "by",
+          "conf": 95.0,
+          "left": 147,
+          "top": 109,
+          "width": 36,
+          "height": 33
+        },
+        {
+          "text": "student",
+          "conf": 96.0,
+          "left": 210,
+          "top": 108,
+          "width": 140,
+          "height": 25
+        },
+        {
+          "text": "and",
+          "conf": 92.0,
+          "left": 379,
+          "top": 108,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "faculfy",
+          "conf": 92.0,
+          "left": 465,
+          "top": 106,
+          "width": 124,
+          "height": 34
+        },
+        {
+          "text": "spectators.",
+          "conf": 94.0,
+          "left": 610,
+          "top": 106,
+          "width": 219,
+          "height": 34
+        },
+        {
+          "text": "Scores:",
+          "conf": 95.0,
+          "left": 881,
+          "top": 106,
+          "width": 137,
+          "height": 25
+        },
+        {
+          "text": "i-O,",
+          "conf": 78.0,
+          "left": 216,
+          "top": 149,
+          "width": 70,
+          "height": 31
+        },
+        {
+          "text": "St.",
+          "conf": 68.0,
+          "left": 314,
+          "top": 149,
+          "width": 55,
+          "height": 26
+        },
+        {
+          "text": "Bernard's:",
+          "conf": 74.0,
+          "left": 399,
+          "top": 147,
+          "width": 200,
+          "height": 32
+        },
+        {
+          "text": "B-teams,",
+          "conf": 88.0,
+          "left": 651,
+          "top": 148,
+          "width": 159,
+          "height": 31
+        },
+        {
+          "text": "7=!,",
+          "conf": 74.0,
+          "left": 838,
+          "top": 147,
+          "width": 77,
+          "height": 31
+        },
+        {
+          "text": "{1SS%",
+          "conf": 0.0,
+          "left": 949,
+          "top": 147,
+          "width": 71,
+          "height": 25
+        },
+        {
+          "text": "iSS-~Nionday,",
+          "conf": 18.0,
+          "left": 130,
+          "top": 24,
+          "width": 240,
+          "height": 33
+        },
+        {
+          "text": "Dec.",
+          "conf": 86.0,
+          "left": 396,
+          "top": 24,
+          "width": 77,
+          "height": 25
+        },
+        {
+          "text": "8.",
+          "conf": 88.0,
+          "left": 500,
+          "top": 24,
+          "width": 36,
+          "height": 26
+        },
+        {
+          "text": "A-teams,",
+          "conf": 89.0,
+          "left": 19,
+          "top": 151,
+          "width": 161,
+          "height": 29
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r025",
+      "region_id": "r025",
+      "page_id": "issue_test_p002",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "\"What habit has made easy and necessary to\nadulfs may become genuine restriction to those\nwhose spontaneity is our only hope for discover-\n",
+      "clean_text": "\"What habit has made easy and necessary to\nadulfs may become genuine restriction to those\nwhose spontaneity is our only hope for discover-",
+      "mean_confidence": 91.17,
+      "word_boxes": [
+        {
+          "text": "\"What",
+          "conf": 73.0,
+          "left": 124,
+          "top": 18,
+          "width": 97,
+          "height": 27
+        },
+        {
+          "text": "habit",
+          "conf": 95.0,
+          "left": 249,
+          "top": 17,
+          "width": 99,
+          "height": 27
+        },
+        {
+          "text": "has",
+          "conf": 95.0,
+          "left": 376,
+          "top": 19,
+          "width": 58,
+          "height": 26
+        },
+        {
+          "text": "made",
+          "conf": 96.0,
+          "left": 457,
+          "top": 20,
+          "width": 81,
+          "height": 25
+        },
+        {
+          "text": "easy",
+          "conf": 92.0,
+          "left": 564,
+          "top": 26,
+          "width": 80,
+          "height": 26
+        },
+        {
+          "text": "and",
+          "conf": 92.0,
+          "left": 692,
+          "top": 20,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "necessary",
+          "conf": 95.0,
+          "left": 775,
+          "top": 25,
+          "width": 185,
+          "height": 28
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 988,
+          "top": 20,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "adulfs",
+          "conf": 79.0,
+          "left": 20,
+          "top": 60,
+          "width": 119,
+          "height": 26
+        },
+        {
+          "text": "may",
+          "conf": 92.0,
+          "left": 183,
+          "top": 67,
+          "width": 61,
+          "height": 27
+        },
+        {
+          "text": "become",
+          "conf": 96.0,
+          "left": 271,
+          "top": 62,
+          "width": 121,
+          "height": 24
+        },
+        {
+          "text": "genuine",
+          "conf": 83.0,
+          "left": 418,
+          "top": 60,
+          "width": 141,
+          "height": 34
+        },
+        {
+          "text": "restriction",
+          "conf": 94.0,
+          "left": 606,
+          "top": 60,
+          "width": 226,
+          "height": 27
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 860,
+          "top": 62,
+          "width": 36,
+          "height": 25
+        },
+        {
+          "text": "those",
+          "conf": 96.0,
+          "left": 924,
+          "top": 62,
+          "width": 99,
+          "height": 26
+        },
+        {
+          "text": "whose",
+          "conf": 96.0,
+          "left": 16,
+          "top": 103,
+          "width": 102,
+          "height": 24
+        },
+        {
+          "text": "spontaneity",
+          "conf": 88.0,
+          "left": 144,
+          "top": 102,
+          "width": 227,
+          "height": 34
+        },
+        {
+          "text": "is",
+          "conf": 94.0,
+          "left": 401,
+          "top": 102,
+          "width": 33,
+          "height": 26
+        },
+        {
+          "text": "our",
+          "conf": 95.0,
+          "left": 457,
+          "top": 109,
+          "width": 59,
+          "height": 19
+        },
+        {
+          "text": "only",
+          "conf": 96.0,
+          "left": 541,
+          "top": 103,
+          "width": 81,
+          "height": 33
+        },
+        {
+          "text": "hope",
+          "conf": 96.0,
+          "left": 649,
+          "top": 104,
+          "width": 80,
+          "height": 32
+        },
+        {
+          "text": "for",
+          "conf": 93.0,
+          "left": 757,
+          "top": 103,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "discover-",
+          "conf": 69.0,
+          "left": 837,
+          "top": 102,
+          "width": 187,
+          "height": 27
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "review_artifacts": {
+    "overlay_path": "data/output_poc/run_20260611_180246/overlays/page_002_overlay.png",
+    "text_report_path": "data/output_poc/run_20260611_180246/reports/page_002_ocr_report.txt",
+    "contact_sheet_path": "data/output_poc/run_20260611_180246/reports/page_002_crop_contact_sheet.png"
+  },
+  "warnings": [],
+  "errors": []
+}

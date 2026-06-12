@@ -1,0 +1,389 @@
+Page 4 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_180246/rendered_pages/page_004.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: unknown | Raw label: abandon
+Confidence: 0.841
+Box: [217, 278, 351, 314]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r001_unknown_conf_0p84.png
+Should OCR: True
+OCR confidence: 96.0
+
+Page 4
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: unknown | Raw label: abandon
+Confidence: 0.843
+Box: [1119, 277, 1361, 315]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r002_unknown_conf_0p84.png
+Should OCR: True
+OCR confidence: 87.0
+
+The ISSINFO
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: unknown | Raw label: abandon
+Confidence: 0.896
+Box: [2000, 279, 2286, 313]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r003_unknown_conf_0p90.png
+Should OCR: True
+OCR confidence: 95.0
+
+December 1958
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: article_text | Raw label: plain text
+Confidence: 0.927
+Box: [1288, 351, 2306, 437]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r004_article_text_conf_0p93.png
+Should OCR: True
+OCR confidence: 59.71
+
+a House for dinner, and generally show us the
+ropes.
+. Pe Te ee a a Te
+
+--------------------------------------------------------------------------------
+Region: r005
+Label: headline | Raw label: title
+Confidence: 0.938
+Box: [182, 386, 1212, 482]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r005_headline_conf_0p94.png
+Should OCR: True
+OCR confidence: 92.33
+
+Marehing Through Harvard
+
+--------------------------------------------------------------------------------
+Region: r006
+Label: article_text | Raw label: plain text
+Confidence: 0.973
+Box: [1290, 440, 2309, 855]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r006_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 88.18
+
+I know you are wondering how we are faring
+academically. We seem to have had a good back—
+ground in everything at ISS. The only difference
+is the greater bulk of work up here. Many of
+the boys stay up regularly until three or four
+o'clock in the morning to work. I! can thank the
+extended Jights-out last year for my wisdom in
+that area. J! always try to wind up about 12 and
+get to bed, and consequently have to budget my
+time during the day.
+_ = a
+
+--------------------------------------------------------------------------------
+Region: r007
+Label: headline | Raw label: title
+Confidence: 0.743
+Box: [295, 532, 1119, 596]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r007_headline_conf_0p74.png
+Should OCR: True
+OCR confidence: 94.75
+
+SHERMAN HITS IVY LEAGUE
+
+--------------------------------------------------------------------------------
+Region: r008
+Label: article_text | Raw label: plain text
+Confidence: 0.979
+Box: [197, 644, 1214, 939]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r008_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 88.65
+
+This is the first ina series of articles
+about various colleges and universities which
+Indian Springs Alumni are attending. It is the
+aim in printing these articles to give descrip=
+tions and impressions of these schools for the
+benefit of students (and their parents) who may
+be interested in attending them,
+am.
+
+--------------------------------------------------------------------------------
+Region: r009
+Label: article_text | Raw label: plain text
+Confidence: 0.972
+Box: [1289, 857, 2311, 1191]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r009_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 83.23
+
+ee ,
+} tried out for the big Glee Club, but did
+not make it. However, J did make the Freshman
+Glee Club, and have been made Head ‘Manager. The
+Freshman Glee Club is vastly inferior to ISS,
+and the Harvard Glee Club is not really too su~
+perior. When you get away from ISS, you see
+that the Glee Club was one of the most rewarding
+experiences there.
+sy
+
+--------------------------------------------------------------------------------
+Region: r010
+Label: article_text | Raw label: plain text
+Confidence: 0.967
+Box: [196, 941, 1213, 1109]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r010_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 92.88
+
+The material about Harvard in this article
+comes from Bobby Sherman, former ISS Mayor,
+class of '58, The article is made up of portions
+from two letters received from Sherman this year.
+
+--------------------------------------------------------------------------------
+Region: r011
+Label: article_text | Raw label: plain text
+Confidence: 0.950
+Box: [197, 1192, 1215, 1317]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r011_article_text_conf_0p95.png
+Should OCR: True
+OCR confidence: 87.43
+
+Since it is after midnight now, and every-—
+one is still up, | decided to take this oppor-
+tunity to write,
+
+--------------------------------------------------------------------------------
+Region: r012
+Label: article_text | Raw label: plain text
+Confidence: 0.962
+Box: [1292, 1192, 2312, 1361]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r012_article_text_conf_0p96.png
+Should OCR: True
+OCR confidence: 82.78
+
+eine wees eae see
+Harvard is all it is cracked up fo be. Of
+course it is quite rigorous--too rigorous in
+fact to allow for sufficient thinking. That is
+really the only objection | have to Harvard.
+
+--------------------------------------------------------------------------------
+Region: r013
+Label: article_text | Raw label: plain text
+Confidence: 0.979
+Box: [195, 1320, 1217, 1822]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r013_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 86.61
+
+no BO
+lt is very hard to start describing Harvard
+at any particular point. First of all, it is
+huget All of the Freshmen are housed in the
+Yard, which reeks of tradition. | have one
+class in a building which stands next door to
+Longfellow’s house, and not long ago, I! found
+Theodore Roosevelt's name carved into a stone in
+a very unobtrusive place. Some of fhe dorms are
+old. Several of them antedate the Revolution,
+but they have all been remodeled. We had the
+good fortune of getting a relatively new dorm
+(1920), and we are very satisfied,
+
+--------------------------------------------------------------------------------
+Region: r014
+Label: article_text | Raw label: plain text
+Confidence: 0.944
+Box: [1290, 1441, 2312, 1657]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r014_article_text_conf_0p94.png
+Should OCR: True
+OCR confidence: 87.55
+
+The !SSINFO editors would like to request
+that other Alumni contribute their impressions
+of college tife. Your experiences are an in-
+valueable aid to ISS Seniors selecting a college
+or university to attend,
+
+--------------------------------------------------------------------------------
+Region: r015
+Label: headline | Raw label: title
+Confidence: 0.732
+Box: [1294, 1728, 1954, 1772]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r015_headline_conf_0p73.png
+Should OCR: True
+OCR confidence: 86.83
+
+PAGEANT ~ Continued from page !
+
+--------------------------------------------------------------------------------
+Region: r016
+Label: article_text | Raw label: plain text
+Confidence: 0.972
+Box: [1296, 1782, 2341, 2117]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r016_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 87.15
+
+Mann, flute; Barry Shank, trumpet;~-al! three of
+the Birmingham Symphony; Walter Moeck, trumpet, }
+and director of the Birmingham Pops Orchestra;
+and William Leon, trumpet, of Howard College.
+Student accompanists wil! be Joe Hamner, organ,
+and Neely Bruce, piano, Mary Lynn Draper,
+daughter of ISS French teacher, will be the so=
+loist featured in "O Holy Night."
+oe _
+
+--------------------------------------------------------------------------------
+Region: r017
+Label: article_text | Raw label: plain text
+Confidence: 0.978
+Box: [198, 1824, 1217, 2072]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r017_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 84.24
+
+Fe OO é OE
+One facet of Harvard which surprised me a
+great deal, after hearing the complaints from
+Preston and Badham, was that we have excellent
+food. The food here is actually better than at
+ISS. It is provided in untimited abundance, and
+in much more variety than at JSS,
+
+--------------------------------------------------------------------------------
+Region: r018
+Label: article_text | Raw label: plain text
+Confidence: 0.944
+Box: [202, 2075, 1217, 2243]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r018_article_text_conf_0p94.png
+Should OCR: True
+OCR confidence: 77.93
+
+EE On
+iy favorite course is entitled "A Historical
+Introduction to the Physical Sciences," and it
+is about one-third Science, one-third history,
+and a third philosophy. | enjoy it tremendousiy$
+
+--------------------------------------------------------------------------------
+Region: r019
+Label: article_text | Raw label: plain text
+Confidence: 0.977
+Box: [1299, 2119, 2322, 2918]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r019_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 89.64
+
+a
+The background music for the final part of
+the program is "The Christmas Crib” by Roy Ring-
+wald, A student has pictured the scene as "A
+desolate stable ona chill winter night long ago.
+The Glee Club, singing in the background, poetic-
+ly describes the scene as an off-stage narrator
+unfolds the story, The scene gradually bright=
+ens, and one feels as though he were actually
+present in the stable, Mary and Joseph. appear
+and enter the stable quietly. Suddenly, a bril-
+liant star is seen overhead and its brilliance
+causes the alien darkness to assume a more gen-
+tle bearing. Angels, shepherds, and wise men
+appear in turn and knee! reverently to worship.
+As the various characters enter, the Glee Club
+establishes the corresponding mood. After the
+final scene, the audience goes out quietly."
+The traditional collection for New Hope School
+will be taken during the program,
+
+--------------------------------------------------------------------------------
+Region: r020
+Label: article_text | Raw label: plain text
+Confidence: 0.953
+Box: [199, 2245, 1221, 2587]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r020_article_text_conf_0p95.png
+Should OCR: True
+OCR confidence: 80.65
+
+a A rr ae
+4 was gratified to find, when | got up here,
+that Harvard isn't the cruel, impersonal, harsh
+diploma-mi!! which Wyatt characterized it as,
+The first week, my faculfy advisor had me down
+to his house for tea. The upperclassmen whom
+Buddy and | met before we left home seem to feel
+an obligation to make us feel at home, and they
+have gone out of their way to invite us down to
+enc sen te ES LE ET SI TE
+
+--------------------------------------------------------------------------------
+Region: r021
+Label: headline | Raw label: title
+Confidence: 0.664
+Box: [201, 2651, 878, 2695]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r021_headline_conf_0p66.png
+Should OCR: True
+OCR confidence: 86.83
+
+MARRIAGE — Continued from page |
+
+--------------------------------------------------------------------------------
+Region: r022
+Label: article_text | Raw label: plain text
+Confidence: 0.267
+Box: [201, 2651, 878, 2695]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r022_article_text_conf_0p27.png
+Should OCR: True
+OCR confidence: 86.83
+
+MARRIAGE — Continued from page |
+
+--------------------------------------------------------------------------------
+Region: r023
+Label: article_text | Raw label: plain text
+Confidence: 0.963
+Box: [202, 2709, 1222, 2836]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r023_article_text_conf_0p96.png
+Should OCR: True
+OCR confidence: 80.0
+
+versity of Leval in Quebec. The couple will be
+married in Berginfield and will return to the
+campus after the holidays.
+a. oa Pp ene
+
+--------------------------------------------------------------------------------
+Region: r024
+Label: article_text | Raw label: plain text
+Confidence: 0.977
+Box: [203, 2838, 1224, 3092]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r024_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 84.91
+
+ie ei ee i Aa
+Mr. MacDonald B. Fleming revealed a few
+days ago his engagement to Miss Ima Jean Culbert-
+son of Lebanon, Tennessee. Air. Fleming says
+that the marriage wil! probably take place next
+July. Miss Culbertson teaches chemistry and
+biology at Cumberiand University.
+
+--------------------------------------------------------------------------------
+Region: r025
+Label: article_text | Raw label: plain text
+Confidence: 0.967
+Box: [1300, 2921, 2321, 3089]
+Crop: data/output_poc/run_20260611_180246/crops/page_004/page_004_r025_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 85.08
+
+Total community effort has, in past years,
+produced stirring performances and has never
+failed to accomplish a beauty of heart-warming
+proportions-=both visually and ecoustically.

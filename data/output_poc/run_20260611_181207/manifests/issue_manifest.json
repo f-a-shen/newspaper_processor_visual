@@ -1,0 +1,22 @@
+{
+  "issue_id": "issue_test",
+  "run_id": "run_20260611_181207",
+  "created_at": "2026-06-11 18:13:20",
+  "pipeline": "notebook_poc_doclayout_yolo_crop_ocr_manifest",
+  "input_path": "data/input/sample1.pdf",
+  "page_manifest_paths": [
+    "data/output_poc/run_20260611_181207/manifests/page_001_manifest.json",
+    "data/output_poc/run_20260611_181207/manifests/page_002_manifest.json",
+    "data/output_poc/run_20260611_181207/manifests/page_003_manifest.json",
+    "data/output_poc/run_20260611_181207/manifests/page_004_manifest.json",
+    "data/output_poc/run_20260611_181207/manifests/page_005_manifest.json",
+    "data/output_poc/run_20260611_181207/manifests/page_006_manifest.json",
+    "data/output_poc/run_20260611_181207/manifests/page_007_manifest.json",
+    "data/output_poc/run_20260611_181207/manifests/page_008_manifest.json"
+  ],
+  "notes": [
+    "This is a physical segmentation MVP.",
+    "No LLM logical stitching was performed.",
+    "Regions are detector boxes plus crops plus local OCR."
+  ]
+}

@@ -1,0 +1,223 @@
+Page 1 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_181207/rendered_pages/page_001.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: unknown | Raw label: abandon
+Confidence: 0.250
+Box: [2326, 185, 2603, 269]
+Crop: data/output_poc/run_20260611_181207/crops/page_001/page_001_r001_unknown_conf_0p25.png
+Should OCR: True
+OCR confidence: 90.0
+
+ISSUE 6
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: unknown | Raw label: table
+Confidence: 0.770
+Box: [125, 343, 2643, 4116]
+Crop: data/output_poc/run_20260611_181207/crops/page_001/page_001_r002_unknown_conf_0p77.png
+Should OCR: True
+OCR confidence: 93.63
+
+THE
+WOODWARD POST
+STOP the Remakes: The Downfall of Imagination
+Image: Dylan Zanotti, ‘28
+na fast moving age where new
+media and cinema are continuously
+needed, many mainstream compa-
+nies like Disney, the company that once
+roduced original movies every other
+year, has turned to producing remakes
+rnd or sequels. Now, this is not to say
+at original films aren’t being made,
+ut more so that previous shows and
+-ompanies that only made original
+orks are having a creativity downfall.
+While Disney is not the only one doing
+is, they are certainly a major contrib-
+tor.
+his isn’t the first time Disney has
+ried to make live action remakes. The
+Jungle Book being the first in 1994,
+and only two years after that was 101
+IDalamations. But, the question isn’t
+hy Disney has only recently started
+making remakes, but why aren’t they
+replacing them with more original, new
+stories?
+The answer? It may vary. With the
+rise of AL, writers and animators’ jobs
+are both at risk. Instead of hiring more
+people, they are turning to Al to gen-
+erate stories and animation in general.
+Already, advertisements are making
+images and videos with Al instead of
+vetting people to make them. This is
+e same for the film industry. With the
+rise of competition, quantity usually
+ins over quality. Instead of spending
+years writing scripts and making anima-
+ions, they use movies that made them
+successful in the past.
+IN THIS ISSUE...
+Open Letters from the
+Kighth Graders (Pages 2,
+SARAH KHAMIS “25
+However, is this necessarily a bad
+thing? Some of the live action
+movies are somewhat enjoyable
+with new music and the same char-
+acters people loved watching when
+they were growing up. Did I enjoy
+listening to “Uncharted Waters”
+from The Little Mermaid remake
+for hours upon hours because my
+friend made me? Well, no notin
+particular, but that is not the point.
+The point is that because they are
+replacing remakes with different
+movies, people don’t get as excited
+about them anymore. Even just
+making sequels is a better option
+than remakes. In the industry,
+sometimes they have a higher
+chance of making money if they just
+made a sequel because a new movie
+has a higher chance of flopping.
+Inside Out 2, Frozen 2, and Moana
+2 all made a substantial amount of
+money.
+Similarly, other cartoons have nose
+dived into the realm of remakes.
+The most notable are ( yes, these
+are just the ones I’ve seen or re-
+member): My Little Pony, Monster
+High, Duck Tales, Scooby-Doo,
+and many, many more. Some, like
+Monster High, rework all their
+What is the 50501
+Movement? (Page 2)
+“Polite Politics” a poem by Julia Gale “25
+This poem won a National Scholastic award entitled American
+Voices award, winning Julia Gale a scholarship and a place next to
+authors like Stephen King and Sylvia Plath.
+Tused to keep my mouth shut,
+7 zipped and locked with the key thrown away.
+L used to apologize for speaking
+about politics, I’d switch the topic to ballet,
+But in light of recent events,
+I’ve realized there’s no space for politeness in politics.
+I will no longer apologize for my rights.
+I will no longer apologize for fueling the fire of the fight.
+I will never again apologize for voting anything other than “right.”
+You have voted away your rights
+Therefore you have voted away your life
+| You have voted away my rights,
+Voted away my life
+3) You have voted away our rights, ripping away our lives.
+character’s personalities, designs,
+and the overall plot until the only
+similarities are the name of the
+show and characters. This is not
+necessarily a bad thing, especial-
+ly since newer shows are more
+inclusive and have a diverse cast.
+But, when you change already well
+established characters instead of
+creating new ones, older fans might
+not appreciate the differences.
+Remakes can be a good thing, but
+there should be a balance between
+remakes and just simply putting
+in the effort to make new movies.
+Now, although cartoons and other
+shows are being remade, other com
+panies, both indie and older film
+studios are still producing creative
+films. These companies are carrying}
+the film industry with new, original
+plots and themes. Some of which
+don’t get advertised as much as big-
+ger companies and therefore, more
+people don’t go to them. Overall,
+if remakes are made well they can
+be enjoyable, but I believe if more
+companies try to spend time making
+new plots and characters for their
+movies, their fans would appreci-
+ate-and therefore watch it more.
+Barry Bonds Should be
+Inducted into the Baseball
+Hall of Fame (Page 7)
+And Many More...
+And I await the day you realize
+when you fall to your knees and apologize.
+Begging for forgiveness doesn’t look good on you.
+The ribbon of my body’s rights has become untied.
+Tying my tubes is the only option | have not tried.
+Because there are common misconceptions about conception:
+“IUDs and Condoms work, don’t worry!”
+“Oh, you’re pregnant? Good luck!”
+“Baby Daddy disappeared? That’s common.”
+My ovaries cry out, they’ve lost control.
+My uterus is shaking, nervous, a half-mast flagpole.
+If] choose to terminate, to jail P’'ll go.
+If] can’t care for my child, Pll be separated from the little soul.
+There’s no winning for women in this game of money men,
+They know all the little tricks, they know the secrets to win.
+But it isn’t just our bodies that are being broken.
+Will I have to say goodbye to the idea of wives?
+Will my wedding band wrap around my neck and choke all of the
+love out of my lungs?
+Will the rainbows in the sky falter and fade, leaving only dark
+clouds and continuous rain?
+Prideful politicians don’t realize their actions affect the whole sky.
+They will be soaked with the deluge of hate along with the rest of
+us.
+You shudder at the thought ofa boy wanting to be a girl
+You preach “Healthcare is everywhere!”
+But on them, you shut the door.
+My neighbor, coworker, classmate, my friend,
+Will their time in “Freedom’s Country” soon come to an end?
+Their diets, life habits, and races aside,
+Inside their hearts, flesh and blood humans reside.
+Don’t treat them like cattle, throw them in with the dogs,
+Don’t ruin their lives to create a Caucasian catalog
+This country was built on curiosity
+But when I look around all I see is animosity.
+Hostility, hatred, political views manipulated.
+These dishonesties and monstrosities plague hearts of generosity.
+Tused to keep my mouth shut,
+zipped and locked with the key thrown away.
+But now I never apologize for speaking
+about politics, I never let the topic stray.
+Now in light of recent events
+I realize there should always be space for politeness in politics.
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: article_text | Raw label: plain text
+Confidence: 0.245
+Box: [1766, 1527, 2608, 1655]
+Crop: data/output_poc/run_20260611_181207/crops/page_001/page_001_r003_article_text_conf_0p25.png
+Should OCR: True
+OCR confidence: 93.03
+
+I will no longer apologize for my rights.
+I will no longer apologize for fueling the fire of the fight.
+I will never again apologize for voting anything other than “right.”
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: headline | Raw label: title
+Confidence: 0.636
+Box: [763, 2077, 1077, 2127]
+Crop: data/output_poc/run_20260611_181207/crops/page_001/page_001_r004_headline_conf_0p64.png
+Should OCR: True
+OCR confidence: 80.33
+
+SARAH KHAMIS “25

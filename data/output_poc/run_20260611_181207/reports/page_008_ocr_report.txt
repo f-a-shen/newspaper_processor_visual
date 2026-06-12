@@ -1,0 +1,256 @@
+Page 8 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_181207/rendered_pages/page_008.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: headline | Raw label: title
+Confidence: 0.826
+Box: [120, 179, 840, 267]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r001_headline_conf_0p83.png
+Should OCR: True
+OCR confidence: 96.0
+
+GRADUATION ISSUE
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: unknown | Raw label: abandon
+Confidence: 0.826
+Box: [2336, 187, 2591, 262]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r002_unknown_conf_0p83.png
+Should OCR: True
+OCR confidence: 96.0
+
+PAGES
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: headline | Raw label: title
+Confidence: 0.814
+Box: [136, 335, 541, 386]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r003_headline_conf_0p81.png
+Should OCR: True
+OCR confidence: 95.0
+
+| Letter From the Editor:
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: article_text | Raw label: plain text
+Confidence: 0.848
+Box: [141, 431, 1255, 569]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r004_article_text_conf_0p85.png
+Should OCR: True
+OCR confidence: 94.74
+
+To the readers, writers, and overall community of Springs, this is my final
+Letter from the Editor. Whether anyone reads this part or not, | thought it was
+important to leave all of you with a sort of goodbye.
+
+--------------------------------------------------------------------------------
+Region: r005
+Label: headline | Raw label: title
+Confidence: 0.202
+Box: [1617, 471, 2223, 629]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r005_headline_conf_0p20.png
+Should OCR: True
+OCR confidence: 95.89
+
+Meet the Staff For this Issue!
+Editor-in-Chief:
+Sarah Khamis
+
+--------------------------------------------------------------------------------
+Region: r006
+Label: article_text | Raw label: plain text
+Confidence: 0.750
+Box: [139, 571, 1246, 844]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r006_article_text_conf_0p75.png
+Should OCR: True
+OCR confidence: 94.24
+
+1am not particularly good at goodbyes, but really I don’t know anyone who is.
+Sometimes goodbyes are sudden or unexpected, leaving you startled or un-
+balanced. Other times, like graduation goodbyes or last summer hugs before
+heading offto college goodbyes are always expected, but nevertheless can be
+just as equally sad. To say goodbye to something, means an ending. But at the
+same time, it also means the start of something new.
+
+--------------------------------------------------------------------------------
+Region: r007
+Label: article_text | Raw label: plain text
+Confidence: 0.818
+Box: [138, 847, 1248, 1071]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r007_article_text_conf_0p82.png
+Should OCR: True
+OCR confidence: 93.34
+
+While yes, I am saying goodbye to this wonderful campus full of life both in
+its environment and its community who never cease to amaze me every day, I
+along with all the other Seniors are welcoming in a new era in our lives. And I
+know with a foundation such as Springs, we will all make it far in life no matter
+what each of us do.
+
+--------------------------------------------------------------------------------
+Region: r008
+Label: article_text | Raw label: plain text
+Confidence: 0.803
+Box: [138, 1075, 1251, 1348]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r008_article_text_conf_0p80.png
+Should OCR: True
+OCR confidence: 93.49
+
+And yes, I know this is a very corny and predictable way to write my final good-
+bye as Editor-In-Chief, but after this printed issue goes out and you either
+make it to the end of the newspaper or give up at the first article’s paragraph,
+T along with all the other officers and writers of The Woodward Post will only
+become a memory tied to the archives or hopefully forever in the digital space.
+Whatever it will end up being, it is still a goodbye nevertheless.
+
+--------------------------------------------------------------------------------
+Region: r009
+Label: article_text | Raw label: plain text
+Confidence: 0.380
+Box: [136, 1351, 1251, 1759]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r009_article_text_conf_0p38.png
+Should OCR: True
+OCR confidence: 94.18
+
+But this goodbye also involves a whole lot of thanks. Firstly, to Mr. Griffin who
+has helped The Woodward Post be what it is today and whose dedication to
+journalism and the pursuit of knowledge is truly commendable. To Alex, who
+was the Publisher for this year, and has been my friend for all of high school,
+your persistence and dedication is one of the main reasons we were able to
+print this year. To Syla, whose hard work and genuine passion | admire every
+time I see Syla’s graphic design work. To Duncan, who consistently wrote and
+edited other articles for every issue, | know from your work ethic that you will
+make an excellent Editor-In-Chief.
+
+--------------------------------------------------------------------------------
+Region: r010
+Label: article_text | Raw label: plain text
+Confidence: 0.201
+Box: [138, 1535, 1247, 1759]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r010_article_text_conf_0p20.png
+Should OCR: True
+OCR confidence: 90.59
+
+Ye
+ne “ -
+your persistence and dedication is one of the main reasons we were able to
+print this year. To Syla, whose hard work and genuine passion | admire every
+time I see Syla’s graphic design work. To Duncan, who consistently wrote and
+edited other articles for every issue, | know from your work ethic that you will
+make an excellent Editor-In-Chief.
+
+--------------------------------------------------------------------------------
+Region: r011
+Label: article_text | Raw label: plain text
+Confidence: 0.492
+Box: [139, 1761, 1232, 2086]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r011_article_text_conf_0p49.png
+Should OCR: True
+OCR confidence: 93.89
+
+Now, as I have already hinted at, here are The Woodward Post’s next leaders:
+Editor-In-Chief: Duncan Holditch
+Copy Editor: Hopper Akins
+Publisher: Jett Waara
+Graphic Designer: Josie Buder
+Again, thank you all for reading this newspaper! I look forward to seeing the
+future of The Woodward Post!
+
+--------------------------------------------------------------------------------
+Region: r012
+Label: article_text | Raw label: plain text
+Confidence: 0.815
+Box: [138, 2128, 675, 2179]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r012_article_text_conf_0p82.png
+Should OCR: True
+OCR confidence: 68.33
+
+Sarah Khamis, Editor in Chief ‘25
+
+--------------------------------------------------------------------------------
+Region: r013
+Label: headline | Raw label: title
+Confidence: 0.817
+Box: [142, 2236, 442, 2318]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r013_headline_conf_0p82.png
+Should OCR: True
+OCR confidence: 96.0
+
+AP Exams
+
+--------------------------------------------------------------------------------
+Region: r014
+Label: article_text | Raw label: plain text
+Confidence: 0.808
+Box: [1576, 2222, 2568, 2372]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r014_article_text_conf_0p81.png
+Should OCR: True
+OCR confidence: 95.0
+
+Questions? Comments? Concerns? Complaints? Letters for
+the Editor? Theories as to why the snakes won't leave me
+alone?
+
+--------------------------------------------------------------------------------
+Region: r015
+Label: article_text | Raw label: plain text
+Confidence: 0.596
+Box: [1205, 2380, 1414, 2944]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r015_article_text_conf_0p60.png
+Should OCR: True
+OCR confidence: 95.83
+
+CALCULUS
+SPANISH
+CHINESE
+BIOLOGY
+CHEMISTRY
+STATISTICS
+ENGLISH
+FRENCH
+HISTORY
+PHYSICS
+MUSIC THEORY
+
+--------------------------------------------------------------------------------
+Region: r016
+Label: article_text | Raw label: plain text
+Confidence: 0.715
+Box: [1579, 2422, 1784, 2471]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r016_article_text_conf_0p72.png
+Should OCR: True
+OCR confidence: 96.0
+
+Contact Us!
+
+--------------------------------------------------------------------------------
+Region: r017
+Label: article_text | Raw label: plain text
+Confidence: 0.650
+Box: [1576, 2523, 2602, 2771]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r017_article_text_conf_0p65.png
+Should OCR: True
+OCR confidence: 93.91
+
+You can email me at sarah.khamis@indiansprings.org OR
+Just walk up to any of us at school :) We all have our rabies
+shot and WILL NOT BITE YOU. I promise guys. I'd never lie
+to you. We're friends.
+Swan Photo: Dylan Zanotti ‘28
+
+--------------------------------------------------------------------------------
+Region: r018
+Label: image | Raw label: figure
+Confidence: 0.430
+Box: [1566, 2781, 2619, 4118]
+Crop: data/output_poc/run_20260611_181207/crops/page_008/page_008_r018_image_conf_0p43.png
+Should OCR: False
+OCR confidence: None
+OCR warnings: ['ocr_skipped_for_label']
+
+[no OCR text]

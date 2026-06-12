@@ -1,0 +1,359 @@
+Page 4 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_181207/rendered_pages/page_004.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: headline | Raw label: title
+Confidence: 0.348
+Box: [124, 183, 840, 270]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r001_headline_conf_0p35.png
+Should OCR: True
+OCR confidence: 96.0
+
+GRADUATION ISSUE
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: article_text | Raw label: plain text
+Confidence: 0.493
+Box: [2339, 189, 2595, 268]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r002_article_text_conf_0p49.png
+Should OCR: True
+OCR confidence: 90.0
+
+PAGE 4
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: headline | Raw label: title
+Confidence: 0.756
+Box: [127, 306, 978, 380]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r003_headline_conf_0p76.png
+Should OCR: True
+OCR confidence: None
+
+[no OCR text]
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: headline | Raw label: title
+Confidence: 0.515
+Box: [124, 396, 597, 453]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r004_headline_conf_0p51.png
+Should OCR: True
+OCR confidence: 81.33
+
+|EMMALINE SPENSLEY “26
+
+--------------------------------------------------------------------------------
+Region: r005
+Label: article_text | Raw label: plain text
+Confidence: 0.257
+Box: [124, 396, 597, 453]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r005_article_text_conf_0p26.png
+Should OCR: True
+OCR confidence: 79.0
+
+|EMMALINE SPENSLEY “26
+
+--------------------------------------------------------------------------------
+Region: r006
+Label: article_text | Raw label: plain text
+Confidence: 0.893
+Box: [119, 474, 915, 1465]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r006_article_text_conf_0p89.png
+Should OCR: True
+OCR confidence: 94.23
+
+et’s talk about RIK Jr. and psychiatric
+meds. Robert F’. Kennedy Jr., also known
+as RFK Jr., was appointed U.S. Secretary
+of Health and Human Services by the Trump
+Administration despite not being a physician and
+having no medical or public health training. He
+is rolling back multiple science-backed proto-
+cols, such as the inclusion of fluoride in water,
+which has been proven to prevent tooth decay
+in children. He has made baseless claims about
+health-related issues and spread misinformation.
+He has previously claimed that Wi-Fi causes
+cancer and that minerals in water cause people
+to “turn” transgender. He has said that vaccines
+cause autism (they don’t—autism is linked to
+genetics, environmental factors, etc., but not
+vaccines), a claim that has been debunked repeat-
+edly, with every study trying to prove it shown to
+be critically flawed.
+
+--------------------------------------------------------------------------------
+Region: r007
+Label: article_text | Raw label: plain text
+Confidence: 0.932
+Box: [968, 477, 1747, 737]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r007_article_text_conf_0p93.png
+Should OCR: True
+OCR confidence: 95.25
+
+and HIV research. All of this to say: not only is
+he utterly uneducated in science, medicine, and
+public health, but he is actively undermining
+scientifically proven facts—and it’s harming the
+health of the American people.
+
+--------------------------------------------------------------------------------
+Region: r008
+Label: article_text | Raw label: plain text
+Confidence: 0.910
+Box: [1814, 478, 2619, 738]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r008_article_text_conf_0p91.png
+Should OCR: True
+OCR confidence: 95.74
+
+examined and observed my behaviour, they sat
+with my parents and me to discuss the best course
+ofaction. We all concluded that starting me on
+medication would be beneficial for stabilising my
+mood, helping with my depression, and more.
+
+--------------------------------------------------------------------------------
+Region: r009
+Label: article_text | Raw label: plain text
+Confidence: 0.944
+Box: [967, 741, 1771, 1467]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r009_article_text_conf_0p94.png
+Should OCR: True
+OCR confidence: 94.94
+
+Another step RFK Jr. is trying to take is the
+removal of psychiatric medications. Psychiatric
+medications are used to treat depression, anxiety,
+OCD, bulimia, PTSD, panic disorders, and mood
+disorders like bipolar and borderline personality
+disorder. They are essential for allowing people
+to live a happy and “normal” life. You probably
+know at least one person who is on an SSRI ora
+psychiatric medication. Their being taken away
+does affect you—you probably just haven’t made
+the connection yet. This is why it’s so important
+to educate yourself on what’s happening in the
+world right now—because even when you think
+something doesn’t affect you, it probably does.
+
+--------------------------------------------------------------------------------
+Region: r010
+Label: article_text | Raw label: plain text
+Confidence: 0.917
+Box: [1814, 791, 2620, 1155]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r010_article_text_conf_0p92.png
+Should OCR: True
+OCR confidence: 92.42
+
+After being on the medication for a while, I
+genuinely felt like myself. I didn’t feel so angry,
+manic, or sad. No, my medication is nota placebo
+ora “sugar pill”—it’s something that genuinely
+helps me live an everyday life. If | were taken off
+my meds, | would probably end up in the hospital
+again.
+
+--------------------------------------------------------------------------------
+Region: r011
+Label: article_text | Raw label: plain text
+Confidence: 0.788
+Box: [1812, 1206, 2618, 2092]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r011_article_text_conf_0p79.png
+Should OCR: True
+OCR confidence: 94.7
+
+RFK Jr. is trying to remove psychiatric meds, and
+likely won’t stop there. There are other necessary
+medications he could target next, all in the name
+of his “Healthy America.” Yes, there are cases of
+overmedication, especially in the mental health
+field—but that doesn’t erase the overall benefits
+and positive outcomes that mental health med-
+ications provide. Medications that treat mental
+illness are life-changing. If someone has no
+medical or health background or has not looked
+into science (like RFK Jr.), they should not speak
+on issues. There are many misconceptions about
+SSRIS and psychiatric meds, and RFK Jr. is
+spreading them more. Just because someone you
+follow, like a political figure, spreads information,
+doesn’t mean you have to follow it unthinkingly;
+they aren’t omniscient. Be a critical thinker.
+
+--------------------------------------------------------------------------------
+Region: r012
+Label: article_text | Raw label: plain text
+Confidence: 0.911
+Box: [121, 1519, 926, 2095]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r012_article_text_conf_0p91.png
+Should OCR: True
+OCR confidence: 95.14
+
+He is also attempting to remove the measles vac-
+cine, which has a 93% effectiveness rate for one
+dose and 97% for two, as proven by the Infectious
+Diseases Society of America. Because of his mis-
+information, many families are refusing the vac-
+cine, and as of April 13, 2025, there have been
+two reported deaths caused by measles. RFK Jr.
+has claimed that the rise in measles cases is stag-
+nating, when in reality, there have already been
+700 reported cases this year, and the number is
+still rising. He has also pulled funding for cancer
+
+--------------------------------------------------------------------------------
+Region: r013
+Label: article_text | Raw label: plain text
+Confidence: 0.943
+Box: [967, 1519, 1764, 2093]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r013_article_text_conf_0p94.png
+Should OCR: True
+OCR confidence: 94.12
+
+I will now share my experience with psychiatric
+meds, which will provide some perspective. In
+April of 2023, I was hospitalized in Grandview’s
+child psychiatric ward. My mental health was the
+lowest it had ever been. I was severely depressed,
+anxious, and emotionally unstable. I’ve struggled
+with my mental health from a young age, and not
+getting the proper treatment for my autism and
+other issues I faced only made it worse. Overall,
+I was nota fun person to be around pre-hospi-
+talisation. After a team of qualified individuals
+
+--------------------------------------------------------------------------------
+Region: r014
+Label: headline | Raw label: title
+Confidence: 0.774
+Box: [125, 2260, 870, 2318]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r014_headline_conf_0p77.png
+Should OCR: True
+OCR confidence: 82.71
+
+|AN Open LETTER BY DRAKE TASKER “29
+
+--------------------------------------------------------------------------------
+Region: r015
+Label: article_text | Raw label: plain text
+Confidence: 0.887
+Box: [121, 2394, 2614, 2501]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r015_article_text_conf_0p89.png
+Should OCR: True
+OCR confidence: 90.36
+
+=
+La ama ale -year- old with ADHD; I take 20 mg of Focalin every day. This letter is to help you understand the struggle that people with ADHD go through and
+ow you can help.
+
+--------------------------------------------------------------------------------
+Region: r016
+Label: headline | Raw label: title
+Confidence: 0.624
+Box: [121, 2349, 543, 2395]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r016_headline_conf_0p62.png
+Should OCR: True
+OCR confidence: 86.0
+
+[Dear Teachers and Parents,
+
+--------------------------------------------------------------------------------
+Region: r017
+Label: article_text | Raw label: plain text
+Confidence: 0.222
+Box: [121, 2349, 543, 2395]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r017_article_text_conf_0p22.png
+Should OCR: True
+OCR confidence: 76.8
+
+Dear T: eachers and Parents,
+
+--------------------------------------------------------------------------------
+Region: r018
+Label: article_text | Raw label: plain text
+Confidence: 0.951
+Box: [117, 2539, 2617, 2890]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r018_article_text_conf_0p95.png
+Should OCR: True
+OCR confidence: 94.62
+
+“| have ADHD.” You have probably heard this statement before from a student or friend. ADHD, like other mental disorders, has a spectrum. It can be as simple as
+eing unable to focus on a specific thing or not being able to create sentences or arrange thoughts, even with medicine. ADHD isn’t as black and white as people see
+it; there are many different factors, like what kind of medicine the child takes, how the medicine affects them, and what specific type of ADHD they have. For exam-
+le, Adderall helps you focus and physically do a chore for a sustained period. On the other hand, Focalin helps you to focus, concentrate, and think more clearly.
+(These medications come in two forms: short-term (lasting maybe a few hours) or long-term (lasting all day, usually known as extended-release or XR). The XR
+ersions are usually less effective for being intensely focused, so they are mainly used for work or school and have a higher dosage. Short-term pills come as a smaller
+dose that is stronger and more helpful for short-term work like homework. Getting the right medicine for the person and their schedule is important.
+
+--------------------------------------------------------------------------------
+Region: r019
+Label: article_text | Raw label: plain text
+Confidence: 0.970
+Box: [118, 2935, 2615, 3431]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r019_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 94.19
+
+In its extreme, ADHD makes focusing difficult. Creating complex sentences and original thoughts without medicine and extended time is nearly impossible. People
+ith ADHD can also be very energetic and have poor listening skills. ADHD is an umbrella term for different challenges that are under-recognized by many. For
+example, the Times article “I think my nephew is autistic. How do I tell his parents?” includes an anecdote where the author has heard people claim that they “don’t
+clieve in autism/ADHD.” Many people believe that ADHD is not real. This belief creates stigma and bias against people who have ADHD. Because of the increase
+in diagnoses, people think that ADHD and autism are common and not serious. Yet, as we learn more about ADHD, we can diagnose it better. It’s impossible to
+understand what it is like to have a mental disorder if you do not have it. As Alasdair Gill writes, “You may have been very sad, but that’s not depression. Of course,
+everyone struggles to some degree with focusing their attention, but it’s the final “D’ of ADHD that is the difference. When it’s abnormally prevalent to the point
+lof dictating your quality of life, it becomes a disorder.” As someone who struggles with ADHD on the more extreme side of the spectrum, I go through the stress of
+trying to be attentive in class, participate in discussions, and take notes at the same time. Then, when I get home, my brain is overloaded, but homework is waiting
+for me.
+
+--------------------------------------------------------------------------------
+Region: r020
+Label: article_text | Raw label: plain text
+Confidence: 0.939
+Box: [119, 3475, 2608, 3679]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r020_article_text_conf_0p94.png
+Should OCR: True
+OCR confidence: 94.51
+
+Some things have helped me deal with my ADHD: 1) Eating, drinking water, and sleeping are all essential. 2) Working in the morning when the medicine is stron-
+yest and J am most rested is most efficient. 3) Having someone in the room helps me focus, even if they are not helping me. 4) Music with no vocals, like Lofi or
+hite noise, helps to calm my brain. 5) Exercising before working gets energy out. While nothing I have written will cure my ADHD, these tools set me up to do my
+est.
+
+--------------------------------------------------------------------------------
+Region: r021
+Label: article_text | Raw label: plain text
+Confidence: 0.903
+Box: [120, 3720, 2614, 3873]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r021_article_text_conf_0p90.png
+Should OCR: True
+OCR confidence: 95.16
+
+In conclusion, the struggle is real! Listening to someone with ADHD, respecting them as a person, and supporting them as a parent or teacher will improve their
+learning and their self-esteem. Most importantly, ask questions about their experience. Ifyou are not curious, you can not help them grow to be the best person they
+can be.
+
+--------------------------------------------------------------------------------
+Region: r022
+Label: article_text | Raw label: plain text
+Confidence: 0.236
+Box: [119, 3922, 282, 3967]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r022_article_text_conf_0p24.png
+Should OCR: True
+OCR confidence: 95.0
+
+Sincerely,
+
+--------------------------------------------------------------------------------
+Region: r023
+Label: article_text | Raw label: plain text
+Confidence: 0.325
+Box: [120, 3974, 335, 4017]
+Crop: data/output_poc/run_20260611_181207/crops/page_004/page_004_r023_article_text_conf_0p32.png
+Should OCR: True
+OCR confidence: 76.0
+
+Drake Tasker

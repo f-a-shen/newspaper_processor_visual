@@ -1,0 +1,3621 @@
+{
+  "issue_id": "issue_test",
+  "run_id": "run_20260611_180246",
+  "purpose": "future_logical_stitching_input_no_llm_called",
+  "pages": [
+    {
+      "page_id": "issue_test_p001",
+      "page_number": 1,
+      "rendered_image_path": "data/output_poc/run_20260611_180246/rendered_pages/page_001.png",
+      "regions": [
+        {
+          "region_id": "r001",
+          "reading_order": 1,
+          "label": "image",
+          "raw_label": "figure",
+          "confidence": 0.4581702649593353,
+          "bbox_xyxy_normalized": [
+            0.068,
+            0.003692,
+            0.938,
+            0.417538
+          ],
+          "bbox_xyxy_pixels": [
+            170,
+            12,
+            2345,
+            1357
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r001_image_conf_0p46.png",
+          "ocr_text": "",
+          "ocr_confidence": null,
+          "warnings": [
+            "padded_crop_clipped_to_page_boundary",
+            "ocr_skipped_for_label"
+          ]
+        },
+        {
+          "region_id": "r002",
+          "reading_order": 2,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3574144244194031,
+          "bbox_xyxy_normalized": [
+            0.0808,
+            0.422769,
+            0.3812,
+            0.438154
+          ],
+          "bbox_xyxy_pixels": [
+            202,
+            1374,
+            953,
+            1424
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r002_article_text_conf_0p36.png",
+          "ocr_text": "“YEAR'S FIRST PUBLIC PERFORMANCE",
+          "ocr_confidence": 85.25,
+          "warnings": []
+        },
+        {
+          "region_id": "r003",
+          "reading_order": 3,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.9379463791847229,
+          "bbox_xyxy_normalized": [
+            0.526,
+            0.427385,
+            0.8888,
+            0.467385
+          ],
+          "bbox_xyxy_pixels": [
+            1315,
+            1389,
+            2222,
+            1519
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r003_headline_conf_0p94.png",
+          "ocr_text": "WET =\nSOPHOMORES TAKE LEAD\nIN SCHOOLWIDE PROJECT",
+          "ocr_confidence": 77.75,
+          "warnings": []
+        },
+        {
+          "region_id": "r004",
+          "reading_order": 4,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.8238481283187866,
+          "bbox_xyxy_normalized": [
+            0.112,
+            0.445231,
+            0.4556,
+            0.463692
+          ],
+          "bbox_xyxy_pixels": [
+            280,
+            1447,
+            1139,
+            1507
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r004_headline_conf_0p82.png",
+          "ocr_text": "GLEE CLUB AT CANTERBURY",
+          "ocr_confidence": 95.25,
+          "warnings": []
+        },
+        {
+          "region_id": "r005",
+          "reading_order": 5,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9795896410942078,
+          "bbox_xyxy_normalized": [
+            0.076,
+            0.479385,
+            0.484,
+            0.661231
+          ],
+          "bbox_xyxy_pixels": [
+            190,
+            1558,
+            1210,
+            2149
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r005_article_text_conf_0p98.png",
+          "ocr_text": "On Wednesday, December 3, the Glee Club,\nunder the direction of Dr, Hoggard, gave a con=\ncert of ‘sacred, secular, and Christmas music for\nthe Alabama Federation of Music Clubs at Canter-\nbury Methodist Church, The program was as. fol=\nlows: “Americag\" \"De Animals Are Comin'“® -a\nspiritual; “Ev'ry Time” —a spiritual; \"Vive L’Am=\nour\" with Jesse Shearin, soloist; “Pauvre Pier=\nrot’ —Kern, with Mary Lynn Draper, soloist; three\nparts of “Carmina Burana\" -Orff; a medley of\nChristmas carols: “Carol of the Drum;\" \"While\nShepherds Watched\" =a double chorus; “Carol of\nthe Bellss\" and \"O Holy Night,\" with Mary Lynn\nDraper, soloist.\na ae mt... CS Por er i ee",
+          "ocr_confidence": 79.71,
+          "warnings": []
+        },
+        {
+          "region_id": "r006",
+          "reading_order": 6,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9750374555587769,
+          "bbox_xyxy_normalized": [
+            0.5128,
+            0.478462,
+            0.92,
+            0.543692
+          ],
+          "bbox_xyxy_pixels": [
+            1282,
+            1555,
+            2300,
+            1767
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r006_article_text_conf_0p98.png",
+          "ocr_text": "aid,\nThe most extensive project to be undertaken >\nduring the year by the entire school=community\nwill culminate Thursday, December 18, when the\nannual ISS Christmas Pageant is staged in the\ngymnasium,\nar a ie er ar cr Pn i a eo",
+          "ocr_confidence": 68.74,
+          "warnings": []
+        },
+        {
+          "region_id": "r007",
+          "reading_order": 7,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9742856025695801,
+          "bbox_xyxy_normalized": [
+            0.512,
+            0.544308,
+            0.9208,
+            0.646769
+          ],
+          "bbox_xyxy_pixels": [
+            1280,
+            1769,
+            2302,
+            2102
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r007_article_text_conf_0p97.png",
+          "ocr_text": "\\ iio is\nThe “Sophomore Class has undertaken the !958\nPageant as a special project and will supply the\nmanual labor and spirit needed to carry out the\njob. In assuming such a responsibility, the\nclass hopes to achieve added coherence and to\nlearn to assume its share of leadership in the\ncommunity. Steve Coleman, Allan Cruse and Mac\nMoncus will supervise work on the project.\noo ge... gb",
+          "ocr_confidence": 84.09,
+          "warnings": []
+        },
+        {
+          "region_id": "r008",
+          "reading_order": 8,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9730513095855713,
+          "bbox_xyxy_normalized": [
+            0.0768,
+            0.661538,
+            0.4844,
+            0.752615
+          ],
+          "bbox_xyxy_pixels": [
+            192,
+            2150,
+            1211,
+            2446
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r008_article_text_conf_0p97.png",
+          "ocr_text": "ens Si a\nAccompanying the Glee Club were Walter\nMoeck, ISS brass teacher, trumpet; Barry Shank,\nist trumpet with the ‘Birmingham Symphony; and\nWilliam Leon of Howard College, trumpet. Stu=-\ndent accompanists were Neely Bruce, piano; Joe\nHamner, organ and piano; Jim Haberkorn, organ\nand pianos and David Dillard, French horn.",
+          "ocr_confidence": 84.76,
+          "warnings": []
+        },
+        {
+          "region_id": "r009",
+          "reading_order": 9,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9764252305030823,
+          "bbox_xyxy_normalized": [
+            0.5128,
+            0.647692,
+            0.9212,
+            0.751385
+          ],
+          "bbox_xyxy_pixels": [
+            1282,
+            2105,
+            2303,
+            2442
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r009_article_text_conf_0p98.png",
+          "ocr_text": "es Re\nAdult conmuni ty members with, specially de=\nsignated areas of endeavor ares make-up, Ber=\nnard Doering; stable construction, Bob Moore;\nstar construction, Ethel Warren; costumes and\ndecoration, faculty wives; music and general co-\nordination, Lara Hoggard. Needless to say, the\nwhole faculty and staff will play major roles in\nthe Pageant's success.\nfg ._.. ll lg",
+          "ocr_confidence": 81.12,
+          "warnings": []
+        },
+        {
+          "region_id": "r010",
+          "reading_order": 10,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9623200297355652,
+          "bbox_xyxy_normalized": [
+            0.0776,
+            0.753538,
+            0.4848,
+            0.818154
+          ],
+          "bbox_xyxy_pixels": [
+            194,
+            2449,
+            1212,
+            2659
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r010_article_text_conf_0p96.png",
+          "ocr_text": "Se Sr a\nDr. Hoggard “mentioned that this concert was\nthe first time the Glee Club has sung in public\nprior to the annual Christmas Pageant. Hoggard\nsaid that the Christmas performance should bene-\nfit from previous experience.",
+          "ocr_confidence": 86.68,
+          "warnings": []
+        },
+        {
+          "region_id": "r011",
+          "reading_order": 11,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9714951515197754,
+          "bbox_xyxy_normalized": [
+            0.514,
+            0.752615,
+            0.9212,
+            0.829846
+          ],
+          "bbox_xyxy_pixels": [
+            1285,
+            2446,
+            2303,
+            2697
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r011_article_text_conf_0p97.png",
+          "ocr_text": "At press time, complete pageant programming\nwas not available. The following outline’ is\nprobable: a brass ensemble concert preceding\nthe program, a short Christmas concert by the\nGlee Club, and finally, \"The Christmas Crib\"——a\npageant by Roy Ringwald.",
+          "ocr_confidence": 86.76,
+          "warnings": []
+        },
+        {
+          "region_id": "r012",
+          "reading_order": 12,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9684907793998718,
+          "bbox_xyxy_normalized": [
+            0.5144,
+            0.830462,
+            0.922,
+            0.895077
+          ],
+          "bbox_xyxy_pixels": [
+            1286,
+            2699,
+            2305,
+            2909
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r012_article_text_conf_0p97.png",
+          "ocr_text": "| ines} Sees as Oo\nThe JSS Brass “Ensemble consists of Walter\nMoeck, trumpet, and teacher at ISS; David Dil~\nlard, horns David Rinald, trombone; and Dick\nMorlan, tuba. This group has worked together\nfor two years.",
+          "ocr_confidence": 82.62,
+          "warnings": []
+        },
+        {
+          "region_id": "r013",
+          "reading_order": 13,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.8842769265174866,
+          "bbox_xyxy_normalized": [
+            0.0896,
+            0.831077,
+            0.4976,
+            0.850462
+          ],
+          "bbox_xyxy_pixels": [
+            224,
+            2701,
+            1244,
+            2764
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r013_headline_conf_0p88.png",
+          "ocr_text": "ISS WILL SOON HEAR WEDDING BELLS",
+          "ocr_confidence": 93.33,
+          "warnings": []
+        },
+        {
+          "region_id": "r014",
+          "reading_order": 14,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9645986557006836,
+          "bbox_xyxy_normalized": [
+            0.0764,
+            0.856923,
+            0.486,
+            0.922462
+          ],
+          "bbox_xyxy_pixels": [
+            191,
+            2785,
+            1215,
+            2998
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r014_article_text_conf_0p96.png",
+          "ocr_text": "Mr, Bernard Doering announced recently that\nhe will be married to Miss Jane O'Connor of Ber=\nginfield, New Jersey, on December 27. Mr. Doer—\ning, French and Latin teacner, met Miss O'Connor\nin the summer of 1957 while studying at the Uni~",
+          "ocr_confidence": 89.81,
+          "warnings": []
+        },
+        {
+          "region_id": "r015",
+          "reading_order": 15,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9224945306777954,
+          "bbox_xyxy_normalized": [
+            0.5148,
+            0.895385,
+            0.9228,
+            0.921231
+          ],
+          "bbox_xyxy_pixels": [
+            1287,
+            2910,
+            2307,
+            2994
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r015_article_text_conf_0p92.png",
+          "ocr_text": "So, ON OEE\nInstrumentalists who will accompany the\nGlee Club ares Marian Hardin, happ; ~Patricha",
+          "ocr_confidence": 70.53,
+          "warnings": []
+        },
+        {
+          "region_id": "r016",
+          "reading_order": 16,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.6891592741012573,
+          "bbox_xyxy_normalized": [
+            0.1976,
+            0.928923,
+            0.3784,
+            0.941846
+          ],
+          "bbox_xyxy_pixels": [
+            494,
+            3019,
+            946,
+            3061
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r016_unknown_conf_0p69.png",
+          "ocr_text": "(CONTINUED ON PAGE 4)",
+          "ocr_confidence": 94.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r017",
+          "reading_order": 17,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.7139667272567749,
+          "bbox_xyxy_normalized": [
+            0.6344,
+            0.926769,
+            0.8132,
+            0.939385
+          ],
+          "bbox_xyxy_pixels": [
+            1586,
+            3012,
+            2033,
+            3053
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_001/page_001_r017_unknown_conf_0p71.png",
+          "ocr_text": "(CONTINUED ON PAGE 4)",
+          "ocr_confidence": 95.5,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "page_id": "issue_test_p002",
+      "page_number": 2,
+      "rendered_image_path": "data/output_poc/run_20260611_180246/rendered_pages/page_002.png",
+      "regions": [
+        {
+          "region_id": "r001",
+          "reading_order": 1,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.8709084987640381,
+          "bbox_xyxy_normalized": [
+            0.0836,
+            0.090154,
+            0.1376,
+            0.101846
+          ],
+          "bbox_xyxy_pixels": [
+            209,
+            293,
+            344,
+            331
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r001_unknown_conf_0p87.png",
+          "ocr_text": "Page 2",
+          "ocr_confidence": 89.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r002",
+          "reading_order": 2,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.8484439849853516,
+          "bbox_xyxy_normalized": [
+            0.4452,
+            0.090769,
+            0.5408,
+            0.102154
+          ],
+          "bbox_xyxy_pixels": [
+            1113,
+            295,
+            1352,
+            332
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r002_unknown_conf_0p85.png",
+          "ocr_text": "The ISSINFO",
+          "ocr_confidence": 60.5,
+          "warnings": []
+        },
+        {
+          "region_id": "r003",
+          "reading_order": 3,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.8320091366767883,
+          "bbox_xyxy_normalized": [
+            0.788,
+            0.091692,
+            0.9028,
+            0.101846
+          ],
+          "bbox_xyxy_pixels": [
+            1970,
+            298,
+            2257,
+            331
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r003_unknown_conf_0p83.png",
+          "ocr_text": "December 1958",
+          "ocr_confidence": 91.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r004",
+          "reading_order": 4,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.41095176339149475,
+          "bbox_xyxy_normalized": [
+            0.5712,
+            0.120923,
+            0.858,
+            0.188923
+          ],
+          "bbox_xyxy_pixels": [
+            1428,
+            393,
+            2145,
+            614
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r004_headline_conf_0p41.png",
+          "ocr_text": "THE COMMUNTY SPEAKS\nIN THE\nFORUM",
+          "ocr_confidence": 94.33,
+          "warnings": []
+        },
+        {
+          "region_id": "r005",
+          "reading_order": 5,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.7143595218658447,
+          "bbox_xyxy_normalized": [
+            0.0892,
+            0.129231,
+            0.3788,
+            0.145538
+          ],
+          "bbox_xyxy_pixels": [
+            223,
+            420,
+            947,
+            473
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r005_headline_conf_0p71.png",
+          "ocr_text": "FROM THE EDITOR'S DESK...",
+          "ocr_confidence": 93.75,
+          "warnings": []
+        },
+        {
+          "region_id": "r006",
+          "reading_order": 6,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.9211026430130005,
+          "bbox_xyxy_normalized": [
+            0.1096,
+            0.163385,
+            0.444,
+            0.182462
+          ],
+          "bbox_xyxy_pixels": [
+            274,
+            531,
+            1110,
+            593
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r006_headline_conf_0p92.png",
+          "ocr_text": "—AN AREA OF FREEDOM WON",
+          "ocr_confidence": 94.2,
+          "warnings": []
+        },
+        {
+          "region_id": "r007",
+          "reading_order": 7,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9797298908233643,
+          "bbox_xyxy_normalized": [
+            0.0844,
+            0.200923,
+            0.4908,
+            0.355077
+          ],
+          "bbox_xyxy_pixels": [
+            211,
+            653,
+            1227,
+            1154
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r007_article_text_conf_0p98.png",
+          "ocr_text": "One year ago, the faculty made a concession\nof extra study time to members of the Senior\nclass by extending the time of “Sights out.\"\nThe study situation would be self-enforced and\nsubject to being taken away if it was not used\nin.a responsible manner. The ‘faculty's decision\nwas that each year this privilege could be earn=\ned by the Senior class, yet there was no inten=\ntion of permitting other classes to have this\nprivilege until they became Seniors. This de=\ncision was reversed two weeks ago when the fa=\nculty granted this same privilege to Juniors.",
+          "ocr_confidence": 90.62,
+          "warnings": []
+        },
+        {
+          "region_id": "r008",
+          "reading_order": 8,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.9177789688110352,
+          "bbox_xyxy_normalized": [
+            0.538,
+            0.200308,
+            0.8932,
+            0.219385
+          ],
+          "bbox_xyxy_pixels": [
+            1345,
+            651,
+            2233,
+            713
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r008_headline_conf_0p92.png",
+          "ocr_text": "ACTIONS AS BOLD AS WORDS",
+          "ocr_confidence": 95.2,
+          "warnings": []
+        },
+        {
+          "region_id": "r009",
+          "reading_order": 9,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9792405366897583,
+          "bbox_xyxy_normalized": [
+            0.522,
+            0.227692,
+            0.9284,
+            0.304308
+          ],
+          "bbox_xyxy_pixels": [
+            1305,
+            740,
+            2321,
+            989
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r009_article_text_conf_0p98.png",
+          "ocr_text": "The ideal that government af Indian Springs\nshall be truly a partnership between adolescent\nand adult is a bold and imaginative concept, ac-—\ncepted wholeheartediy by all members of the com-\nmunity. The effort to attain the ideal is not\nnearly as bold as the concept itself.",
+          "ocr_confidence": 89.87,
+          "warnings": []
+        },
+        {
+          "region_id": "r010",
+          "reading_order": 10,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.977799117565155,
+          "bbox_xyxy_normalized": [
+            0.5216,
+            0.305231,
+            0.9288,
+            0.420308
+          ],
+          "bbox_xyxy_pixels": [
+            1304,
+            992,
+            2322,
+            1366
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r010_article_text_conf_0p98.png",
+          "ocr_text": "oF I BE\nIt is certainly true that our governmental\nsystem as it now exists is an outcome of exper-—\njence in a continuing effort to widen’ the area\nof common agreement among us. It represents an\nattainment of checks and balances necessary for\neffective operation of democratic government.\nYet there is evidence that if is making increas-\ningly difficult cooperative endeavor of adoles=\ncent and adult citizens of the community.",
+          "ocr_confidence": 84.37,
+          "warnings": []
+        },
+        {
+          "region_id": "r011",
+          "reading_order": 11,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9788067936897278,
+          "bbox_xyxy_normalized": [
+            0.0852,
+            0.355692,
+            0.4912,
+            0.433231
+          ],
+          "bbox_xyxy_pixels": [
+            213,
+            1156,
+            1228,
+            1408
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r011_article_text_conf_0p98.png",
+          "ocr_text": "‘This \"token, of trust” vested in the Juniors\nreflects an assurance of a living value set\nforth in our Constitution--namely, that the fa=\nculty's policy is to give the largest measure of\nfreedom to students commensurate with the\nsponsibility which they show.\noe\nre=-",
+          "ocr_confidence": 83.82,
+          "warnings": []
+        },
+        {
+          "region_id": "r012",
+          "reading_order": 12,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.861702024936676,
+          "bbox_xyxy_normalized": [
+            0.5212,
+            0.421538,
+            0.9284,
+            0.446769
+          ],
+          "bbox_xyxy_pixels": [
+            1303,
+            1370,
+            2321,
+            1452
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r012_article_text_conf_0p86.png",
+          "ocr_text": "Is it possible that we need a new point of\nview for implementing our ideal of government?",
+          "ocr_confidence": 94.18,
+          "warnings": []
+        },
+        {
+          "region_id": "r013",
+          "reading_order": 13,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9774693846702576,
+          "bbox_xyxy_normalized": [
+            0.0852,
+            0.433846,
+            0.4912,
+            0.511077
+          ],
+          "bbox_xyxy_pixels": [
+            213,
+            1410,
+            1228,
+            1661
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r013_article_text_conf_0p98.png",
+          "ocr_text": "Whatever may be written on paper, or spoken\nin words, has little significance beside our ac-\ntions, for it is our actions which give meaning\nto our words. It is not its words, but the\nfaith that a faculty places in its students\nwhich we hold and prize?",
+          "ocr_confidence": 91.25,
+          "warnings": []
+        },
+        {
+          "region_id": "r014",
+          "reading_order": 14,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9751204252243042,
+          "bbox_xyxy_normalized": [
+            0.52,
+            0.446462,
+            0.9292,
+            0.692
+          ],
+          "bbox_xyxy_pixels": [
+            1300,
+            1451,
+            2323,
+            2249
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r014_article_text_conf_0p98.png",
+          "ocr_text": "eee als Pee ee ve OI 2 ns\n\"We have the habit of talking and apparently,\nof thinking in terms of \"students\" and “faculty”\nwhen approaching our problems of government. The\nemphasis appears to be more on our being a school\nthan on our being a community. To be sure, if\nwe were not a school we would not be a community.\nBut if we think of ourselves primarily as a\nschool, if seems likely that our government can\nbe no more than a school government, an adjunct\nto the usual structure of school administration\nand direction, Problems of government stem more\nnaturally from the fact that we are a community.\nAnd solution of the problems might come more\neasily and cooperatively if we considered our-\nselves first a community, envisioning our roles\nas student and feacher to be our principle \"“In-\ndustry.\" After ail, there is a substantial\nelement of our population whichis neither faculty\nnor student body.\nmy - oo. pp... gg",
+          "ocr_confidence": 85.46,
+          "warnings": []
+        },
+        {
+          "region_id": "r015",
+          "reading_order": 15,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.9170359969139099,
+          "bbox_xyxy_normalized": [
+            0.0988,
+            0.518769,
+            0.4844,
+            0.536615
+          ],
+          "bbox_xyxy_pixels": [
+            247,
+            1686,
+            1211,
+            1744
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r015_headline_conf_0p92.png",
+          "ocr_text": "—AN AREA OF FREEDOM ABUSED",
+          "ocr_confidence": 93.8,
+          "warnings": []
+        },
+        {
+          "region_id": "r016",
+          "reading_order": 16,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9766801595687866,
+          "bbox_xyxy_normalized": [
+            0.0852,
+            0.549538,
+            0.4912,
+            0.639692
+          ],
+          "bbox_xyxy_pixels": [
+            213,
+            1786,
+            1228,
+            2079
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r016_article_text_conf_0p98.png",
+          "ocr_text": "\"If the library problem is not resolved by\nJanuary, I'm going to take the problem to Dr,\nArmstrong and request faculty action!\" Miss\nBaird stated. “Students are taking books from\nthe library without checking them out, and | have\nmany complaints every day about noise and other\ndisturbances in the library,\" she explained.",
+          "ocr_confidence": 89.15,
+          "warnings": []
+        },
+        {
+          "region_id": "r017",
+          "reading_order": 17,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9763208031654358,
+          "bbox_xyxy_normalized": [
+            0.0856,
+            0.640308,
+            0.4916,
+            0.743077
+          ],
+          "bbox_xyxy_pixels": [
+            214,
+            2081,
+            1229,
+            2415
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r017_article_text_conf_0p98.png",
+          "ocr_text": "EE EE\n\"Students do not feel that the library\nstandards are their own,\" commented Mayor Allan\nCruse. “When government deputies ask a boy to be\nquiet, they are laughed at: No one s- ems to feel\nguilty about abuse of library privileges-~and as\nlong as students feel library regulations are un=\nimportant, your Counci! is helpless to solve the\nproblem,\"",
+          "ocr_confidence": 86.13,
+          "warnings": []
+        },
+        {
+          "region_id": "r018",
+          "reading_order": 18,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9772929549217224,
+          "bbox_xyxy_normalized": [
+            0.5212,
+            0.692308,
+            0.9288,
+            0.796
+          ],
+          "bbox_xyxy_pixels": [
+            1303,
+            2250,
+            2322,
+            2587
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r018_article_text_conf_0p98.png",
+          "ocr_text": "Such a point of view in forming our govern\nmental bodies and establishing their roles in\nthe effective operation of our community suggests\na responsibility anda votce for alig adult,\nadolescent, teacher, student, and worker A\ntrue partnership might well be unavoidable,\nWould not such an approach be more in keeping\nwith the boldness of our concept?",
+          "ocr_confidence": 86.25,
+          "warnings": []
+        },
+        {
+          "region_id": "r019",
+          "reading_order": 19,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9782354831695557,
+          "bbox_xyxy_normalized": [
+            0.0852,
+            0.744,
+            0.492,
+            0.859385
+          ],
+          "bbox_xyxy_pixels": [
+            213,
+            2418,
+            1230,
+            2793
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r019_article_text_conf_0p98.png",
+          "ocr_text": "re\nThese two statements reflect the proportion\nto which indifference toward our library respon=\nsibilities has grown, Unless we can come to\nrealize and respect the freedoms of our library,\nand to take the initiative for upholding them, the\nfaculty will be driven to buf one alternative-=\n--closing the library after school hours, and\nfaculty supervision of those times when the li-\nbrary is unlocked!",
+          "ocr_confidence": 89.72,
+          "warnings": []
+        },
+        {
+          "region_id": "r020",
+          "reading_order": 20,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8903557062149048,
+          "bbox_xyxy_normalized": [
+            0.8164,
+            0.808615,
+            0.9288,
+            0.821538
+          ],
+          "bbox_xyxy_pixels": [
+            2041,
+            2628,
+            2322,
+            2670
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r020_article_text_conf_0p89.png",
+          "ocr_text": "-Frank Cantey",
+          "ocr_confidence": 71.5,
+          "warnings": []
+        },
+        {
+          "region_id": "r021",
+          "reading_order": 21,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.8889100551605225,
+          "bbox_xyxy_normalized": [
+            0.6016,
+            0.837231,
+            0.846,
+            0.855692
+          ],
+          "bbox_xyxy_pixels": [
+            1504,
+            2721,
+            2115,
+            2781
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r021_headline_conf_0p89.png",
+          "ocr_text": "VALUES OF OUR OWN",
+          "ocr_confidence": 95.75,
+          "warnings": []
+        },
+        {
+          "region_id": "r022",
+          "reading_order": 22,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9345794916152954,
+          "bbox_xyxy_normalized": [
+            0.0856,
+            0.860308,
+            0.492,
+            0.887077
+          ],
+          "bbox_xyxy_pixels": [
+            214,
+            2796,
+            1230,
+            2883
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r022_article_text_conf_0p93.png",
+          "ocr_text": "| ee\nAre the freedoms which ISS gives to students\nreally creating responsible citizenship?\na eEO7O",
+          "ocr_confidence": 69.38,
+          "warnings": []
+        },
+        {
+          "region_id": "r023",
+          "reading_order": 23,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9256839156150818,
+          "bbox_xyxy_normalized": [
+            0.5216,
+            0.860308,
+            0.9288,
+            0.912308
+          ],
+          "bbox_xyxy_pixels": [
+            1304,
+            2796,
+            2322,
+            2965
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r023_article_text_conf_0p93.png",
+          "ocr_text": "We at Indian Springs take pridein a govern=\nment that very closely approaches a democratic\none, Our government is more than a figurehead,\nboth in specific duties and in overall functions.",
+          "ocr_confidence": 93.29,
+          "warnings": []
+        },
+        {
+          "region_id": "r024",
+          "reading_order": 24,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9444162249565125,
+          "bbox_xyxy_normalized": [
+            0.0864,
+            0.900615,
+            0.4924,
+            0.952923
+          ],
+          "bbox_xyxy_pixels": [
+            216,
+            2927,
+            1231,
+            3097
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r024_article_text_conf_0p94.png",
+          "ocr_text": "A clinic soccer game\nwith St. Bernard's Schoo! was cheered with enthu-\nsiasm by student and faculfy spectators. Scores:\ni-O, St. Bernard's: B-teams, 7=!, {1SS%\niSS-~Nionday, Dec. 8.\nA-teams,",
+          "ocr_confidence": 81.69,
+          "warnings": []
+        },
+        {
+          "region_id": "r025",
+          "reading_order": 25,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8604851365089417,
+          "bbox_xyxy_normalized": [
+            0.522,
+            0.913231,
+            0.9288,
+            0.951385
+          ],
+          "bbox_xyxy_pixels": [
+            1305,
+            2968,
+            2322,
+            3092
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_002/page_002_r025_article_text_conf_0p86.png",
+          "ocr_text": "\"What habit has made easy and necessary to\nadulfs may become genuine restriction to those\nwhose spontaneity is our only hope for discover-",
+          "ocr_confidence": 91.17,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "page_id": "issue_test_p003",
+      "page_number": 3,
+      "rendered_image_path": "data/output_poc/run_20260611_180246/rendered_pages/page_003.png",
+      "regions": [
+        {
+          "region_id": "r001",
+          "reading_order": 1,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.8799301385879517,
+          "bbox_xyxy_normalized": [
+            0.0828,
+            0.079077,
+            0.1964,
+            0.089846
+          ],
+          "bbox_xyxy_pixels": [
+            207,
+            257,
+            491,
+            292
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r001_unknown_conf_0p88.png",
+          "ocr_text": "December 1958",
+          "ocr_confidence": 93.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r002",
+          "reading_order": 2,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.8374373912811279,
+          "bbox_xyxy_normalized": [
+            0.4532,
+            0.079385,
+            0.5488,
+            0.090769
+          ],
+          "bbox_xyxy_pixels": [
+            1133,
+            258,
+            1372,
+            295
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r002_unknown_conf_0p84.png",
+          "ocr_text": "The ISSTNFO |",
+          "ocr_confidence": 65.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r003",
+          "reading_order": 3,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.8238988518714905,
+          "bbox_xyxy_normalized": [
+            0.8484,
+            0.080615,
+            0.9016,
+            0.091692
+          ],
+          "bbox_xyxy_pixels": [
+            2121,
+            262,
+            2254,
+            298
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r003_unknown_conf_0p82.png",
+          "ocr_text": "Page 3",
+          "ocr_confidence": 94.5,
+          "warnings": []
+        },
+        {
+          "region_id": "r004",
+          "reading_order": 4,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.9305930733680725,
+          "bbox_xyxy_normalized": [
+            0.5244,
+            0.103692,
+            0.7916,
+            0.156308
+          ],
+          "bbox_xyxy_pixels": [
+            1311,
+            337,
+            1979,
+            508
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r004_headline_conf_0p93.png",
+          "ocr_text": "LETTERS TO THE\nEDITORS —",
+          "ocr_confidence": 92.2,
+          "warnings": []
+        },
+        {
+          "region_id": "r005",
+          "reading_order": 5,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.9323104619979858,
+          "bbox_xyxy_normalized": [
+            0.0944,
+            0.120615,
+            0.4036,
+            0.147385
+          ],
+          "bbox_xyxy_pixels": [
+            236,
+            392,
+            1009,
+            479
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r005_headline_conf_0p93.png",
+          "ocr_text": "SMOKE SIGNALS...",
+          "ocr_confidence": 69.5,
+          "warnings": []
+        },
+        {
+          "region_id": "r006",
+          "reading_order": 6,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9769369959831238,
+          "bbox_xyxy_normalized": [
+            0.0752,
+            0.162154,
+            0.482,
+            0.266154
+          ],
+          "bbox_xyxy_pixels": [
+            188,
+            527,
+            1205,
+            865
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r006_article_text_conf_0p98.png",
+          "ocr_text": "Mmes John Seals and Hugh Thomas, the noted\nBirmingham duo—piano team,were recently presented\nin concert in the Town Hall. The informa! forty—\nfive minute program consisted of \"A Rondo\" by\nWeber; \"Variationson a theme by Hayden” —Brahms;\n\"Romance, Waltz, It*’s Lovely Here\" ~Rachmaninoff;\n\"Ritmo\" -Infante; \"Mattie Rag, Jamaican Rhumba\"\n-Strauss; \"Brasilliera” from Scaramouche Suite.",
+          "ocr_confidence": 81.35,
+          "warnings": []
+        },
+        {
+          "region_id": "r007",
+          "reading_order": 7,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9756025075912476,
+          "bbox_xyxy_normalized": [
+            0.5132,
+            0.184923,
+            0.9192,
+            0.262154
+          ],
+          "bbox_xyxy_pixels": [
+            1283,
+            601,
+            2298,
+            852
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r007_article_text_conf_0p98.png",
+          "ocr_text": "| received the ISSINFO last week and was\nvery much impressed, The directness, variety\nand many other aspects of it make if a good,\nsolid paper. This is one thing that we alumni\nhave been waiting for. We have an interest in\nIndian Springs that will never waver?",
+          "ocr_confidence": 90.5,
+          "warnings": []
+        },
+        {
+          "region_id": "r008",
+          "reading_order": 8,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9764243364334106,
+          "bbox_xyxy_normalized": [
+            0.0752,
+            0.267385,
+            0.482,
+            0.369846
+          ],
+          "bbox_xyxy_pixels": [
+            188,
+            869,
+            1205,
+            1202
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r008_article_text_conf_0p98.png",
+          "ocr_text": "The Town Hall was filled for the per formance\nby the Indian Springs School—Community and guests\nfrom Birmingham, Pianos were supplied and tuned\nthrough the courtesy of the Seals Piano Co. Many\ncommunity members expressed the hope that an ISS\nConcert Series will be established in the near\nfuture which will carry similar attractions for\nstudent entertainment,",
+          "ocr_confidence": 93.4,
+          "warnings": []
+        },
+        {
+          "region_id": "r009",
+          "reading_order": 9,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.973257303237915,
+          "bbox_xyxy_normalized": [
+            0.5124,
+            0.263385,
+            0.9196,
+            0.327077
+          ],
+          "bbox_xyxy_pixels": [
+            1281,
+            856,
+            2299,
+            1063
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r009_article_text_conf_0p97.png",
+          "ocr_text": "| am especially. p! leased to learn that ya?\nnow offer a formal English class. This is one\nthing ISS needed, The interscholastic program\nwill add new spirit to the campus which will be\nhighly beneficial,\nSea",
+          "ocr_confidence": 86.89,
+          "warnings": []
+        },
+        {
+          "region_id": "r010",
+          "reading_order": 10,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9665985107421875,
+          "bbox_xyxy_normalized": [
+            0.5124,
+            0.328,
+            0.9192,
+            0.366462
+          ],
+          "bbox_xyxy_pixels": [
+            1281,
+            1066,
+            2298,
+            1191
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r010_article_text_conf_0p97.png",
+          "ocr_text": "This school paper can have a great unifying\neffect on the JSS campus by bringing about a\ngreater school spirit. Keep it up{",
+          "ocr_confidence": 86.3,
+          "warnings": []
+        },
+        {
+          "region_id": "r011",
+          "reading_order": 11,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.5098276138305664,
+          "bbox_xyxy_normalized": [
+            0.7356,
+            0.377846,
+            0.9036,
+            0.404923
+          ],
+          "bbox_xyxy_pixels": [
+            1839,
+            1228,
+            2259,
+            1316
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r011_article_text_conf_0p51.png",
+          "ocr_text": "Dan Davis, ‘58\nMaryville College",
+          "ocr_confidence": 81.8,
+          "warnings": []
+        },
+        {
+          "region_id": "r012",
+          "reading_order": 12,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9774358868598938,
+          "bbox_xyxy_normalized": [
+            0.0744,
+            0.394462,
+            0.482,
+            0.524308
+          ],
+          "bbox_xyxy_pixels": [
+            186,
+            1282,
+            1205,
+            1704
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r012_article_text_conf_0p98.png",
+          "ocr_text": "The Freshmen will lose their Basic Studies\nteacher to the Army this December. Mr. Robert\nJohns leaves for Fort Holabird,Maryland where he\nwill report on December 27, Wir, Johns has been\ngiven the commission of lieutenant in Army Intel=\nligence since he had four years of R.O. T. C.\nat Vanderbilt. He wil! serve for six months, of\nwhich time he will spend eighteen weeks in tech~\nnical training prior to active duty. He will\nserve in the Active Reserve for seven years,",
+          "ocr_confidence": 89.7,
+          "warnings": []
+        },
+        {
+          "region_id": "r013",
+          "reading_order": 13,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9454055428504944,
+          "bbox_xyxy_normalized": [
+            0.5128,
+            0.416923,
+            0.9192,
+            0.455385
+          ],
+          "bbox_xyxy_pixels": [
+            1282,
+            1355,
+            2298,
+            1480
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r013_article_text_conf_0p95.png",
+          "ocr_text": "I'm very glad the Seniors have won the\nright to stay up late and that interscholastic\nathletics have crept into the routine of ISS.",
+          "ocr_confidence": 87.04,
+          "warnings": []
+        },
+        {
+          "region_id": "r014",
+          "reading_order": 14,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9666264653205872,
+          "bbox_xyxy_normalized": [
+            0.5128,
+            0.456,
+            0.9188,
+            0.507077
+          ],
+          "bbox_xyxy_pixels": [
+            1282,
+            1482,
+            2297,
+            1648
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r014_article_text_conf_0p97.png",
+          "ocr_text": "‘The class of 156 thought that when we left\nthe faculty would rule with an iron hand, but\nwe're certainly glad to hear that the faculty is\nstill under control,",
+          "ocr_confidence": 89.6,
+          "warnings": []
+        },
+        {
+          "region_id": "r015",
+          "reading_order": 15,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9673417806625366,
+          "bbox_xyxy_normalized": [
+            0.5124,
+            0.508,
+            0.9196,
+            0.559692
+          ],
+          "bbox_xyxy_pixels": [
+            1281,
+            1651,
+            2299,
+            1819
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r015_article_text_conf_0p97.png",
+          "ocr_text": "In your next issue | suggest that you try\nto give as many addresses of alumni as possible\nas some of us would like to find out where they\nare and what they're doing.",
+          "ocr_confidence": 90.82,
+          "warnings": []
+        },
+        {
+          "region_id": "r016",
+          "reading_order": 16,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9734904170036316,
+          "bbox_xyxy_normalized": [
+            0.0748,
+            0.525231,
+            0.4824,
+            0.589846
+          ],
+          "bbox_xyxy_pixels": [
+            187,
+            1707,
+            1206,
+            1917
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r016_article_text_conf_0p97.png",
+          "ocr_text": "Commenting on his work at ISS, Mr. Johns\nsaid: “| feel very fortunate to have had the\nopportunity of gaining my first practical teach-\ning experiences here with the help and guidance\nof faculty members and Doc.\"",
+          "ocr_confidence": 85.22,
+          "warnings": []
+        },
+        {
+          "region_id": "r017",
+          "reading_order": 17,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.84837806224823,
+          "bbox_xyxy_normalized": [
+            0.7384,
+            0.570769,
+            0.9188,
+            0.598154
+          ],
+          "bbox_xyxy_pixels": [
+            1846,
+            1855,
+            2297,
+            1944
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r017_article_text_conf_0p85.png",
+          "ocr_text": "Kenny Vines, °56\nUniversity of Alabama",
+          "ocr_confidence": 93.67,
+          "warnings": []
+        },
+        {
+          "region_id": "r018",
+          "reading_order": 18,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.8212763667106628,
+          "bbox_xyxy_normalized": [
+            0.1948,
+            0.601538,
+            0.372,
+            0.614769
+          ],
+          "bbox_xyxy_pixels": [
+            487,
+            1955,
+            930,
+            1998
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r018_headline_conf_0p82.png",
+          "ocr_text": "{CONTINUED ON PAGE 6)",
+          "ocr_confidence": 90.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r019",
+          "reading_order": 19,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8185549378395081,
+          "bbox_xyxy_normalized": [
+            0.0752,
+            0.627385,
+            0.296,
+            0.640308
+          ],
+          "bbox_xyxy_pixels": [
+            188,
+            2039,
+            740,
+            2081
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r019_article_text_conf_0p82.png",
+          "ocr_text": "ing better ways of living.",
+          "ocr_confidence": 92.8,
+          "warnings": []
+        },
+        {
+          "region_id": "r020",
+          "reading_order": 20,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.94920414686203,
+          "bbox_xyxy_normalized": [
+            0.5128,
+            0.622769,
+            0.9192,
+            0.661538
+          ],
+          "bbox_xyxy_pixels": [
+            1282,
+            2024,
+            2298,
+            2150
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r020_article_text_conf_0p95.png",
+          "ocr_text": "| received the second issue of the ISSINFO\non Friday. It is very good and | think much\nbetter than the first$",
+          "ocr_confidence": 85.73,
+          "warnings": []
+        },
+        {
+          "region_id": "r021",
+          "reading_order": 21,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9724350571632385,
+          "bbox_xyxy_normalized": [
+            0.0748,
+            0.641231,
+            0.4812,
+            0.717846
+          ],
+          "bbox_xyxy_pixels": [
+            187,
+            2084,
+            1203,
+            2333
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r021_article_text_conf_0p97.png",
+          "ocr_text": "oe ae\n“The present has a right to govern itself so\nfar as if can; and it ought always to be remem~\nbered that historic continuity with the past is\nnot a duty, if is only a necessity.\" (From T. Vo\nSmith, The Democratic Way Of Life (1955), p. 45.\nSecond quote from Justice Holmes, )",
+          "ocr_confidence": 86.5,
+          "warnings": []
+        },
+        {
+          "region_id": "r022",
+          "reading_order": 22,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9728776216506958,
+          "bbox_xyxy_normalized": [
+            0.512,
+            0.662462,
+            0.9192,
+            0.752615
+          ],
+          "bbox_xyxy_pixels": [
+            1280,
+            2153,
+            2298,
+            2446
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r022_article_text_conf_0p97.png",
+          "ocr_text": "Why don't you print addresses of the alumni\nin one of your coming editions? What is the\ndope on Homecoming? What is the Council! doing?\nWhy don't you have a column with alumni giving\ntips or advice to the student body on what\nthey've found useful in college or what they\nwish they'd learned better at ISS?",
+          "ocr_confidence": 89.58,
+          "warnings": []
+        },
+        {
+          "region_id": "r023",
+          "reading_order": 23,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9742336869239807,
+          "bbox_xyxy_normalized": [
+            0.074,
+            0.718769,
+            0.4804,
+            0.795692
+          ],
+          "bbox_xyxy_pixels": [
+            185,
+            2336,
+            1201,
+            2586
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r023_article_text_conf_0p97.png",
+          "ocr_text": "re ee oO ee\nIn line with these thoughts, the Counci!\nhas been working on the problem of the attitude\nof students about standards, The attitude seems\nto be that standards are ‘imposed’ without stu=\ndent sanction and without recognition of student\nopinion.\nesd 7 oe se ka - t",
+          "ocr_confidence": 75.6,
+          "warnings": []
+        },
+        {
+          "region_id": "r024",
+          "reading_order": 24,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.4327421486377716,
+          "bbox_xyxy_normalized": [
+            0.736,
+            0.764615,
+            0.8784,
+            0.791385
+          ],
+          "bbox_xyxy_pixels": [
+            1840,
+            2485,
+            2196,
+            2572
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r024_article_text_conf_0p43.png",
+          "ocr_text": "Chip Gamble, '58\nRenssalaer",
+          "ocr_confidence": 83.75,
+          "warnings": []
+        },
+        {
+          "region_id": "r025",
+          "reading_order": 25,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9643357396125793,
+          "bbox_xyxy_normalized": [
+            0.0748,
+            0.796308,
+            0.4816,
+            0.899385
+          ],
+          "bbox_xyxy_pixels": [
+            187,
+            2588,
+            1204,
+            2923
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r025_article_text_conf_0p96.png",
+          "ocr_text": "To be very specific, regard lights-out?\nOften students study in their closets without\nthe slightest feeling of guilt, feeling as though\nthe standards are not really their own, If such\nareas were in student government hands, the prob=\nlems could be worked on with more sensitivity,\nfor the Councii--being students themselves=—would\nunderstand the students better than the faculty.",
+          "ocr_confidence": 89.93,
+          "warnings": []
+        },
+        {
+          "region_id": "r026",
+          "reading_order": 26,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7327732443809509,
+          "bbox_xyxy_normalized": [
+            0.512,
+            0.816615,
+            0.92,
+            0.855692
+          ],
+          "bbox_xyxy_pixels": [
+            1280,
+            2654,
+            2300,
+            2781
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r026_article_text_conf_0p73.png",
+          "ocr_text": "EDITOR'S NOTE: A list of college addresses by\nclass may be obtained from the ISSiNFO upon re=\nquest,",
+          "ocr_confidence": 85.56,
+          "warnings": []
+        },
+        {
+          "region_id": "r027",
+          "reading_order": 27,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9305432438850403,
+          "bbox_xyxy_normalized": [
+            0.5124,
+            0.872,
+            0.9196,
+            0.912
+          ],
+          "bbox_xyxy_pixels": [
+            1281,
+            2834,
+            2299,
+            2964
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r027_article_text_conf_0p93.png",
+          "ocr_text": "way of the Town Meeting, could increase student\nparticipation in standard=making, we could all\nconduct ourselves by values genuinely our own,",
+          "ocr_confidence": 92.38,
+          "warnings": []
+        },
+        {
+          "region_id": "r028",
+          "reading_order": 28,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9403495192527771,
+          "bbox_xyxy_normalized": [
+            0.076,
+            0.9,
+            0.482,
+            0.951692
+          ],
+          "bbox_xyxy_pixels": [
+            190,
+            2925,
+            1205,
+            3093
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r028_article_text_conf_0p94.png",
+          "ocr_text": "Every n man should ‘regulate his. conduct by\nvalues which are genuinely his. To follow the\nstandards of another is to be unfree, If the\nCouncil, working together with the students by",
+          "ocr_confidence": 84.53,
+          "warnings": []
+        },
+        {
+          "region_id": "r029",
+          "reading_order": 29,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.4887470602989197,
+          "bbox_xyxy_normalized": [
+            0.6964,
+            0.924,
+            0.9196,
+            0.949846
+          ],
+          "bbox_xyxy_pixels": [
+            1741,
+            3003,
+            2299,
+            3087
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_003/page_003_r029_article_text_conf_0p49.png",
+          "ocr_text": "M, Do Smith IV\nCommissioner of Recreation",
+          "ocr_confidence": 82.0,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "page_id": "issue_test_p004",
+      "page_number": 4,
+      "rendered_image_path": "data/output_poc/run_20260611_180246/rendered_pages/page_004.png",
+      "regions": [
+        {
+          "region_id": "r001",
+          "reading_order": 1,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.8412960767745972,
+          "bbox_xyxy_normalized": [
+            0.0868,
+            0.085538,
+            0.1404,
+            0.096615
+          ],
+          "bbox_xyxy_pixels": [
+            217,
+            278,
+            351,
+            314
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r001_unknown_conf_0p84.png",
+          "ocr_text": "Page 4",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r002",
+          "reading_order": 2,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.8426464796066284,
+          "bbox_xyxy_normalized": [
+            0.4476,
+            0.085231,
+            0.5444,
+            0.096923
+          ],
+          "bbox_xyxy_pixels": [
+            1119,
+            277,
+            1361,
+            315
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r002_unknown_conf_0p84.png",
+          "ocr_text": "The ISSINFO",
+          "ocr_confidence": 87.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r003",
+          "reading_order": 3,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.8964512348175049,
+          "bbox_xyxy_normalized": [
+            0.8,
+            0.085846,
+            0.9144,
+            0.096308
+          ],
+          "bbox_xyxy_pixels": [
+            2000,
+            279,
+            2286,
+            313
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r003_unknown_conf_0p90.png",
+          "ocr_text": "December 1958",
+          "ocr_confidence": 95.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r004",
+          "reading_order": 4,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9272535443305969,
+          "bbox_xyxy_normalized": [
+            0.5152,
+            0.108,
+            0.9224,
+            0.134462
+          ],
+          "bbox_xyxy_pixels": [
+            1288,
+            351,
+            2306,
+            437
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r004_article_text_conf_0p93.png",
+          "ocr_text": "a House for dinner, and generally show us the\nropes.\n. Pe Te ee a a Te",
+          "ocr_confidence": 59.71,
+          "warnings": []
+        },
+        {
+          "region_id": "r005",
+          "reading_order": 5,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.9384596943855286,
+          "bbox_xyxy_normalized": [
+            0.0728,
+            0.118769,
+            0.4848,
+            0.148308
+          ],
+          "bbox_xyxy_pixels": [
+            182,
+            386,
+            1212,
+            482
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r005_headline_conf_0p94.png",
+          "ocr_text": "Marehing Through Harvard",
+          "ocr_confidence": 92.33,
+          "warnings": []
+        },
+        {
+          "region_id": "r006",
+          "reading_order": 6,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9731503129005432,
+          "bbox_xyxy_normalized": [
+            0.516,
+            0.135385,
+            0.9236,
+            0.263077
+          ],
+          "bbox_xyxy_pixels": [
+            1290,
+            440,
+            2309,
+            855
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r006_article_text_conf_0p97.png",
+          "ocr_text": "I know you are wondering how we are faring\nacademically. We seem to have had a good back—\nground in everything at ISS. The only difference\nis the greater bulk of work up here. Many of\nthe boys stay up regularly until three or four\no'clock in the morning to work. I! can thank the\nextended Jights-out last year for my wisdom in\nthat area. J! always try to wind up about 12 and\nget to bed, and consequently have to budget my\ntime during the day.\n_ = a",
+          "ocr_confidence": 88.18,
+          "warnings": []
+        },
+        {
+          "region_id": "r007",
+          "reading_order": 7,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.7429080605506897,
+          "bbox_xyxy_normalized": [
+            0.118,
+            0.163692,
+            0.4476,
+            0.183385
+          ],
+          "bbox_xyxy_pixels": [
+            295,
+            532,
+            1119,
+            596
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r007_headline_conf_0p74.png",
+          "ocr_text": "SHERMAN HITS IVY LEAGUE",
+          "ocr_confidence": 94.75,
+          "warnings": []
+        },
+        {
+          "region_id": "r008",
+          "reading_order": 8,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9786231517791748,
+          "bbox_xyxy_normalized": [
+            0.0788,
+            0.198154,
+            0.4856,
+            0.288923
+          ],
+          "bbox_xyxy_pixels": [
+            197,
+            644,
+            1214,
+            939
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r008_article_text_conf_0p98.png",
+          "ocr_text": "This is the first ina series of articles\nabout various colleges and universities which\nIndian Springs Alumni are attending. It is the\naim in printing these articles to give descrip=\ntions and impressions of these schools for the\nbenefit of students (and their parents) who may\nbe interested in attending them,\nam.",
+          "ocr_confidence": 88.65,
+          "warnings": []
+        },
+        {
+          "region_id": "r009",
+          "reading_order": 9,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9724529981613159,
+          "bbox_xyxy_normalized": [
+            0.5156,
+            0.263692,
+            0.9244,
+            0.366462
+          ],
+          "bbox_xyxy_pixels": [
+            1289,
+            857,
+            2311,
+            1191
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r009_article_text_conf_0p97.png",
+          "ocr_text": "ee ,\n} tried out for the big Glee Club, but did\nnot make it. However, J did make the Freshman\nGlee Club, and have been made Head ‘Manager. The\nFreshman Glee Club is vastly inferior to ISS,\nand the Harvard Glee Club is not really too su~\nperior. When you get away from ISS, you see\nthat the Glee Club was one of the most rewarding\nexperiences there.\nsy",
+          "ocr_confidence": 83.23,
+          "warnings": []
+        },
+        {
+          "region_id": "r010",
+          "reading_order": 10,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9672667384147644,
+          "bbox_xyxy_normalized": [
+            0.0784,
+            0.289538,
+            0.4852,
+            0.341231
+          ],
+          "bbox_xyxy_pixels": [
+            196,
+            941,
+            1213,
+            1109
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r010_article_text_conf_0p97.png",
+          "ocr_text": "The material about Harvard in this article\ncomes from Bobby Sherman, former ISS Mayor,\nclass of '58, The article is made up of portions\nfrom two letters received from Sherman this year.",
+          "ocr_confidence": 92.88,
+          "warnings": []
+        },
+        {
+          "region_id": "r011",
+          "reading_order": 11,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9502029418945312,
+          "bbox_xyxy_normalized": [
+            0.0788,
+            0.366769,
+            0.486,
+            0.405231
+          ],
+          "bbox_xyxy_pixels": [
+            197,
+            1192,
+            1215,
+            1317
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r011_article_text_conf_0p95.png",
+          "ocr_text": "Since it is after midnight now, and every-—\none is still up, | decided to take this oppor-\ntunity to write,",
+          "ocr_confidence": 87.43,
+          "warnings": []
+        },
+        {
+          "region_id": "r012",
+          "reading_order": 12,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9620313048362732,
+          "bbox_xyxy_normalized": [
+            0.5168,
+            0.366769,
+            0.9248,
+            0.418769
+          ],
+          "bbox_xyxy_pixels": [
+            1292,
+            1192,
+            2312,
+            1361
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r012_article_text_conf_0p96.png",
+          "ocr_text": "eine wees eae see\nHarvard is all it is cracked up fo be. Of\ncourse it is quite rigorous--too rigorous in\nfact to allow for sufficient thinking. That is\nreally the only objection | have to Harvard.",
+          "ocr_confidence": 82.78,
+          "warnings": []
+        },
+        {
+          "region_id": "r013",
+          "reading_order": 13,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.979302704334259,
+          "bbox_xyxy_normalized": [
+            0.078,
+            0.406154,
+            0.4868,
+            0.560615
+          ],
+          "bbox_xyxy_pixels": [
+            195,
+            1320,
+            1217,
+            1822
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r013_article_text_conf_0p98.png",
+          "ocr_text": "no BO\nlt is very hard to start describing Harvard\nat any particular point. First of all, it is\nhuget All of the Freshmen are housed in the\nYard, which reeks of tradition. | have one\nclass in a building which stands next door to\nLongfellow’s house, and not long ago, I! found\nTheodore Roosevelt's name carved into a stone in\na very unobtrusive place. Some of fhe dorms are\nold. Several of them antedate the Revolution,\nbut they have all been remodeled. We had the\ngood fortune of getting a relatively new dorm\n(1920), and we are very satisfied,",
+          "ocr_confidence": 86.61,
+          "warnings": []
+        },
+        {
+          "region_id": "r014",
+          "reading_order": 14,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9442107081413269,
+          "bbox_xyxy_normalized": [
+            0.516,
+            0.443385,
+            0.9248,
+            0.509846
+          ],
+          "bbox_xyxy_pixels": [
+            1290,
+            1441,
+            2312,
+            1657
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r014_article_text_conf_0p94.png",
+          "ocr_text": "The !SSINFO editors would like to request\nthat other Alumni contribute their impressions\nof college tife. Your experiences are an in-\nvalueable aid to ISS Seniors selecting a college\nor university to attend,",
+          "ocr_confidence": 87.55,
+          "warnings": []
+        },
+        {
+          "region_id": "r015",
+          "reading_order": 15,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.7322155237197876,
+          "bbox_xyxy_normalized": [
+            0.5176,
+            0.531692,
+            0.7816,
+            0.545231
+          ],
+          "bbox_xyxy_pixels": [
+            1294,
+            1728,
+            1954,
+            1772
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r015_headline_conf_0p73.png",
+          "ocr_text": "PAGEANT ~ Continued from page !",
+          "ocr_confidence": 86.83,
+          "warnings": []
+        },
+        {
+          "region_id": "r016",
+          "reading_order": 16,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9716752171516418,
+          "bbox_xyxy_normalized": [
+            0.5184,
+            0.548308,
+            0.9364,
+            0.651385
+          ],
+          "bbox_xyxy_pixels": [
+            1296,
+            1782,
+            2341,
+            2117
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r016_article_text_conf_0p97.png",
+          "ocr_text": "Mann, flute; Barry Shank, trumpet;~-al! three of\nthe Birmingham Symphony; Walter Moeck, trumpet, }\nand director of the Birmingham Pops Orchestra;\nand William Leon, trumpet, of Howard College.\nStudent accompanists wil! be Joe Hamner, organ,\nand Neely Bruce, piano, Mary Lynn Draper,\ndaughter of ISS French teacher, will be the so=\nloist featured in \"O Holy Night.\"\noe _",
+          "ocr_confidence": 87.15,
+          "warnings": []
+        },
+        {
+          "region_id": "r017",
+          "reading_order": 17,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9783758521080017,
+          "bbox_xyxy_normalized": [
+            0.0792,
+            0.561231,
+            0.4868,
+            0.637538
+          ],
+          "bbox_xyxy_pixels": [
+            198,
+            1824,
+            1217,
+            2072
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r017_article_text_conf_0p98.png",
+          "ocr_text": "Fe OO é OE\nOne facet of Harvard which surprised me a\ngreat deal, after hearing the complaints from\nPreston and Badham, was that we have excellent\nfood. The food here is actually better than at\nISS. It is provided in untimited abundance, and\nin much more variety than at JSS,",
+          "ocr_confidence": 84.24,
+          "warnings": []
+        },
+        {
+          "region_id": "r018",
+          "reading_order": 18,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9437811374664307,
+          "bbox_xyxy_normalized": [
+            0.0808,
+            0.638462,
+            0.4868,
+            0.690154
+          ],
+          "bbox_xyxy_pixels": [
+            202,
+            2075,
+            1217,
+            2243
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r018_article_text_conf_0p94.png",
+          "ocr_text": "EE On\niy favorite course is entitled \"A Historical\nIntroduction to the Physical Sciences,\" and it\nis about one-third Science, one-third history,\nand a third philosophy. | enjoy it tremendousiy$",
+          "ocr_confidence": 77.93,
+          "warnings": []
+        },
+        {
+          "region_id": "r019",
+          "reading_order": 19,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.97695392370224,
+          "bbox_xyxy_normalized": [
+            0.5196,
+            0.652,
+            0.9288,
+            0.897846
+          ],
+          "bbox_xyxy_pixels": [
+            1299,
+            2119,
+            2322,
+            2918
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r019_article_text_conf_0p98.png",
+          "ocr_text": "a\nThe background music for the final part of\nthe program is \"The Christmas Crib” by Roy Ring-\nwald, A student has pictured the scene as \"A\ndesolate stable ona chill winter night long ago.\nThe Glee Club, singing in the background, poetic-\nly describes the scene as an off-stage narrator\nunfolds the story, The scene gradually bright=\nens, and one feels as though he were actually\npresent in the stable, Mary and Joseph. appear\nand enter the stable quietly. Suddenly, a bril-\nliant star is seen overhead and its brilliance\ncauses the alien darkness to assume a more gen-\ntle bearing. Angels, shepherds, and wise men\nappear in turn and knee! reverently to worship.\nAs the various characters enter, the Glee Club\nestablishes the corresponding mood. After the\nfinal scene, the audience goes out quietly.\"\nThe traditional collection for New Hope School\nwill be taken during the program,",
+          "ocr_confidence": 89.64,
+          "warnings": []
+        },
+        {
+          "region_id": "r020",
+          "reading_order": 20,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9528841376304626,
+          "bbox_xyxy_normalized": [
+            0.0796,
+            0.690769,
+            0.4884,
+            0.796
+          ],
+          "bbox_xyxy_pixels": [
+            199,
+            2245,
+            1221,
+            2587
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r020_article_text_conf_0p95.png",
+          "ocr_text": "a A rr ae\n4 was gratified to find, when | got up here,\nthat Harvard isn't the cruel, impersonal, harsh\ndiploma-mi!! which Wyatt characterized it as,\nThe first week, my faculfy advisor had me down\nto his house for tea. The upperclassmen whom\nBuddy and | met before we left home seem to feel\nan obligation to make us feel at home, and they\nhave gone out of their way to invite us down to\nenc sen te ES LE ET SI TE",
+          "ocr_confidence": 80.65,
+          "warnings": []
+        },
+        {
+          "region_id": "r021",
+          "reading_order": 21,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.6642232537269592,
+          "bbox_xyxy_normalized": [
+            0.0804,
+            0.815692,
+            0.3512,
+            0.829231
+          ],
+          "bbox_xyxy_pixels": [
+            201,
+            2651,
+            878,
+            2695
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r021_headline_conf_0p66.png",
+          "ocr_text": "MARRIAGE — Continued from page |",
+          "ocr_confidence": 86.83,
+          "warnings": []
+        },
+        {
+          "region_id": "r022",
+          "reading_order": 22,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.2666093707084656,
+          "bbox_xyxy_normalized": [
+            0.0804,
+            0.815692,
+            0.3512,
+            0.829231
+          ],
+          "bbox_xyxy_pixels": [
+            201,
+            2651,
+            878,
+            2695
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r022_article_text_conf_0p27.png",
+          "ocr_text": "MARRIAGE — Continued from page |",
+          "ocr_confidence": 86.83,
+          "warnings": []
+        },
+        {
+          "region_id": "r023",
+          "reading_order": 23,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.963498055934906,
+          "bbox_xyxy_normalized": [
+            0.0808,
+            0.833538,
+            0.4888,
+            0.872615
+          ],
+          "bbox_xyxy_pixels": [
+            202,
+            2709,
+            1222,
+            2836
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r023_article_text_conf_0p96.png",
+          "ocr_text": "versity of Leval in Quebec. The couple will be\nmarried in Berginfield and will return to the\ncampus after the holidays.\na. oa Pp ene",
+          "ocr_confidence": 80.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r024",
+          "reading_order": 24,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9773358106613159,
+          "bbox_xyxy_normalized": [
+            0.0812,
+            0.873231,
+            0.4896,
+            0.951385
+          ],
+          "bbox_xyxy_pixels": [
+            203,
+            2838,
+            1224,
+            3092
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r024_article_text_conf_0p98.png",
+          "ocr_text": "ie ei ee i Aa\nMr. MacDonald B. Fleming revealed a few\ndays ago his engagement to Miss Ima Jean Culbert-\nson of Lebanon, Tennessee. Air. Fleming says\nthat the marriage wil! probably take place next\nJuly. Miss Culbertson teaches chemistry and\nbiology at Cumberiand University.",
+          "ocr_confidence": 84.91,
+          "warnings": []
+        },
+        {
+          "region_id": "r025",
+          "reading_order": 25,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9669859409332275,
+          "bbox_xyxy_normalized": [
+            0.52,
+            0.898769,
+            0.9284,
+            0.950462
+          ],
+          "bbox_xyxy_pixels": [
+            1300,
+            2921,
+            2321,
+            3089
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_004/page_004_r025_article_text_conf_0p97.png",
+          "ocr_text": "Total community effort has, in past years,\nproduced stirring performances and has never\nfailed to accomplish a beauty of heart-warming\nproportions-=both visually and ecoustically.",
+          "ocr_confidence": 85.08,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "page_id": "issue_test_p005",
+      "page_number": 5,
+      "rendered_image_path": "data/output_poc/run_20260611_180246/rendered_pages/page_005.png",
+      "regions": [
+        {
+          "region_id": "r001",
+          "reading_order": 1,
+          "label": "image",
+          "raw_label": "figure",
+          "confidence": 0.20594683289527893,
+          "bbox_xyxy_normalized": [
+            0.0764,
+            0.091077,
+            0.2944,
+            0.155385
+          ],
+          "bbox_xyxy_pixels": [
+            191,
+            296,
+            736,
+            505
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r001_image_conf_0p21.png",
+          "ocr_text": "",
+          "ocr_confidence": null,
+          "warnings": [
+            "ocr_skipped_for_label"
+          ]
+        },
+        {
+          "region_id": "r002",
+          "reading_order": 2,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.7710373401641846,
+          "bbox_xyxy_normalized": [
+            0.0788,
+            0.077538,
+            0.194,
+            0.089231
+          ],
+          "bbox_xyxy_pixels": [
+            197,
+            252,
+            485,
+            290
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r002_unknown_conf_0p77.png",
+          "ocr_text": "December 1958",
+          "ocr_confidence": 91.5,
+          "warnings": []
+        },
+        {
+          "region_id": "r003",
+          "reading_order": 3,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.39278554916381836,
+          "bbox_xyxy_normalized": [
+            0.44,
+            0.077231,
+            0.5408,
+            0.090462
+          ],
+          "bbox_xyxy_pixels": [
+            1100,
+            251,
+            1352,
+            294
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r003_unknown_conf_0p39.png",
+          "ocr_text": "The. ISSJNEO.",
+          "ocr_confidence": 22.5,
+          "warnings": []
+        },
+        {
+          "region_id": "r004",
+          "reading_order": 4,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.8384032249450684,
+          "bbox_xyxy_normalized": [
+            0.844,
+            0.078462,
+            0.8988,
+            0.090462
+          ],
+          "bbox_xyxy_pixels": [
+            2110,
+            255,
+            2247,
+            294
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r004_unknown_conf_0p84.png",
+          "ocr_text": "Page 5",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r005",
+          "reading_order": 5,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.4380887746810913,
+          "bbox_xyxy_normalized": [
+            0.382,
+            0.096923,
+            0.508,
+            0.113846
+          ],
+          "bbox_xyxy_pixels": [
+            955,
+            315,
+            1270,
+            370
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r005_headline_conf_0p44.png",
+          "ocr_text": "FROM THE",
+          "ocr_confidence": 93.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r006",
+          "reading_order": 6,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.3398649990558624,
+          "bbox_xyxy_normalized": [
+            0.7804,
+            0.107077,
+            0.844,
+            0.168923
+          ],
+          "bbox_xyxy_pixels": [
+            1951,
+            348,
+            2110,
+            549
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r006_unknown_conf_0p34.png",
+          "ocr_text": "f US",
+          "ocr_confidence": 64.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r007",
+          "reading_order": 7,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.8359227776527405,
+          "bbox_xyxy_normalized": [
+            0.4508,
+            0.116615,
+            0.6316,
+            0.143077
+          ],
+          "bbox_xyxy_pixels": [
+            1127,
+            379,
+            1579,
+            465
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r007_headline_conf_0p84.png",
+          "ocr_text": "SIDELINES",
+          "ocr_confidence": 89.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r008",
+          "reading_order": 8,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.9105847477912903,
+          "bbox_xyxy_normalized": [
+            0.0896,
+            0.163385,
+            0.4508,
+            0.181538
+          ],
+          "bbox_xyxy_pixels": [
+            224,
+            531,
+            1127,
+            590
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r008_headline_conf_0p91.png",
+          "ocr_text": "SOCCER PREMIERE AT McCALLIE",
+          "ocr_confidence": 93.75,
+          "warnings": []
+        },
+        {
+          "region_id": "r009",
+          "reading_order": 9,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.6764777302742004,
+          "bbox_xyxy_normalized": [
+            0.5996,
+            0.150769,
+            0.8212,
+            0.169846
+          ],
+          "bbox_xyxy_pixels": [
+            1499,
+            490,
+            2053,
+            552
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r009_headline_conf_0p68.png",
+          "ocr_text": "JUST BETWEEN US",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r010",
+          "reading_order": 10,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.971195638179779,
+          "bbox_xyxy_normalized": [
+            0.5072,
+            0.176615,
+            0.9136,
+            0.228308
+          ],
+          "bbox_xyxy_pixels": [
+            1268,
+            574,
+            2284,
+            742
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r010_article_text_conf_0p97.png",
+          "ocr_text": "Two hustling ISS Basketball! Teams started\nthe season off in high gear against Columbiana\ntwo weeks ago when both varsity and “BY” teams\ncame through with victories,\n=~ - & sa:",
+          "ocr_confidence": 80.35,
+          "warnings": []
+        },
+        {
+          "region_id": "r011",
+          "reading_order": 11,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9766374826431274,
+          "bbox_xyxy_normalized": [
+            0.0708,
+            0.188923,
+            0.4772,
+            0.278462
+          ],
+          "bbox_xyxy_pixels": [
+            177,
+            614,
+            1193,
+            905
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r011_article_text_conf_0p98.png",
+          "ocr_text": "Speed, size, experience and good sportsman=\nship characterized the McCallie soccer team,\nfirst interscholastic soccer rival of Indian\nSprings, in the game at Chattanooga last Saturday.\nThe neophyte ISS squad, playing veterans with an\nall-senior first string, mustered one goal to\nthe opponent's four.",
+          "ocr_confidence": 92.09,
+          "warnings": []
+        },
+        {
+          "region_id": "r012",
+          "reading_order": 12,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9620732069015503,
+          "bbox_xyxy_normalized": [
+            0.5068,
+            0.229231,
+            0.9132,
+            0.267385
+          ],
+          "bbox_xyxy_pixels": [
+            1267,
+            745,
+            2283,
+            869
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r012_article_text_conf_0p96.png",
+          "ocr_text": "The final scores were: Columbiana varsity--\n42, Indian Springs varsity--633 Columbiana \"B\"-—\n40, indian Springs \"B\"-—56,\noe a a",
+          "ocr_confidence": 69.95,
+          "warnings": []
+        },
+        {
+          "region_id": "r013",
+          "reading_order": 13,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9716525673866272,
+          "bbox_xyxy_normalized": [
+            0.5068,
+            0.268308,
+            0.9132,
+            0.331077
+          ],
+          "bbox_xyxy_pixels": [
+            1267,
+            872,
+            2283,
+            1076
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r013_article_text_conf_0p97.png",
+          "ocr_text": "in their second game of the season, played\nat Thompson High, the {SS basketball! teams split\na double-header—~-the \"B\" team taking its first\ndefeat and the varsity chalking up another vic-—\ntory.",
+          "ocr_confidence": 82.88,
+          "warnings": []
+        },
+        {
+          "region_id": "r014",
+          "reading_order": 14,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9774888753890991,
+          "bbox_xyxy_normalized": [
+            0.0704,
+            0.279077,
+            0.478,
+            0.393846
+          ],
+          "bbox_xyxy_pixels": [
+            176,
+            907,
+            1195,
+            1280
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r014_article_text_conf_0p98.png",
+          "ocr_text": "es Se Se\nAfter winning the toss, ISS elected to de=\nfend the east goal and McCaliie immediately\nset a fast pace, After four minutes of play,\nthey scored from the left-wing position ona\nbeautiful, twenty-yard shot, Midway in the sec-\nond quarter, they scored again on a corner kick\nsuperbly played by the right inside man. Af the\nbeginning of the third quarter, McCallie scored\ntwice in rapid succession on close goal shots,",
+          "ocr_confidence": 89.03,
+          "warnings": []
+        },
+        {
+          "region_id": "r015",
+          "reading_order": 15,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9789653420448303,
+          "bbox_xyxy_normalized": [
+            0.506,
+            0.332,
+            0.9144,
+            0.498769
+          ],
+          "bbox_xyxy_pixels": [
+            1265,
+            1079,
+            2286,
+            1621
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r015_article_text_conf_0p98.png",
+          "ocr_text": "That the ISS varsity was up against an ex=\nperienced team there was no doubt; and even\nthough ISS stayed ahead from the first quarter\nand throughout the game, Thompson was always a\nthreat, A significant factor in holding back\nthe Thompson opponents was a strong man=to=man\ndefense thrown up by ISS and led by Kip Porter.\nBoth teams had trouble finding their range dur=\ning the first half, and ISS led by only 8 points\nat half-time, However, the opposition was still\noff in the last half with ISS catching fire, and\nthe final score was 53-34, Ehney Camp led the\nISS offense with 22 points.\naa ea",
+          "ocr_confidence": 87.75,
+          "warnings": []
+        },
+        {
+          "region_id": "r016",
+          "reading_order": 16,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9704310894012451,
+          "bbox_xyxy_normalized": [
+            0.0712,
+            0.395077,
+            0.48,
+            0.471077
+          ],
+          "bbox_xyxy_pixels": [
+            178,
+            1284,
+            1200,
+            1531
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r016_article_text_conf_0p97.png",
+          "ocr_text": "- After the McCallie third string entered p! ay,\n(ISS was naturally able to compete more effec=\ntively==moving in close on Halfback kicks, After\nMcCallie'’s goalie fumbled a well=placed shof,\nLathrop and Raines cutmaneuvered the opposing\nfullbacks to score for Indian Springs.\noo",
+          "ocr_confidence": 81.05,
+          "warnings": []
+        },
+        {
+          "region_id": "r017",
+          "reading_order": 17,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9757128357887268,
+          "bbox_xyxy_normalized": [
+            0.0712,
+            0.472308,
+            0.4788,
+            0.561231
+          ],
+          "bbox_xyxy_pixels": [
+            178,
+            1535,
+            1197,
+            1824
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r017_article_text_conf_0p98.png",
+          "ocr_text": "rs rs Be rr |\nMcCal ti ie School. was one of the first mem=\nbers of the Independent School Conference to\nparticipate in soccer competition, It’s teams\nhave, in past years, captured both second and\nthird positions in Conference play. This year’s\nteam has high hopes and good odds to win the\nConference Championship,",
+          "ocr_confidence": 81.35,
+          "warnings": []
+        },
+        {
+          "region_id": "r018",
+          "reading_order": 18,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9787722826004028,
+          "bbox_xyxy_normalized": [
+            0.5064,
+            0.499385,
+            0.9152,
+            0.64
+          ],
+          "bbox_xyxy_pixels": [
+            1266,
+            1623,
+            2288,
+            2080
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r018_article_text_conf_0p98.png",
+          "ocr_text": "In the \"B\" game, Thompson definitely out=\nplayed and out=hustled ISS. Offensively, ISS\nhad trouble from the floor and especially from\nthe foul lines and defensively, they could not\neven siow down the hard-driving of the aggres-\nsive Thompson team, Also an obstacle to ISS was\nthe tight zone defense played by Thompson which\nforced 1SS_ fo shoot from the outside, Failing\neither to hit well from the outside or to re-\nbound the missed shots, the §!SS \"B\" team lost by\n@ score of 42=34,",
+          "ocr_confidence": 84.56,
+          "warnings": []
+        },
+        {
+          "region_id": "r019",
+          "reading_order": 19,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.969296395778656,
+          "bbox_xyxy_normalized": [
+            0.0716,
+            0.561846,
+            0.4792,
+            0.625846
+          ],
+          "bbox_xyxy_pixels": [
+            179,
+            1826,
+            1198,
+            2034
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r019_article_text_conf_0p97.png",
+          "ocr_text": "indian Springs has led in developing soccer\ncompetition among schools in the Birmingham=~\nShelby County area having scheduled clinic=-type\ngames with St, Bernard's and Birmingham Univer=\nsity schools.",
+          "ocr_confidence": 83.04,
+          "warnings": []
+        },
+        {
+          "region_id": "r020",
+          "reading_order": 20,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.888594925403595,
+          "bbox_xyxy_normalized": [
+            0.1624,
+            0.633846,
+            0.3668,
+            0.650462
+          ],
+          "bbox_xyxy_pixels": [
+            406,
+            2060,
+            917,
+            2114
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r020_headline_conf_0p89.png",
+          "ocr_text": "POETIC EXCHANGE",
+          "ocr_confidence": 94.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r021",
+          "reading_order": 21,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.978001594543457,
+          "bbox_xyxy_normalized": [
+            0.5076,
+            0.640615,
+            0.9156,
+            0.731077
+          ],
+          "bbox_xyxy_pixels": [
+            1269,
+            2082,
+            2289,
+            2376
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r021_article_text_conf_0p98.png",
+          "ocr_text": "Most alumni who visited the campus over the\nThanksgiving holidays were in time to see ISS's\nfirst interscholastic game} Familiar faces in-\ncluded Biil Lewis, Joe Pigford, Tommy Lane, John\n& Wilmer Poynor, Arthur Bagby, Bob Hawk, Horace\nDoss, McGhee Porter, Eston Stead, Hardie Meade,\nAilen Williams, Jerry Pieh and Bob Cleckler,",
+          "ocr_confidence": 89.04,
+          "warnings": []
+        },
+        {
+          "region_id": "r022",
+          "reading_order": 22,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9630601406097412,
+          "bbox_xyxy_normalized": [
+            0.072,
+            0.655385,
+            0.4788,
+            0.705846
+          ],
+          "bbox_xyxy_pixels": [
+            180,
+            2130,
+            1197,
+            2294
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r022_article_text_conf_0p96.png",
+          "ocr_text": "The following poems were recently exchanged\nbetween “Anonymous\"=~a person living in a place\nknown as Cambridge, Mass. (the first poem), and\nMr. Frank Cantey--our own “Poet Laureate.”",
+          "ocr_confidence": 84.3,
+          "warnings": []
+        },
+        {
+          "region_id": "r023",
+          "reading_order": 23,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.5559831261634827,
+          "bbox_xyxy_normalized": [
+            0.0716,
+            0.718769,
+            0.318,
+            0.732
+          ],
+          "bbox_xyxy_pixels": [
+            179,
+            2336,
+            795,
+            2379
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r023_article_text_conf_0p56.png",
+          "ocr_text": "To Poet Laureate of I. So. So’",
+          "ocr_confidence": 79.57,
+          "warnings": []
+        },
+        {
+          "region_id": "r024",
+          "reading_order": 24,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.42234304547309875,
+          "bbox_xyxy_normalized": [
+            0.0716,
+            0.718769,
+            0.318,
+            0.732
+          ],
+          "bbox_xyxy_pixels": [
+            179,
+            2336,
+            795,
+            2379
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r024_headline_conf_0p42.png",
+          "ocr_text": "To Poet Laureate of I. So. So’",
+          "ocr_confidence": 79.57,
+          "warnings": []
+        },
+        {
+          "region_id": "r025",
+          "reading_order": 25,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7069676518440247,
+          "bbox_xyxy_normalized": [
+            0.0708,
+            0.744308,
+            0.4812,
+            0.797231
+          ],
+          "bbox_xyxy_pixels": [
+            177,
+            2419,
+            1203,
+            2591
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r025_article_text_conf_0p71.png",
+          "ocr_text": "Blesses are they, who, with pen in hand,\nSolve the problems of life with verses grand;\nBut damned are those who confound their philosophy,\nWith obscure expressions like \"Q,E.D.\"",
+          "ocr_confidence": 88.79,
+          "warnings": []
+        },
+        {
+          "region_id": "r026",
+          "reading_order": 26,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9733947515487671,
+          "bbox_xyxy_normalized": [
+            0.508,
+            0.756308,
+            0.916,
+            0.847692
+          ],
+          "bbox_xyxy_pixels": [
+            1270,
+            2458,
+            2290,
+            2755
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r026_article_text_conf_0p97.png",
+          "ocr_text": "Running 29 seconds slower than his best re=\ncorded time, Jerry Lanning crossed the finish\njine twenty-ninth in a field of seventy-six run-\nners, from eleven schools, in the State Cross\nCountry Cempetitionat Shades Valley last Friday.\nLanning was 83 seconds behind the new State Cham-\npion, Herschel Mills of Tuscaloosa County High.",
+          "ocr_confidence": 90.32,
+          "warnings": []
+        },
+        {
+          "region_id": "r027",
+          "reading_order": 27,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.2688639760017395,
+          "bbox_xyxy_normalized": [
+            0.6,
+            0.741846,
+            0.6128,
+            0.751692
+          ],
+          "bbox_xyxy_pixels": [
+            1500,
+            2411,
+            1532,
+            2443
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r027_headline_conf_0p27.png",
+          "ocr_text": "",
+          "ocr_confidence": null,
+          "warnings": []
+        },
+        {
+          "region_id": "r028",
+          "reading_order": 28,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.2269212305545807,
+          "bbox_xyxy_normalized": [
+            0.8016,
+            0.742154,
+            0.814,
+            0.751385
+          ],
+          "bbox_xyxy_pixels": [
+            2004,
+            2412,
+            2035,
+            2442
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r028_article_text_conf_0p23.png",
+          "ocr_text": "",
+          "ocr_confidence": null,
+          "warnings": []
+        },
+        {
+          "region_id": "r029",
+          "reading_order": 29,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8634549975395203,
+          "bbox_xyxy_normalized": [
+            0.3828,
+            0.808615,
+            0.478,
+            0.821846
+          ],
+          "bbox_xyxy_pixels": [
+            957,
+            2628,
+            1195,
+            2671
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r029_article_text_conf_0p86.png",
+          "ocr_text": "“anonymous”",
+          "ocr_confidence": 5.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r030",
+          "reading_order": 30,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.6148286461830139,
+          "bbox_xyxy_normalized": [
+            0.0724,
+            0.835385,
+            0.1252,
+            0.848308
+          ],
+          "bbox_xyxy_pixels": [
+            181,
+            2715,
+            313,
+            2757
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r030_article_text_conf_0p61.png",
+          "ocr_text": "REPLY:",
+          "ocr_confidence": 14.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r031",
+          "reading_order": 31,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.2242160588502884,
+          "bbox_xyxy_normalized": [
+            0.0724,
+            0.835385,
+            0.1252,
+            0.848308
+          ],
+          "bbox_xyxy_pixels": [
+            181,
+            2715,
+            313,
+            2757
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r031_headline_conf_0p22.png",
+          "ocr_text": "REPLY:",
+          "ocr_confidence": 14.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r032",
+          "reading_order": 32,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7866193652153015,
+          "bbox_xyxy_normalized": [
+            0.1212,
+            0.860923,
+            0.404,
+            0.913538
+          ],
+          "bbox_xyxy_pixels": [
+            303,
+            2798,
+            1010,
+            2969
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r032_article_text_conf_0p79.png",
+          "ocr_text": "To admit the phrase Q. E. D.\nBelongs in the realm of obscuri=T\nQuite definitely is the apo=G\nof sophmoric illitera-C",
+          "ocr_confidence": 88.29,
+          "warnings": []
+        },
+        {
+          "region_id": "r033",
+          "reading_order": 33,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9570087194442749,
+          "bbox_xyxy_normalized": [
+            0.5088,
+            0.872615,
+            0.916,
+            0.938769
+          ],
+          "bbox_xyxy_pixels": [
+            1272,
+            2836,
+            2290,
+            3051
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r033_article_text_conf_0p96.png",
+          "ocr_text": "An eight man {SS Cross Country Team wil!\ncompete in a weekend sports extravaganza at Troy\nState College Saturday. At least 150 runners\nfrom Florida, Georgia and Alabama are expected\nto participate.",
+          "ocr_confidence": 89.25,
+          "warnings": []
+        },
+        {
+          "region_id": "r034",
+          "reading_order": 34,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.741416871547699,
+          "bbox_xyxy_normalized": [
+            0.4332,
+            0.925538,
+            0.4788,
+            0.938154
+          ],
+          "bbox_xyxy_pixels": [
+            1083,
+            3008,
+            1197,
+            3049
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_005/page_005_r034_article_text_conf_0p74.png",
+          "ocr_text": "PLISS",
+          "ocr_confidence": 91.0,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "page_id": "issue_test_p006",
+      "page_number": 6,
+      "rendered_image_path": "data/output_poc/run_20260611_180246/rendered_pages/page_006.png",
+      "regions": [
+        {
+          "region_id": "r001",
+          "reading_order": 1,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.9003598093986511,
+          "bbox_xyxy_normalized": [
+            0.092,
+            0.081846,
+            0.1444,
+            0.092
+          ],
+          "bbox_xyxy_pixels": [
+            230,
+            266,
+            361,
+            299
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r001_unknown_conf_0p90.png",
+          "ocr_text": "Page 6",
+          "ocr_confidence": 94.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r002",
+          "reading_order": 2,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.902208149433136,
+          "bbox_xyxy_normalized": [
+            0.4432,
+            0.081538,
+            0.5396,
+            0.093231
+          ],
+          "bbox_xyxy_pixels": [
+            1108,
+            265,
+            1349,
+            303
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r002_unknown_conf_0p90.png",
+          "ocr_text": "The JSSINEO",
+          "ocr_confidence": 57.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r003",
+          "reading_order": 3,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.8830806016921997,
+          "bbox_xyxy_normalized": [
+            0.804,
+            0.083692,
+            0.9216,
+            0.094154
+          ],
+          "bbox_xyxy_pixels": [
+            2010,
+            272,
+            2304,
+            306
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r003_unknown_conf_0p88.png",
+          "ocr_text": "December 1958",
+          "ocr_confidence": 54.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r004",
+          "reading_order": 4,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.5101547241210938,
+          "bbox_xyxy_normalized": [
+            0.0804,
+            0.102769,
+            0.3964,
+            0.116923
+          ],
+          "bbox_xyxy_pixels": [
+            201,
+            334,
+            991,
+            380
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r004_article_text_conf_0p51.png",
+          "ocr_text": "SMOKE SIGNALS = Continued from page 3",
+          "ocr_confidence": 88.29,
+          "warnings": []
+        },
+        {
+          "region_id": "r005",
+          "reading_order": 5,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8927600383758545,
+          "bbox_xyxy_normalized": [
+            0.518,
+            0.108308,
+            0.926,
+            0.147385
+          ],
+          "bbox_xyxy_pixels": [
+            1295,
+            352,
+            2315,
+            479
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r005_article_text_conf_0p89.png",
+          "ocr_text": "The present Comhissioner of Recreation,\nMM. BD. Smith IV, has received acclaim from many\nquarters for his unique, well—carried-out dances,\nnd i",
+          "ocr_confidence": 74.55,
+          "warnings": []
+        },
+        {
+          "region_id": "r006",
+          "reading_order": 6,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9490000605583191,
+          "bbox_xyxy_normalized": [
+            0.082,
+            0.120923,
+            0.4884,
+            0.159692
+          ],
+          "bbox_xyxy_pixels": [
+            205,
+            393,
+            1221,
+            519
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r006_article_text_conf_0p95.png",
+          "ocr_text": "Quite a distinction has been awarded the\nJunior class! For the first time, the |!Ith grade\nhas extended lights-out!",
+          "ocr_confidence": 88.21,
+          "warnings": []
+        },
+        {
+          "region_id": "r007",
+          "reading_order": 7,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9701162576675415,
+          "bbox_xyxy_normalized": [
+            0.08,
+            0.160308,
+            0.488,
+            0.250462
+          ],
+          "bbox_xyxy_pixels": [
+            200,
+            521,
+            1220,
+            814
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r007_article_text_conf_0p97.png",
+          "ocr_text": "With extra-curricular activities taking so\nmuch afternoon and evening free time, the Juniors\nfelt that an occasional lights-out extension\nwould benefit their scholastic achievement.\nThey also felt that having a choice of working\nlate or going to bed would help them develop\nmore responsible study habits.\nan",
+          "ocr_confidence": 87.53,
+          "warnings": []
+        },
+        {
+          "region_id": "r008",
+          "reading_order": 8,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9486572742462158,
+          "bbox_xyxy_normalized": [
+            0.5184,
+            0.147692,
+            0.9272,
+            0.250154
+          ],
+          "bbox_xyxy_pixels": [
+            1296,
+            480,
+            2318,
+            813
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r008_article_text_conf_0p95.png",
+          "ocr_text": "(On \"November 22, there. was a record dance in\nthe library with the theme of modern art. Dec\norations consisted of a large mobile hanging\nfrom the ceiling, and various paintings on the\nwalls, all of which characterized the theme. At\nthe end of the dance, 150 balloons cascaded down\nto the floor from above, surprising the merry—\nmakers with new color and noise.",
+          "ocr_confidence": 89.45,
+          "warnings": []
+        },
+        {
+          "region_id": "r009",
+          "reading_order": 9,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9532100558280945,
+          "bbox_xyxy_normalized": [
+            0.0804,
+            0.251385,
+            0.4876,
+            0.302462
+          ],
+          "bbox_xyxy_pixels": [
+            201,
+            817,
+            1219,
+            983
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r009_article_text_conf_0p95.png",
+          "ocr_text": "Self-enforced regulations are the same for\nJuniors as for Seniors. The faculty may inspect\nthe situation at any time and misconduct would\nresult in losing these privileges permanently.\nVT ee",
+          "ocr_confidence": 89.53,
+          "warnings": []
+        },
+        {
+          "region_id": "r010",
+          "reading_order": 10,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9469624161720276,
+          "bbox_xyxy_normalized": [
+            0.5188,
+            0.251692,
+            0.9264,
+            0.290769
+          ],
+          "bbox_xyxy_pixels": [
+            1297,
+            818,
+            2316,
+            945
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r010_article_text_conf_0p95.png",
+          "ocr_text": "The Christmas Dance, possibly the biggest of\nthe year, will be December 13 in the gymnasium,\nThe band will be Paul Moley's. Don't miss it!",
+          "ocr_confidence": 92.56,
+          "warnings": []
+        },
+        {
+          "region_id": "r011",
+          "reading_order": 11,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8601225018501282,
+          "bbox_xyxy_normalized": [
+            0.1216,
+            0.302154,
+            0.2176,
+            0.314462
+          ],
+          "bbox_xyxy_pixels": [
+            304,
+            982,
+            544,
+            1022
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r011_article_text_conf_0p86.png",
+          "ocr_text": "Who's next?",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r012",
+          "reading_order": 12,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.21793164312839508,
+          "bbox_xyxy_normalized": [
+            0.62,
+            0.325846,
+            0.8244,
+            0.366154
+          ],
+          "bbox_xyxy_pixels": [
+            1550,
+            1059,
+            2061,
+            1190
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r012_headline_conf_0p22.png",
+          "ocr_text": "OFFICIAL DOCUMENTS\nof the\nCommission on Protection",
+          "ocr_confidence": 88.57,
+          "warnings": []
+        },
+        {
+          "region_id": "r013",
+          "reading_order": 13,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.96927410364151,
+          "bbox_xyxy_normalized": [
+            0.08,
+            0.340308,
+            0.4888,
+            0.418462
+          ],
+          "bbox_xyxy_pixels": [
+            200,
+            1106,
+            1222,
+            1360
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r013_article_text_conf_0p97.png",
+          "ocr_text": "A special course in Music Theory was begun\non November 20 for boys who were especially in-\nterested in music theory and who may plan to ma=\njor in music in college. Eight boys are pre-\nsently in the class which meets regularly on\nThursday evenings.",
+          "ocr_confidence": 90.7,
+          "warnings": []
+        },
+        {
+          "region_id": "r014",
+          "reading_order": 14,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.2051539272069931,
+          "bbox_xyxy_normalized": [
+            0.6192,
+            0.352923,
+            0.8252,
+            0.365846
+          ],
+          "bbox_xyxy_pixels": [
+            1548,
+            1147,
+            2063,
+            1189
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r014_article_text_conf_0p21.png",
+          "ocr_text": "Commission on Protection",
+          "ocr_confidence": 95.67,
+          "warnings": []
+        },
+        {
+          "region_id": "r015",
+          "reading_order": 15,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.6781913042068481,
+          "bbox_xyxy_normalized": [
+            0.5932,
+            0.378154,
+            0.8496,
+            0.392
+          ],
+          "bbox_xyxy_pixels": [
+            1483,
+            1229,
+            2124,
+            1274
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r015_article_text_conf_0p68.png",
+          "ocr_text": "—-David H. Rinald, Commissioner",
+          "ocr_confidence": 78.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r016",
+          "reading_order": 16,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.83722984790802,
+          "bbox_xyxy_normalized": [
+            0.518,
+            0.404615,
+            0.928,
+            0.430769
+          ],
+          "bbox_xyxy_pixels": [
+            1295,
+            1315,
+            2320,
+            1400
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r016_article_text_conf_0p84.png",
+          "ocr_text": "Article | - A smal! bonfire was started on the\ndirt road between the horse-barn and the shop.",
+          "ocr_confidence": 89.22,
+          "warnings": []
+        },
+        {
+          "region_id": "r017",
+          "reading_order": 17,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9714974164962769,
+          "bbox_xyxy_normalized": [
+            0.0796,
+            0.442154,
+            0.4888,
+            0.572615
+          ],
+          "bbox_xyxy_pixels": [
+            199,
+            1437,
+            1222,
+            1861
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r017_article_text_conf_0p97.png",
+          "ocr_text": "The class of '62 (Freshmen) recently re-\nelected class officers because of their belief\nthat earlier elections were based on \"just im\npressions.\" The new officers are virtually the\nsame as previous ones, however: Pt asident Frank\nPoynor, Vice=President of Education Madoc Thomas,\nVice-President of Services Robert Hoggard, Vice—\nPresident of Protection Ed Williams, Vice—Presi-\ndent of Development Lem Coley, Vice-President of\nRecreation Howard Cruse.",
+          "ocr_confidence": 89.62,
+          "warnings": []
+        },
+        {
+          "region_id": "r018",
+          "reading_order": 18,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.24172838032245636,
+          "bbox_xyxy_normalized": [
+            0.1724,
+            0.429538,
+            0.184,
+            0.438462
+          ],
+          "bbox_xyxy_pixels": [
+            431,
+            1396,
+            460,
+            1425
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r018_article_text_conf_0p24.png",
+          "ocr_text": "",
+          "ocr_confidence": null,
+          "warnings": []
+        },
+        {
+          "region_id": "r019",
+          "reading_order": 19,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8504092693328857,
+          "bbox_xyxy_normalized": [
+            0.518,
+            0.442769,
+            0.9276,
+            0.482769
+          ],
+          "bbox_xyxy_pixels": [
+            1295,
+            1439,
+            2319,
+            1569
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r019_article_text_conf_0p85.png",
+          "ocr_text": "Article Il - At the sound of the siren, Chief\nBatson & company rallied and put out the holo\ncaust In precisely six and one-half minutes,",
+          "ocr_confidence": 87.62,
+          "warnings": []
+        },
+        {
+          "region_id": "r020",
+          "reading_order": 20,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.877715528011322,
+          "bbox_xyxy_normalized": [
+            0.518,
+            0.494769,
+            0.9268,
+            0.521538
+          ],
+          "bbox_xyxy_pixels": [
+            1295,
+            1608,
+            2317,
+            1695
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r020_article_text_conf_0p88.png",
+          "ocr_text": "Article II! - Commissioner Rinald was \"very\npleased\" with the time recorded.",
+          "ocr_confidence": 79.5,
+          "warnings": []
+        },
+        {
+          "region_id": "r021",
+          "reading_order": 21,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.822238564491272,
+          "bbox_xyxy_normalized": [
+            0.744,
+            0.533538,
+            0.9264,
+            0.547385
+          ],
+          "bbox_xyxy_pixels": [
+            1860,
+            1734,
+            2316,
+            1779
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r021_article_text_conf_0p82.png",
+          "ocr_text": "Filed and Affirmed by",
+          "ocr_confidence": 95.75,
+          "warnings": []
+        },
+        {
+          "region_id": "r022",
+          "reading_order": 22,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7461768388748169,
+          "bbox_xyxy_normalized": [
+            0.7772,
+            0.559385,
+            0.9108,
+            0.572615
+          ],
+          "bbox_xyxy_pixels": [
+            1943,
+            1818,
+            2277,
+            1861
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r022_article_text_conf_0p75.png",
+          "ocr_text": "David H. Rinald",
+          "ocr_confidence": 91.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r023",
+          "reading_order": 23,
+          "label": "image",
+          "raw_label": "figure",
+          "confidence": 0.4167320728302002,
+          "bbox_xyxy_normalized": [
+            0.0764,
+            0.583692,
+            0.9324,
+            0.955077
+          ],
+          "bbox_xyxy_pixels": [
+            191,
+            1897,
+            2331,
+            3104
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r023_image_conf_0p42.png",
+          "ocr_text": "",
+          "ocr_confidence": null,
+          "warnings": [
+            "ocr_skipped_for_label"
+          ]
+        },
+        {
+          "region_id": "r024",
+          "reading_order": 24,
+          "label": "unknown",
+          "raw_label": "table",
+          "confidence": 0.3183509409427643,
+          "bbox_xyxy_normalized": [
+            0.0764,
+            0.583692,
+            0.9324,
+            0.955077
+          ],
+          "bbox_xyxy_pixels": [
+            191,
+            1897,
+            2331,
+            3104
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r024_unknown_conf_0p32.png",
+          "ocr_text": "THE\nISSINFO\nSTAFF\nIndian Springs School Helena, Alabama\nCo-Editors TO\nDavid Dillard Allan Cruse\nEditorial Staff\nR. Crosby J. Shearin F. King P, Lentz\nReporters\nColeman Winslow Brown Darby Hamner’ Huggin\nIllustration\nPhil Bryson Richard Kil lough Howard Cruse\nPrinting & Distribution\nRice Bauerlein Wuescher Harrison Garrett\nMaulitz Raines Oldham Coffey Hoggard Tartt\nFaculty Advisors\nLeverette R, W. Johns !\nWm, Bob Moore:",
+          "ocr_confidence": 85.71,
+          "warnings": []
+        },
+        {
+          "region_id": "r025",
+          "reading_order": 25,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.25727367401123047,
+          "bbox_xyxy_normalized": [
+            0.2076,
+            0.602769,
+            0.3912,
+            0.654462
+          ],
+          "bbox_xyxy_pixels": [
+            519,
+            1959,
+            978,
+            2127
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r025_headline_conf_0p26.png",
+          "ocr_text": "\"ISSINFO\nSTAFF",
+          "ocr_confidence": 48.0,
+          "warnings": []
+        }
+      ]
+    }
+  ]
+}

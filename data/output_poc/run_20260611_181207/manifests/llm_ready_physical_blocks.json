@@ -1,0 +1,3981 @@
+{
+  "issue_id": "issue_test",
+  "run_id": "run_20260611_181207",
+  "purpose": "future_logical_stitching_input_no_llm_called",
+  "pages": [
+    {
+      "page_id": "issue_test_p001",
+      "page_number": 1,
+      "rendered_image_path": "data/output_poc/run_20260611_181207/rendered_pages/page_001.png",
+      "regions": [
+        {
+          "region_id": "r001",
+          "reading_order": 1,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.24952377378940582,
+          "bbox_xyxy_normalized": [
+            0.845818,
+            0.043529,
+            0.946545,
+            0.063294
+          ],
+          "bbox_xyxy_pixels": [
+            2326,
+            185,
+            2603,
+            269
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_001/page_001_r001_unknown_conf_0p25.png",
+          "ocr_text": "ISSUE 6",
+          "ocr_confidence": 90.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r002",
+          "reading_order": 2,
+          "label": "unknown",
+          "raw_label": "table",
+          "confidence": 0.7696532607078552,
+          "bbox_xyxy_normalized": [
+            0.045455,
+            0.080706,
+            0.961091,
+            0.968471
+          ],
+          "bbox_xyxy_pixels": [
+            125,
+            343,
+            2643,
+            4116
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_001/page_001_r002_unknown_conf_0p77.png",
+          "ocr_text": "THE\nWOODWARD POST\nSTOP the Remakes: The Downfall of Imagination\nImage: Dylan Zanotti, ‘28\nna fast moving age where new\nmedia and cinema are continuously\nneeded, many mainstream compa-\nnies like Disney, the company that once\nroduced original movies every other\nyear, has turned to producing remakes\nrnd or sequels. Now, this is not to say\nat original films aren’t being made,\nut more so that previous shows and\n-ompanies that only made original\norks are having a creativity downfall.\nWhile Disney is not the only one doing\nis, they are certainly a major contrib-\ntor.\nhis isn’t the first time Disney has\nried to make live action remakes. The\nJungle Book being the first in 1994,\nand only two years after that was 101\nIDalamations. But, the question isn’t\nhy Disney has only recently started\nmaking remakes, but why aren’t they\nreplacing them with more original, new\nstories?\nThe answer? It may vary. With the\nrise of AL, writers and animators’ jobs\nare both at risk. Instead of hiring more\npeople, they are turning to Al to gen-\nerate stories and animation in general.\nAlready, advertisements are making\nimages and videos with Al instead of\nvetting people to make them. This is\ne same for the film industry. With the\nrise of competition, quantity usually\nins over quality. Instead of spending\nyears writing scripts and making anima-\nions, they use movies that made them\nsuccessful in the past.\nIN THIS ISSUE...\nOpen Letters from the\nKighth Graders (Pages 2,\nSARAH KHAMIS “25\nHowever, is this necessarily a bad\nthing? Some of the live action\nmovies are somewhat enjoyable\nwith new music and the same char-\nacters people loved watching when\nthey were growing up. Did I enjoy\nlistening to “Uncharted Waters”\nfrom The Little Mermaid remake\nfor hours upon hours because my\nfriend made me? Well, no notin\nparticular, but that is not the point.\nThe point is that because they are\nreplacing remakes with different\nmovies, people don’t get as excited\nabout them anymore. Even just\nmaking sequels is a better option\nthan remakes. In the industry,\nsometimes they have a higher\nchance of making money if they just\nmade a sequel because a new movie\nhas a higher chance of flopping.\nInside Out 2, Frozen 2, and Moana\n2 all made a substantial amount of\nmoney.\nSimilarly, other cartoons have nose\ndived into the realm of remakes.\nThe most notable are ( yes, these\nare just the ones I’ve seen or re-\nmember): My Little Pony, Monster\nHigh, Duck Tales, Scooby-Doo,\nand many, many more. Some, like\nMonster High, rework all their\nWhat is the 50501\nMovement? (Page 2)\n“Polite Politics” a poem by Julia Gale “25\nThis poem won a National Scholastic award entitled American\nVoices award, winning Julia Gale a scholarship and a place next to\nauthors like Stephen King and Sylvia Plath.\nTused to keep my mouth shut,\n7 zipped and locked with the key thrown away.\nL used to apologize for speaking\nabout politics, I’d switch the topic to ballet,\nBut in light of recent events,\nI’ve realized there’s no space for politeness in politics.\nI will no longer apologize for my rights.\nI will no longer apologize for fueling the fire of the fight.\nI will never again apologize for voting anything other than “right.”\nYou have voted away your rights\nTherefore you have voted away your life\n| You have voted away my rights,\nVoted away my life\n3) You have voted away our rights, ripping away our lives.\ncharacter’s personalities, designs,\nand the overall plot until the only\nsimilarities are the name of the\nshow and characters. This is not\nnecessarily a bad thing, especial-\nly since newer shows are more\ninclusive and have a diverse cast.\nBut, when you change already well\nestablished characters instead of\ncreating new ones, older fans might\nnot appreciate the differences.\nRemakes can be a good thing, but\nthere should be a balance between\nremakes and just simply putting\nin the effort to make new movies.\nNow, although cartoons and other\nshows are being remade, other com\npanies, both indie and older film\nstudios are still producing creative\nfilms. These companies are carrying}\nthe film industry with new, original\nplots and themes. Some of which\ndon’t get advertised as much as big-\nger companies and therefore, more\npeople don’t go to them. Overall,\nif remakes are made well they can\nbe enjoyable, but I believe if more\ncompanies try to spend time making\nnew plots and characters for their\nmovies, their fans would appreci-\nate-and therefore watch it more.\nBarry Bonds Should be\nInducted into the Baseball\nHall of Fame (Page 7)\nAnd Many More...\nAnd I await the day you realize\nwhen you fall to your knees and apologize.\nBegging for forgiveness doesn’t look good on you.\nThe ribbon of my body’s rights has become untied.\nTying my tubes is the only option | have not tried.\nBecause there are common misconceptions about conception:\n“IUDs and Condoms work, don’t worry!”\n“Oh, you’re pregnant? Good luck!”\n“Baby Daddy disappeared? That’s common.”\nMy ovaries cry out, they’ve lost control.\nMy uterus is shaking, nervous, a half-mast flagpole.\nIf] choose to terminate, to jail P’'ll go.\nIf] can’t care for my child, Pll be separated from the little soul.\nThere’s no winning for women in this game of money men,\nThey know all the little tricks, they know the secrets to win.\nBut it isn’t just our bodies that are being broken.\nWill I have to say goodbye to the idea of wives?\nWill my wedding band wrap around my neck and choke all of the\nlove out of my lungs?\nWill the rainbows in the sky falter and fade, leaving only dark\nclouds and continuous rain?\nPrideful politicians don’t realize their actions affect the whole sky.\nThey will be soaked with the deluge of hate along with the rest of\nus.\nYou shudder at the thought ofa boy wanting to be a girl\nYou preach “Healthcare is everywhere!”\nBut on them, you shut the door.\nMy neighbor, coworker, classmate, my friend,\nWill their time in “Freedom’s Country” soon come to an end?\nTheir diets, life habits, and races aside,\nInside their hearts, flesh and blood humans reside.\nDon’t treat them like cattle, throw them in with the dogs,\nDon’t ruin their lives to create a Caucasian catalog\nThis country was built on curiosity\nBut when I look around all I see is animosity.\nHostility, hatred, political views manipulated.\nThese dishonesties and monstrosities plague hearts of generosity.\nTused to keep my mouth shut,\nzipped and locked with the key thrown away.\nBut now I never apologize for speaking\nabout politics, I never let the topic stray.\nNow in light of recent events\nI realize there should always be space for politeness in politics.",
+          "ocr_confidence": 93.63,
+          "warnings": []
+        },
+        {
+          "region_id": "r003",
+          "reading_order": 3,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.24514399468898773,
+          "bbox_xyxy_normalized": [
+            0.642182,
+            0.359294,
+            0.948364,
+            0.389412
+          ],
+          "bbox_xyxy_pixels": [
+            1766,
+            1527,
+            2608,
+            1655
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_001/page_001_r003_article_text_conf_0p25.png",
+          "ocr_text": "I will no longer apologize for my rights.\nI will no longer apologize for fueling the fire of the fight.\nI will never again apologize for voting anything other than “right.”",
+          "ocr_confidence": 93.03,
+          "warnings": []
+        },
+        {
+          "region_id": "r004",
+          "reading_order": 4,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.6362699866294861,
+          "bbox_xyxy_normalized": [
+            0.277455,
+            0.488706,
+            0.391636,
+            0.500471
+          ],
+          "bbox_xyxy_pixels": [
+            763,
+            2077,
+            1077,
+            2127
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_001/page_001_r004_headline_conf_0p64.png",
+          "ocr_text": "SARAH KHAMIS “25",
+          "ocr_confidence": 80.33,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "page_id": "issue_test_p002",
+      "page_number": 2,
+      "rendered_image_path": "data/output_poc/run_20260611_181207/rendered_pages/page_002.png",
+      "regions": [
+        {
+          "region_id": "r001",
+          "reading_order": 1,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.25159958004951477,
+          "bbox_xyxy_normalized": [
+            0.046909,
+            0.037882,
+            0.306182,
+            0.06
+          ],
+          "bbox_xyxy_pixels": [
+            129,
+            161,
+            842,
+            255
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_002/page_002_r001_headline_conf_0p25.png",
+          "ocr_text": "GRADUATION ISSUE",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r002",
+          "reading_order": 2,
+          "label": "unknown",
+          "raw_label": "table",
+          "confidence": 0.5240893363952637,
+          "bbox_xyxy_normalized": [
+            0.258545,
+            0.078588,
+            0.958545,
+            0.969412
+          ],
+          "bbox_xyxy_pixels": [
+            711,
+            334,
+            2636,
+            4120
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_002/page_002_r002_unknown_conf_0p52.png",
+          "ocr_text": "ws\nApril 19th. The movement\nemphasizes nonviolence, in-\nclusivity, and a commitment to\nresolving conflicts in states and\norganizations through discus-\nsion and collaboration.\nAt the Birmingham protest on\nApril 19th, a decently sized\ncrowd gathered to listen to local\nactivists before engaging in a\nwalk around the park. Chants\nduring this march rallied against\nfascism, cheered for the first\namendment rights that the\nprotest represented, and called\nfor the removal of President\nTrump from office. Following\nthe march, the organizers ral-\nlied the crowd with several call\nand response chants (calling for\nsimilar changes as the march’s\nchants) and informed attendees\nof the protests of what upcom-\ning events to look out for.\nAs previously stated, 5050 1 is\na grassroots move ment, which\nmeans that it has no strong cen-\ntral organization to promote it-\nself, but resources to learn more\nare available. Information can be\nfound on Instagram on the page\n(@5050 | movement, and local\ninformation can be found on\n@50501_bham. Off of social\nmedia, individuals can join their\nmailing list by submitting their\nemail on the movement’s main\nwebsite fiftyfifty.one.\n90501 represents the many\nAmericans discontent with the\nTrump administration’s choices,\nand the numbers at their demon-\nstrations only continue to grow.\nAn Open Letter to Governor Kay Ivey\nCHARLOTTE VARS “29\nDear Governor Ivey,\nThroughout your time in office, you have signed many bills. Some\nnotable ones include the most recent bill to ban gun conversion de-\nvices in Alabama, which, I’m sure, will leave a positive impact on this\nstate for a long time. However, there are other laws regarding gun\nviolence that also have the potential to save many lives.\nAn estimated 1 in 3 gun homicide perpetrators drank heavily before\nmurdering their victims, and a quarter of gun suicide victims drank\n/|| heavily before they died in a suicide. A law in Alabama making tt ille-\ngal to transfer a firearm to an intoxicated person would be extremely\nbeneficial to help prevent deaths across the board. Laws similar to\nthis one are already in effect in 26 states, including Mississippi and\nTexas.\nIn Alabama, and many other states, it is a crime to tattoo an intox-\nicated person (AL Code § 22-17A-2), so the fact that it isn’t illegal\nto transfer a firearm to an intoxicated person is deeply concerning.\nBartenders can also be sued for selling alcohol to an intoxicated\nperson, so why shouldn’t a gun dealer be able to?\nThe devastating case of Deborah Kitchen is one of many examples\nproving that we need this law. Kitchen’s ex-boyfriend consumed 24\nbeers and 25 shots of whiskey. A store clerk had to fill out the federal\nfirearm registration form for him because he was so intoxicated. He\npurchased the rifle just halfan hour before he shot Kitchen and left\nher paralyzed from the neck down.\nKathryn Laumer, an Alabama citizen’s story is yet another key\ninstance proving why this law is necessary. Laumer was present at\nthe Saint Stephen’s Episcopal Church shooting on June 16, 2022,\nand she had severe PTSD from it. After 15 years of sobriety, drinking\nto cope was her last resort. While intoxicated, Laumer purchased\nagun in an attempt to kill herself three different times. Similar to\nKitchen’s ex-boyfriend, Laumer needed assistance with loading\nand filling out the forms for the gun, assistance that was given to her\nwithout hesitation by the gun dealer.\nThese devastating stories are a few of the many. Alabama is in dire\nneed of this bill. Luckily for you, it already exists. Bill HB-150 is\na bill that | have been working on since the summer of 2024, and\nit has been introduced in the House of Representatives. This bill\nstates that it is a Class A Misdemeanor to intentionally, knowingly,\nor recklessly transfer a firearm, ammunition, or other deadly weapon\nto any person who is intoxicated. Unfortunately, the next steps have\nnot been taken in order for you to sign this bill into a law.\nAll of this to say, please urge the Public Safety Committee to take\nup this bill. [ hope that you will take this into consideration and that\nyou understand the dire need for protecting the citizens of Alabama\nfrom firearms in the hands of the wrong people.\nSincerely,\nCharlotte Vars\nPhoto: Dylan Zanotti, ‘28",
+          "ocr_confidence": 94.13,
+          "warnings": []
+        },
+        {
+          "region_id": "r003",
+          "reading_order": 3,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3746705651283264,
+          "bbox_xyxy_normalized": [
+            0.278545,
+            0.199529,
+            0.494182,
+            0.935294
+          ],
+          "bbox_xyxy_pixels": [
+            766,
+            848,
+            1359,
+            3975
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_002/page_002_r003_article_text_conf_0p37.png",
+          "ocr_text": "April 19th. The movement\nemphasizes nonviolence, in-\nclusivity, and a commitment to\nresolving conflicts in states and\norganizations through discus-\nsion and collaboration.\nAt the Birmingham protest on\nApril 19th, a decently sized\ncrowd gathered to listen to local\nactivists before engaging in a\nwalk around the park. Chants\nduring this march rallied against\nfascism, cheered for the first\namendment rights that the\nprotest represented, and called\nfor the removal of President\nTrump from office. Following\nthe march, the organizers ral-\nlied the crowd with several call\nand response chants (calling for\nsimilar changes as the march’s\nchants) and informed attendees\nof the protests of what upcom-\ning events to look out for.\nAs previously stated, 5050 1 is\na grassroots move ment, which\nmeans that it has no strong cen-\ntral organization to promote it-\nself, but resources to learn more\nare available. Information can be\nfound on Instagram on the page\n(@5050 | movement, and local\ninformation can be found on\n@50501_bham. Off of social\nmedia, individuals can join their\nmailing list by submitting their\nemail on the movement’s main\nwebsite fiftyfifty.one.\n90501 represents the many\nAmericans discontent with the\nTrump administration’s choices,\nand the numbers at their demon-",
+          "ocr_confidence": 92.69,
+          "warnings": []
+        },
+        {
+          "region_id": "r004",
+          "reading_order": 4,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.2906781733036041,
+          "bbox_xyxy_normalized": [
+            0.503636,
+            0.24,
+            0.950545,
+            0.335529
+          ],
+          "bbox_xyxy_pixels": [
+            1385,
+            1020,
+            2614,
+            1426
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_002/page_002_r004_article_text_conf_0p29.png",
+          "ocr_text": "An estimated 1 in 3 gun homicide perpetrators drank heavily before\nmurdering their victims, and a quarter of gun suicide victims drank\nheavily before they died in a suicide. A law in Alabama making it ille-\ngal to transfer a firearm to an intoxicated person would be extremely\nbeneficial to help prevent deaths across the board. Laws similar to\nthis one are already in effect in 26 states, including Mississippi and\nTexas.",
+          "ocr_confidence": 94.93,
+          "warnings": []
+        },
+        {
+          "region_id": "r005",
+          "reading_order": 5,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.31160926818847656,
+          "bbox_xyxy_normalized": [
+            0.504,
+            0.350588,
+            0.942545,
+            0.418353
+          ],
+          "bbox_xyxy_pixels": [
+            1386,
+            1490,
+            2592,
+            1778
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_002/page_002_r005_article_text_conf_0p31.png",
+          "ocr_text": "In Alabama, and many other states, it is a crime to tattoo an intox-\nicated person (AL Code § 22-17A-2), so the fact that it isn’t illegal\nto transfer a firearm to an intoxicated person is deeply concerning.\nBartenders can also be sued for selling alcohol to an intoxicated\nperson, so why shouldn’t a gun dealer be able to?",
+          "ocr_confidence": 95.34,
+          "warnings": []
+        },
+        {
+          "region_id": "r006",
+          "reading_order": 6,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.5471101403236389,
+          "bbox_xyxy_normalized": [
+            0.044364,
+            0.384,
+            0.263273,
+            0.938118
+          ],
+          "bbox_xyxy_pixels": [
+            122,
+            1632,
+            724,
+            3987
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_002/page_002_r006_article_text_conf_0p55.png",
+          "ocr_text": "IWELOUVUILICTIL.\nDuncan Hotpitcu ‘26\nn April 19th, 2025,\nAmerica erupted in\nnonviolent protest.\nThese protests, which fell on the\nanniversary of the beginning of\nThe Revolutionary War, came\nas areaction to President Don-\nald Trump’s repeated attempts\nto circumvent conventional\nprocesses of government for\nthe purposes of advancing his\npolitical goals. The mantra of\nthese protests was “no kings,”\naresponse to the actions of\nthe president which many have\ndeemed unconstitutional and,\nin some cases, borderline au-\nthoritarian. The events of April\n19th were by far some of the\nmost powerful demonstrations\nAmerica has seen against the\nTrump Administration so far,\nso the question must be asked:\nwho (or what) was behind these\nprotests?\n50501, agrassroots move-\nment, found its start in the\nt/50501 subreddit, where\nusers shared the common goal\nof having 50 protests in 50\nstates with 1 unified movement\n(hence the name). Its first major\norganization was on February\noth, 2025, where the decentral-\nized group ended up organizing\n80 peaceful protests in all 50\nstates. Since then, members of\nthe movement have organized",
+          "ocr_confidence": 93.64,
+          "warnings": []
+        },
+        {
+          "region_id": "r007",
+          "reading_order": 7,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.5289108157157898,
+          "bbox_xyxy_normalized": [
+            0.504,
+            0.432235,
+            0.952364,
+            0.514588
+          ],
+          "bbox_xyxy_pixels": [
+            1386,
+            1837,
+            2619,
+            2187
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_002/page_002_r007_article_text_conf_0p53.png",
+          "ocr_text": "The devastating case of Deborah Kitchen is one of many examples\nproving that we need this law. Kitchen’s ex-boyfriend consumed 24\nbeers and 25 shots of whiskey. A store clerk had to fill out the federal\nfirearm registration form for him because he was so intoxicated. He\npurchased the rifle just halfan hour before he shot Kitchen and left\nher paralyzed from the neck down.",
+          "ocr_confidence": 94.91,
+          "warnings": []
+        },
+        {
+          "region_id": "r008",
+          "reading_order": 8,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8301710486412048,
+          "bbox_xyxy_normalized": [
+            0.503636,
+            0.528706,
+            0.954545,
+            0.652235
+          ],
+          "bbox_xyxy_pixels": [
+            1385,
+            2247,
+            2625,
+            2772
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_002/page_002_r008_article_text_conf_0p83.png",
+          "ocr_text": "Kathryn Laumer, an Alabama citizen’s story is yet another key\ninstance proving why this law is necessary. Laumer was present at\nthe Saint Stephen’s Episcopal Church shooting on June 16, 2022,\nand she had severe PTSD from it. After 15 years of sobriety, drinking\nto cope was her last resort. While intoxicated, Laumer purchased\nagun in an attempt to kill herself three different times. Similar to\nKitchen’s ex-boyfriend, Laumer needed assistance with loading\nand filling out the forms for the gun, assistance that was given to her\nwithout hesitation by the gun dealer.",
+          "ocr_confidence": 94.47,
+          "warnings": []
+        },
+        {
+          "region_id": "r009",
+          "reading_order": 9,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7547255158424377,
+          "bbox_xyxy_normalized": [
+            0.503636,
+            0.665882,
+            0.952364,
+            0.776
+          ],
+          "bbox_xyxy_pixels": [
+            1385,
+            2830,
+            2619,
+            3298
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_002/page_002_r009_article_text_conf_0p75.png",
+          "ocr_text": "These devastating stories are a few of the many. Alabama is in dire\nneed of this bill. Luckily for you, it already exists. Bill HB-150 is\na bill that | have been working on since the summer of 2024, and\nit has been introduced in the House of Representatives. This bill\nstates that it is a Class A Misdemeanor to intentionally, knowingly,\nor recklessly transfer a firearm, ammunition, or other deadly weapon\nto any person who is intoxicated. Unfortunately, the next steps have\nnot been taken in order for you to sign this bill into a law.",
+          "ocr_confidence": 95.18,
+          "warnings": []
+        },
+        {
+          "region_id": "r010",
+          "reading_order": 10,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.4245273470878601,
+          "bbox_xyxy_normalized": [
+            0.275273,
+            0.684706,
+            0.496,
+            0.877882
+          ],
+          "bbox_xyxy_pixels": [
+            757,
+            2910,
+            1364,
+            3731
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_002/page_002_r010_article_text_conf_0p42.png",
+          "ocr_text": "As previously stated, 5050 1 is\na grassroots move ment, which\nmeans that it has no strong cen-\ntral organization to promote it-\nself, but resources to learn more\nare available. Information can be\nfound on Instagram on the page\n(@5050 | movement, and local\ninformation can be found on\n(@50501_bham. Off of social\nmedia, individuals can join their\nmailing list by submitting their\nemail on the movement’s main",
+          "ocr_confidence": 89.35,
+          "warnings": []
+        },
+        {
+          "region_id": "r011",
+          "reading_order": 11,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3916545808315277,
+          "bbox_xyxy_normalized": [
+            0.503636,
+            0.789412,
+            0.950182,
+            0.844706
+          ],
+          "bbox_xyxy_pixels": [
+            1385,
+            3355,
+            2613,
+            3590
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_002/page_002_r011_article_text_conf_0p39.png",
+          "ocr_text": "All of this to say, please urge the Public Safety Committee to take\nup this bill. [ hope that you will take this into consideration and that\nyou understand the dire need for protecting the citizens of Alabama\nfrom firearms in the hands of the wrong people.",
+          "ocr_confidence": 93.49,
+          "warnings": []
+        },
+        {
+          "region_id": "r012",
+          "reading_order": 12,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.44214171171188354,
+          "bbox_xyxy_normalized": [
+            0.502545,
+            0.857882,
+            0.604364,
+            0.884706
+          ],
+          "bbox_xyxy_pixels": [
+            1382,
+            3646,
+            1662,
+            3760
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_002/page_002_r012_article_text_conf_0p44.png",
+          "ocr_text": "Sincerely,\nCharlotte Vars",
+          "ocr_confidence": 93.67,
+          "warnings": []
+        },
+        {
+          "region_id": "r013",
+          "reading_order": 13,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.38719552755355835,
+          "bbox_xyxy_normalized": [
+            0.276727,
+            0.879529,
+            0.496,
+            0.948941
+          ],
+          "bbox_xyxy_pixels": [
+            761,
+            3738,
+            1364,
+            4033
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_002/page_002_r013_article_text_conf_0p39.png",
+          "ocr_text": "90501 represents the many\nAmericans discontent with the\nTrump administration’s choices,\nand the numbers at their demon-\nstrations only continue to grow.",
+          "ocr_confidence": 93.27,
+          "warnings": []
+        },
+        {
+          "region_id": "r014",
+          "reading_order": 14,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.20343129336833954,
+          "bbox_xyxy_normalized": [
+            0.504,
+            0.912706,
+            0.674909,
+            0.926353
+          ],
+          "bbox_xyxy_pixels": [
+            1386,
+            3879,
+            1856,
+            3937
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_002/page_002_r014_article_text_conf_0p20.png",
+          "ocr_text": "Photo: Dylan Zanotti, ‘28",
+          "ocr_confidence": 91.0,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "page_id": "issue_test_p003",
+      "page_number": 3,
+      "rendered_image_path": "data/output_poc/run_20260611_181207/rendered_pages/page_003.png",
+      "regions": [
+        {
+          "region_id": "r001",
+          "reading_order": 1,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.43261924386024475,
+          "bbox_xyxy_normalized": [
+            0.047273,
+            0.039059,
+            0.304364,
+            0.059765
+          ],
+          "bbox_xyxy_pixels": [
+            130,
+            166,
+            837,
+            254
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r001_headline_conf_0p43.png",
+          "ocr_text": "GRADUATION ISSUE",
+          "ocr_confidence": 78.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r002",
+          "reading_order": 2,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.5103074908256531,
+          "bbox_xyxy_normalized": [
+            0.851636,
+            0.040471,
+            0.944364,
+            0.058588
+          ],
+          "bbox_xyxy_pixels": [
+            2342,
+            172,
+            2597,
+            249
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r002_article_text_conf_0p51.png",
+          "ocr_text": "PAGE 3",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r003",
+          "reading_order": 3,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.6230486035346985,
+          "bbox_xyxy_normalized": [
+            0.044727,
+            0.072235,
+            0.871273,
+            0.089882
+          ],
+          "bbox_xyxy_pixels": [
+            123,
+            307,
+            2396,
+            382
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r003_headline_conf_0p62.png",
+          "ocr_text": "Behind the Kitchen Counter: An Ode to the [rony of America’s Views on Undocumented Labor",
+          "ocr_confidence": 94.33,
+          "warnings": []
+        },
+        {
+          "region_id": "r004",
+          "reading_order": 4,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.6939965486526489,
+          "bbox_xyxy_normalized": [
+            0.048,
+            0.100941,
+            0.209818,
+            0.114824
+          ],
+          "bbox_xyxy_pixels": [
+            132,
+            429,
+            577,
+            488
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r004_headline_conf_0p69.png",
+          "ocr_text": "CATHERINE HINSON “25,",
+          "ocr_confidence": 84.67,
+          "warnings": []
+        },
+        {
+          "region_id": "r005",
+          "reading_order": 5,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9494286179542542,
+          "bbox_xyxy_normalized": [
+            0.353818,
+            0.100235,
+            0.64,
+            0.148941
+          ],
+          "bbox_xyxy_pixels": [
+            973,
+            426,
+            1760,
+            633
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r005_article_text_conf_0p95.png",
+          "ocr_text": "White communities- and soon, a widely accepted humanization of\nthe African American community. And it was then, when African\nAmericans were no longer viewed as less-than and could be valued\nfor their humanity, that racial equality was more effectively recog-\nnized.",
+          "ocr_confidence": 94.98,
+          "warnings": []
+        },
+        {
+          "region_id": "r006",
+          "reading_order": 6,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.6324508786201477,
+          "bbox_xyxy_normalized": [
+            0.659636,
+            0.100941,
+            0.952727,
+            0.277647
+          ],
+          "bbox_xyxy_pixels": [
+            1814,
+            429,
+            2620,
+            1180
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r006_article_text_conf_0p63.png",
+          "ocr_text": "A few months into hosting at the restaurant, Roberto asked me\nif I ever wanted to try to work as a server (‘una mesera’). I told him\nthat I would not, because in a few weeks I would be moving away to\ncollege. To that, he asked if I wanted to become ‘una doctora’, and I\nreplied ‘no’, that I would instead become an ‘abogada’ (lawyer).\nThe next day, after the last reservation had been seated, I walked up\nto the kitchen counter, stood on my tip toes, and leaned over the\nedge so I could converse with the chefs over the chatter of custom-\ners and sizzling noises of the fryer. Roberto asked “;Podrias expli-\ncarme la ley actual sobre inmigrantes, por favor?” Though I’m an\naspiring lawyer, I’m also just an 18-year-old girl, and I couldn’t tell\nRoberto the exact specifics of immigration law. However, I could\nconvey the idea that in today’s America, undocumented immigrants\nare at high risk of being deported- reaffirming a truth which I’m sure\nhe already knew. Miguel then chimed in, “Well, then what are we\nsupposed to do? Are all of us going to have to go back to Mexico?”\nIt was unmistakable that his words were saturated with genuine fear-\nand tinged slightly of frustration.\nCoRT ag 7 . dg ge og 7 oT",
+          "ocr_confidence": 90.75,
+          "warnings": []
+        },
+        {
+          "region_id": "r007",
+          "reading_order": 7,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7607256174087524,
+          "bbox_xyxy_normalized": [
+            0.047636,
+            0.120471,
+            0.32,
+            0.130353
+          ],
+          "bbox_xyxy_pixels": [
+            131,
+            512,
+            880,
+            554
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r007_article_text_conf_0p76.png",
+          "ocr_text": "Note: All names have been altered for the purpose of anonymity.",
+          "ocr_confidence": 95.64,
+          "warnings": []
+        },
+        {
+          "region_id": "r008",
+          "reading_order": 8,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7193137407302856,
+          "bbox_xyxy_normalized": [
+            0.047273,
+            0.140235,
+            0.339636,
+            0.295765
+          ],
+          "bbox_xyxy_pixels": [
+            130,
+            596,
+            934,
+            1257
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r008_article_text_conf_0p72.png",
+          "ocr_text": "ast December, I began working as a hostess to support my\n(somewhat excessive) shopping habits. For the most part, the\njob was easy and paid well. My work consisted of answering\nphone calls, walking guests to their tables, packaging to-go orders,\nand managing reservations. Though the tasks of work were them-\nselves monotonous, the job of hosting, of people watching, could\nnot be more interesting. Each day while working from the host\nstand, I encountered a variety of customers. Couples would come in\ndressed to the nines to celebrate their 10 year anniversary. Families\nof five would walk in with a cake, celebrating a father’s 50th birth-\nday. Others would come in after a long day of work and immediately\nslouch into a seat at the bar. Some would show up dressed like\ncowboys in cowboy boots, western style hats, and Wrangler jeans.\nSome women would walk in clutching handbags worth $10,000 or\nmore, and unless you were a luxury goods connoisseur, you would\nnever know it.",
+          "ocr_confidence": 94.65,
+          "warnings": []
+        },
+        {
+          "region_id": "r009",
+          "reading_order": 9,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.6380049586296082,
+          "bbox_xyxy_normalized": [
+            0.353455,
+            0.150353,
+            0.646182,
+            0.375059
+          ],
+          "bbox_xyxy_pixels": [
+            972,
+            639,
+            1777,
+            1594
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r009_article_text_conf_0p64.png",
+          "ocr_text": "Towards the end of the night, when the restaurant becomes less\nbusy, I head over to the kitchen counter to speak with the chefs.\nThey’re all from Mexico, and only about two of them can speak\nEnglish. Initially, the majority of our conversations were composed\nof brief back-and-forths. “;No hay mas trabajo?” “No. No hay mas\nreservas.” And always, they would offer me food- my favorite being\nour restaurant’s specialty: bread pudding. Once, the cooks shared\nwith me a bowl of their dinner: a traditional Mexican dish called cal-\npa de camarones, accompanied by fresh slices of avocado, slivers of\ngreen onion, and a buttery slice of grilled asiago bread. A few nights\nlater, a chef called Roberto asked me and my coworker, Rachel, to\nventure behind the kitchen counter into the kitchen itself.\nThe first thing I noticed was the display of raw ingredients. The\nbacon-stuffed shrimp, panko-crusted chicken, lobster risotto,\npickled vegetables, tuna dip, and even bread pudding, were all made\nfrom scratch. Taking pride in his work, Roberto gave us a behind-\nthe-scenes tour of how every dish was created: the fryer, where they\ntransformed hush puppies and potato cakes into a gorgeous golden\nbrown; the stove, where Roberto allowed me to sauté a customer’s\nasparagus; the grill, where freshly caught grouper and filets of\nbeef were grilled; and, of course, the oven, where bread puddings\nwere baked, emitting an irresistible aroma of white chocolate and\npowdered sugar.",
+          "ocr_confidence": 94.78,
+          "warnings": []
+        },
+        {
+          "region_id": "r010",
+          "reading_order": 10,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.2420893758535385,
+          "bbox_xyxy_normalized": [
+            0.354182,
+            0.150824,
+            0.644727,
+            0.268235
+          ],
+          "bbox_xyxy_pixels": [
+            974,
+            641,
+            1773,
+            1140
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r010_article_text_conf_0p24.png",
+          "ocr_text": "Towards the end of the night, when the restaurant becomes less\nbusy, I head over to the kitchen counter to speak with the chefs.\nThey’re all from Mexico, and only about two of them can speak\nEnglish. Initially, the majority of our conversations were composed\nof brief back-and-forths. “;No hay mas trabajo?” “No. No hay mas\nreservas.” And always, they would offer me food- my favorite being\nour restaurant’s specialty: bread pudding. Once, the cooks shared\nwith me a bowl of their dinner: a traditional Mexican dish called cal-\npa de camarones, accompanied by fresh slices of avocado, slivers of\ngreen onion, and a buttery slice of grilled asiago bread. A few nights\nlater, a chef called Roberto asked me and my coworker, Rachel, to\nventure behind the kitchen counter into the kitchen itself.\npw geo\nmM ecfhehk. a\nee Ce",
+          "ocr_confidence": 91.41,
+          "warnings": []
+        },
+        {
+          "region_id": "r011",
+          "reading_order": 11,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9154590964317322,
+          "bbox_xyxy_normalized": [
+            0.659636,
+            0.277647,
+            0.951636,
+            0.511765
+          ],
+          "bbox_xyxy_pixels": [
+            1814,
+            1180,
+            2617,
+            2175
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r011_article_text_conf_0p92.png",
+          "ocr_text": "“No, no Miguel, no one is actively looking to deport you.” I\nattempted to reassure them, “As long as you stay away from govern-\nment officials, you should be fine. Pero, no querras encontrarte con\nla policia- es muy importante que tu vivas con mucho cuidado.”\nReflecting upon the encounter, I couldn’t help but ponder the\nirony, the hypocrisy, of the ways in which Americans- not all, but\nmost- view and treat the undocumented labor force. I couldn’t help\nbut wonder: how is it that I have the privilege to work a job, not to\nsurvive, but to participate in exploiting the machine of American\nconsumerism, while my coworkers shed literal blood, sweat, and\ntears, just to maintain its functioning? How many people have\nwalked into that restaurant discussing the ills of illegal immigra-\ntion, while providing a demand, an incentive, for its continuance?\nHow can people achieve their so-strongly longed for end to illegal\nimmigration, when each time they encounter it (which is significant-\nly more often than one would initially suspect) they turn their cheek\nthe other way to indulge in the benefits it brings them? How come\nthe narrative that illegal immigrants are dangerous, drug-smug-\ngling, murdering, criminals, does not apply to the construction\nworkers down the street; the landscapers who keep the grass cut\nand the gardens botanical; the cleaning ladies who keep bathrooms,\noffices, and houses pristine; and the chefs who would share their\n‘rico’ calpa de camarones with you and bake bread pudding behind\nthe kitchen counter?",
+          "ocr_confidence": 95.1,
+          "warnings": []
+        },
+        {
+          "region_id": "r012",
+          "reading_order": 12,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8053645491600037,
+          "bbox_xyxy_normalized": [
+            0.047273,
+            0.297176,
+            0.335636,
+            0.452471
+          ],
+          "bbox_xyxy_pixels": [
+            130,
+            1263,
+            923,
+            1923
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r012_article_text_conf_0p81.png",
+          "ocr_text": "Work quickly became one of my favorite places to be. I loved\nbeing with my coworkers who inspire me to find joy in the small\nthings. When I first began hosting, the restaurant kept a framed\nportrait of Rosa Parks sitting on a small table by the front door.\nThough it may seem completely random to have an enlarged image\nof Rosa Parks’ face at the entrance ofan upscale seafood restaurant\nin Alabama, it perfectly reflects the restaurant’s history, as the\nrestaurant was opened in the name ofa civil rights attorney who\nserved in Alabama during the 1960s. My coworkers and I would\njoke with each other about the portrait, teasing “You better be\ncareful with what you say! Rosa is listening.” One day, as I was\npreparing for the restaurant to open, I knocked over our beloved\nRosa Parks. Immediately my cheeks flushed red in shame as I saw\nRosa’s remnants shattered across the floor. But my coworkers just\nlaughed, making light of the situation while handing me a broom, “I\ncan’t believe you just murdered our Rosa!”",
+          "ocr_confidence": 94.92,
+          "warnings": []
+        },
+        {
+          "region_id": "r013",
+          "reading_order": 13,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9589159488677979,
+          "bbox_xyxy_normalized": [
+            0.354545,
+            0.375529,
+            0.638545,
+            0.443765
+          ],
+          "bbox_xyxy_pixels": [
+            975,
+            1596,
+            1756,
+            1886
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r013_article_text_conf_0p96.png",
+          "ocr_text": "tL a —_\nThere was a special beauty brought about by looking into the\nrestaurant from a different perspective. It was there, behind the\nkitchen counter, where everyday the same chefs would show up\nto work- an engine to fuel it all. As an array of customers comes\nand goes- an ever-changing conglomeration of lives in the specific\nmoment of a mealtime- you can always rely on the chefs to be there-\na grounding constant.",
+          "ocr_confidence": 89.45,
+          "warnings": []
+        },
+        {
+          "region_id": "r014",
+          "reading_order": 14,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9479620456695557,
+          "bbox_xyxy_normalized": [
+            0.354545,
+            0.444706,
+            0.645818,
+            0.512235
+          ],
+          "bbox_xyxy_pixels": [
+            975,
+            1890,
+            1776,
+            2177
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r014_article_text_conf_0p95.png",
+          "ocr_text": "“ “\nYet work in the kitchen is not always so glamorous. Standing\namidst the sweltering heat of the stoves, sweat drips down from your\nface to your neck. After a while you become teary-eyed: the space\nbetween the squints of your eyes becomes your only line of vision.\nBack in the dish pit, your pores become clogged with steam wafting\nup from dirty dishwater. Your toes become soggy with soap-infused\nsludge water.",
+          "ocr_confidence": 92.77,
+          "warnings": []
+        },
+        {
+          "region_id": "r015",
+          "reading_order": 15,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9541018009185791,
+          "bbox_xyxy_normalized": [
+            0.048,
+            0.453882,
+            0.338182,
+            0.512235
+          ],
+          "bbox_xyxy_pixels": [
+            132,
+            1929,
+            930,
+            2177
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r015_article_text_conf_0p95.png",
+          "ocr_text": "a ee\nThough the remnants of our Rosa Parks portrait lie shattered in\nsome landfill, her spirit remains embodied within my coworkers and\nme. Rosa’s refusal to give up her seat on the bus served as a pivotal\nstep towards breaking down the societal barriers which separated\nBlack and White Americans. With the gradual undoing of segrega-\ntion came increased exposure between the African American and",
+          "ocr_confidence": 93.18,
+          "warnings": []
+        },
+        {
+          "region_id": "r016",
+          "reading_order": 16,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.4357152581214905,
+          "bbox_xyxy_normalized": [
+            0.107636,
+            0.525412,
+            0.888,
+            0.561882
+          ],
+          "bbox_xyxy_pixels": [
+            296,
+            2233,
+            2442,
+            2388
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r016_headline_conf_0p44.png",
+          "ocr_text": "Accepting new patients of all ages",
+          "ocr_confidence": 84.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r017",
+          "reading_order": 17,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.4053870141506195,
+          "bbox_xyxy_normalized": [
+            0.045455,
+            0.630353,
+            0.217091,
+            0.864471
+          ],
+          "bbox_xyxy_pixels": [
+            125,
+            2679,
+            597,
+            3674
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r017_unknown_conf_0p41.png",
+          "ocr_text": "",
+          "ocr_confidence": null,
+          "warnings": []
+        },
+        {
+          "region_id": "r018",
+          "reading_order": 18,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.793817400932312,
+          "bbox_xyxy_normalized": [
+            0.293818,
+            0.657412,
+            0.949455,
+            0.855059
+          ],
+          "bbox_xyxy_pixels": [
+            808,
+            2794,
+            2611,
+            3634
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r018_headline_conf_0p79.png",
+          "ocr_text": "brooklane\nfamily dental",
+          "ocr_confidence": 94.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r019",
+          "reading_order": 19,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8628879189491272,
+          "bbox_xyxy_normalized": [
+            0.066909,
+            0.917647,
+            0.932,
+            0.951765
+          ],
+          "bbox_xyxy_pixels": [
+            184,
+            3900,
+            2563,
+            4045
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_003/page_003_r019_article_text_conf_0p86.png",
+          "ocr_text": "205./44.7021 * BrooklaneFamilyDental.com",
+          "ocr_confidence": 84.33,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "page_id": "issue_test_p004",
+      "page_number": 4,
+      "rendered_image_path": "data/output_poc/run_20260611_181207/rendered_pages/page_004.png",
+      "regions": [
+        {
+          "region_id": "r001",
+          "reading_order": 1,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.3481498062610626,
+          "bbox_xyxy_normalized": [
+            0.045091,
+            0.043059,
+            0.305455,
+            0.063529
+          ],
+          "bbox_xyxy_pixels": [
+            124,
+            183,
+            840,
+            270
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r001_headline_conf_0p35.png",
+          "ocr_text": "GRADUATION ISSUE",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r002",
+          "reading_order": 2,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.49327778816223145,
+          "bbox_xyxy_normalized": [
+            0.850545,
+            0.044471,
+            0.943636,
+            0.063059
+          ],
+          "bbox_xyxy_pixels": [
+            2339,
+            189,
+            2595,
+            268
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r002_article_text_conf_0p49.png",
+          "ocr_text": "PAGE 4",
+          "ocr_confidence": 90.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r003",
+          "reading_order": 3,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.7555903792381287,
+          "bbox_xyxy_normalized": [
+            0.046182,
+            0.072,
+            0.355636,
+            0.089412
+          ],
+          "bbox_xyxy_pixels": [
+            127,
+            306,
+            978,
+            380
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r003_headline_conf_0p76.png",
+          "ocr_text": "",
+          "ocr_confidence": null,
+          "warnings": []
+        },
+        {
+          "region_id": "r004",
+          "reading_order": 4,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.514611542224884,
+          "bbox_xyxy_normalized": [
+            0.045091,
+            0.093176,
+            0.217091,
+            0.106588
+          ],
+          "bbox_xyxy_pixels": [
+            124,
+            396,
+            597,
+            453
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r004_headline_conf_0p51.png",
+          "ocr_text": "|EMMALINE SPENSLEY “26",
+          "ocr_confidence": 81.33,
+          "warnings": []
+        },
+        {
+          "region_id": "r005",
+          "reading_order": 5,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.25689053535461426,
+          "bbox_xyxy_normalized": [
+            0.045091,
+            0.093176,
+            0.217091,
+            0.106588
+          ],
+          "bbox_xyxy_pixels": [
+            124,
+            396,
+            597,
+            453
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r005_article_text_conf_0p26.png",
+          "ocr_text": "|EMMALINE SPENSLEY “26",
+          "ocr_confidence": 79.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r006",
+          "reading_order": 6,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8928534984588623,
+          "bbox_xyxy_normalized": [
+            0.043273,
+            0.111529,
+            0.332727,
+            0.344706
+          ],
+          "bbox_xyxy_pixels": [
+            119,
+            474,
+            915,
+            1465
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r006_article_text_conf_0p89.png",
+          "ocr_text": "et’s talk about RIK Jr. and psychiatric\nmeds. Robert F’. Kennedy Jr., also known\nas RFK Jr., was appointed U.S. Secretary\nof Health and Human Services by the Trump\nAdministration despite not being a physician and\nhaving no medical or public health training. He\nis rolling back multiple science-backed proto-\ncols, such as the inclusion of fluoride in water,\nwhich has been proven to prevent tooth decay\nin children. He has made baseless claims about\nhealth-related issues and spread misinformation.\nHe has previously claimed that Wi-Fi causes\ncancer and that minerals in water cause people\nto “turn” transgender. He has said that vaccines\ncause autism (they don’t—autism is linked to\ngenetics, environmental factors, etc., but not\nvaccines), a claim that has been debunked repeat-\nedly, with every study trying to prove it shown to\nbe critically flawed.",
+          "ocr_confidence": 94.23,
+          "warnings": []
+        },
+        {
+          "region_id": "r007",
+          "reading_order": 7,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9322933554649353,
+          "bbox_xyxy_normalized": [
+            0.352,
+            0.112235,
+            0.635273,
+            0.173412
+          ],
+          "bbox_xyxy_pixels": [
+            968,
+            477,
+            1747,
+            737
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r007_article_text_conf_0p93.png",
+          "ocr_text": "and HIV research. All of this to say: not only is\nhe utterly uneducated in science, medicine, and\npublic health, but he is actively undermining\nscientifically proven facts—and it’s harming the\nhealth of the American people.",
+          "ocr_confidence": 95.25,
+          "warnings": []
+        },
+        {
+          "region_id": "r008",
+          "reading_order": 8,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9095171093940735,
+          "bbox_xyxy_normalized": [
+            0.659636,
+            0.112471,
+            0.952364,
+            0.173647
+          ],
+          "bbox_xyxy_pixels": [
+            1814,
+            478,
+            2619,
+            738
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r008_article_text_conf_0p91.png",
+          "ocr_text": "examined and observed my behaviour, they sat\nwith my parents and me to discuss the best course\nofaction. We all concluded that starting me on\nmedication would be beneficial for stabilising my\nmood, helping with my depression, and more.",
+          "ocr_confidence": 95.74,
+          "warnings": []
+        },
+        {
+          "region_id": "r009",
+          "reading_order": 9,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9437145590782166,
+          "bbox_xyxy_normalized": [
+            0.351636,
+            0.174353,
+            0.644,
+            0.345176
+          ],
+          "bbox_xyxy_pixels": [
+            967,
+            741,
+            1771,
+            1467
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r009_article_text_conf_0p94.png",
+          "ocr_text": "Another step RFK Jr. is trying to take is the\nremoval of psychiatric medications. Psychiatric\nmedications are used to treat depression, anxiety,\nOCD, bulimia, PTSD, panic disorders, and mood\ndisorders like bipolar and borderline personality\ndisorder. They are essential for allowing people\nto live a happy and “normal” life. You probably\nknow at least one person who is on an SSRI ora\npsychiatric medication. Their being taken away\ndoes affect you—you probably just haven’t made\nthe connection yet. This is why it’s so important\nto educate yourself on what’s happening in the\nworld right now—because even when you think\nsomething doesn’t affect you, it probably does.",
+          "ocr_confidence": 94.94,
+          "warnings": []
+        },
+        {
+          "region_id": "r010",
+          "reading_order": 10,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9169847965240479,
+          "bbox_xyxy_normalized": [
+            0.659636,
+            0.186118,
+            0.952727,
+            0.271765
+          ],
+          "bbox_xyxy_pixels": [
+            1814,
+            791,
+            2620,
+            1155
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r010_article_text_conf_0p92.png",
+          "ocr_text": "After being on the medication for a while, I\ngenuinely felt like myself. I didn’t feel so angry,\nmanic, or sad. No, my medication is nota placebo\nora “sugar pill”—it’s something that genuinely\nhelps me live an everyday life. If | were taken off\nmy meds, | would probably end up in the hospital\nagain.",
+          "ocr_confidence": 92.42,
+          "warnings": []
+        },
+        {
+          "region_id": "r011",
+          "reading_order": 11,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7882280349731445,
+          "bbox_xyxy_normalized": [
+            0.658909,
+            0.283765,
+            0.952,
+            0.492235
+          ],
+          "bbox_xyxy_pixels": [
+            1812,
+            1206,
+            2618,
+            2092
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r011_article_text_conf_0p79.png",
+          "ocr_text": "RFK Jr. is trying to remove psychiatric meds, and\nlikely won’t stop there. There are other necessary\nmedications he could target next, all in the name\nof his “Healthy America.” Yes, there are cases of\novermedication, especially in the mental health\nfield—but that doesn’t erase the overall benefits\nand positive outcomes that mental health med-\nications provide. Medications that treat mental\nillness are life-changing. If someone has no\nmedical or health background or has not looked\ninto science (like RFK Jr.), they should not speak\non issues. There are many misconceptions about\nSSRIS and psychiatric meds, and RFK Jr. is\nspreading them more. Just because someone you\nfollow, like a political figure, spreads information,\ndoesn’t mean you have to follow it unthinkingly;\nthey aren’t omniscient. Be a critical thinker.",
+          "ocr_confidence": 94.7,
+          "warnings": []
+        },
+        {
+          "region_id": "r012",
+          "reading_order": 12,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9112828373908997,
+          "bbox_xyxy_normalized": [
+            0.044,
+            0.357412,
+            0.336727,
+            0.492941
+          ],
+          "bbox_xyxy_pixels": [
+            121,
+            1519,
+            926,
+            2095
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r012_article_text_conf_0p91.png",
+          "ocr_text": "He is also attempting to remove the measles vac-\ncine, which has a 93% effectiveness rate for one\ndose and 97% for two, as proven by the Infectious\nDiseases Society of America. Because of his mis-\ninformation, many families are refusing the vac-\ncine, and as of April 13, 2025, there have been\ntwo reported deaths caused by measles. RFK Jr.\nhas claimed that the rise in measles cases is stag-\nnating, when in reality, there have already been\n700 reported cases this year, and the number is\nstill rising. He has also pulled funding for cancer",
+          "ocr_confidence": 95.14,
+          "warnings": []
+        },
+        {
+          "region_id": "r013",
+          "reading_order": 13,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.943394660949707,
+          "bbox_xyxy_normalized": [
+            0.351636,
+            0.357412,
+            0.641455,
+            0.492471
+          ],
+          "bbox_xyxy_pixels": [
+            967,
+            1519,
+            1764,
+            2093
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r013_article_text_conf_0p94.png",
+          "ocr_text": "I will now share my experience with psychiatric\nmeds, which will provide some perspective. In\nApril of 2023, I was hospitalized in Grandview’s\nchild psychiatric ward. My mental health was the\nlowest it had ever been. I was severely depressed,\nanxious, and emotionally unstable. I’ve struggled\nwith my mental health from a young age, and not\ngetting the proper treatment for my autism and\nother issues I faced only made it worse. Overall,\nI was nota fun person to be around pre-hospi-\ntalisation. After a team of qualified individuals",
+          "ocr_confidence": 94.12,
+          "warnings": []
+        },
+        {
+          "region_id": "r014",
+          "reading_order": 14,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.7736325860023499,
+          "bbox_xyxy_normalized": [
+            0.045455,
+            0.531765,
+            0.316364,
+            0.545412
+          ],
+          "bbox_xyxy_pixels": [
+            125,
+            2260,
+            870,
+            2318
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r014_headline_conf_0p77.png",
+          "ocr_text": "|AN Open LETTER BY DRAKE TASKER “29",
+          "ocr_confidence": 82.71,
+          "warnings": []
+        },
+        {
+          "region_id": "r015",
+          "reading_order": 15,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8874011039733887,
+          "bbox_xyxy_normalized": [
+            0.044,
+            0.563294,
+            0.950545,
+            0.588471
+          ],
+          "bbox_xyxy_pixels": [
+            121,
+            2394,
+            2614,
+            2501
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r015_article_text_conf_0p89.png",
+          "ocr_text": "=\nLa ama ale -year- old with ADHD; I take 20 mg of Focalin every day. This letter is to help you understand the struggle that people with ADHD go through and\now you can help.",
+          "ocr_confidence": 90.36,
+          "warnings": []
+        },
+        {
+          "region_id": "r016",
+          "reading_order": 16,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.6241884827613831,
+          "bbox_xyxy_normalized": [
+            0.044,
+            0.552706,
+            0.197455,
+            0.563529
+          ],
+          "bbox_xyxy_pixels": [
+            121,
+            2349,
+            543,
+            2395
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r016_headline_conf_0p62.png",
+          "ocr_text": "[Dear Teachers and Parents,",
+          "ocr_confidence": 86.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r017",
+          "reading_order": 17,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.22162635624408722,
+          "bbox_xyxy_normalized": [
+            0.044,
+            0.552706,
+            0.197455,
+            0.563529
+          ],
+          "bbox_xyxy_pixels": [
+            121,
+            2349,
+            543,
+            2395
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r017_article_text_conf_0p22.png",
+          "ocr_text": "Dear T: eachers and Parents,",
+          "ocr_confidence": 76.8,
+          "warnings": []
+        },
+        {
+          "region_id": "r018",
+          "reading_order": 18,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9513172507286072,
+          "bbox_xyxy_normalized": [
+            0.042545,
+            0.597412,
+            0.951636,
+            0.68
+          ],
+          "bbox_xyxy_pixels": [
+            117,
+            2539,
+            2617,
+            2890
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r018_article_text_conf_0p95.png",
+          "ocr_text": "“| have ADHD.” You have probably heard this statement before from a student or friend. ADHD, like other mental disorders, has a spectrum. It can be as simple as\neing unable to focus on a specific thing or not being able to create sentences or arrange thoughts, even with medicine. ADHD isn’t as black and white as people see\nit; there are many different factors, like what kind of medicine the child takes, how the medicine affects them, and what specific type of ADHD they have. For exam-\nle, Adderall helps you focus and physically do a chore for a sustained period. On the other hand, Focalin helps you to focus, concentrate, and think more clearly.\n(These medications come in two forms: short-term (lasting maybe a few hours) or long-term (lasting all day, usually known as extended-release or XR). The XR\nersions are usually less effective for being intensely focused, so they are mainly used for work or school and have a higher dosage. Short-term pills come as a smaller\ndose that is stronger and more helpful for short-term work like homework. Getting the right medicine for the person and their schedule is important.",
+          "ocr_confidence": 94.62,
+          "warnings": []
+        },
+        {
+          "region_id": "r019",
+          "reading_order": 19,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9698487520217896,
+          "bbox_xyxy_normalized": [
+            0.042909,
+            0.690588,
+            0.950909,
+            0.807294
+          ],
+          "bbox_xyxy_pixels": [
+            118,
+            2935,
+            2615,
+            3431
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r019_article_text_conf_0p97.png",
+          "ocr_text": "In its extreme, ADHD makes focusing difficult. Creating complex sentences and original thoughts without medicine and extended time is nearly impossible. People\nith ADHD can also be very energetic and have poor listening skills. ADHD is an umbrella term for different challenges that are under-recognized by many. For\nexample, the Times article “I think my nephew is autistic. How do I tell his parents?” includes an anecdote where the author has heard people claim that they “don’t\nclieve in autism/ADHD.” Many people believe that ADHD is not real. This belief creates stigma and bias against people who have ADHD. Because of the increase\nin diagnoses, people think that ADHD and autism are common and not serious. Yet, as we learn more about ADHD, we can diagnose it better. It’s impossible to\nunderstand what it is like to have a mental disorder if you do not have it. As Alasdair Gill writes, “You may have been very sad, but that’s not depression. Of course,\neveryone struggles to some degree with focusing their attention, but it’s the final “D’ of ADHD that is the difference. When it’s abnormally prevalent to the point\nlof dictating your quality of life, it becomes a disorder.” As someone who struggles with ADHD on the more extreme side of the spectrum, I go through the stress of\ntrying to be attentive in class, participate in discussions, and take notes at the same time. Then, when I get home, my brain is overloaded, but homework is waiting\nfor me.",
+          "ocr_confidence": 94.19,
+          "warnings": []
+        },
+        {
+          "region_id": "r020",
+          "reading_order": 20,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9386687874794006,
+          "bbox_xyxy_normalized": [
+            0.043273,
+            0.817647,
+            0.948364,
+            0.865647
+          ],
+          "bbox_xyxy_pixels": [
+            119,
+            3475,
+            2608,
+            3679
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r020_article_text_conf_0p94.png",
+          "ocr_text": "Some things have helped me deal with my ADHD: 1) Eating, drinking water, and sleeping are all essential. 2) Working in the morning when the medicine is stron-\nyest and J am most rested is most efficient. 3) Having someone in the room helps me focus, even if they are not helping me. 4) Music with no vocals, like Lofi or\nhite noise, helps to calm my brain. 5) Exercising before working gets energy out. While nothing I have written will cure my ADHD, these tools set me up to do my\nest.",
+          "ocr_confidence": 94.51,
+          "warnings": []
+        },
+        {
+          "region_id": "r021",
+          "reading_order": 21,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.902595579624176,
+          "bbox_xyxy_normalized": [
+            0.043636,
+            0.875294,
+            0.950545,
+            0.911294
+          ],
+          "bbox_xyxy_pixels": [
+            120,
+            3720,
+            2614,
+            3873
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r021_article_text_conf_0p90.png",
+          "ocr_text": "In conclusion, the struggle is real! Listening to someone with ADHD, respecting them as a person, and supporting them as a parent or teacher will improve their\nlearning and their self-esteem. Most importantly, ask questions about their experience. Ifyou are not curious, you can not help them grow to be the best person they\ncan be.",
+          "ocr_confidence": 95.16,
+          "warnings": []
+        },
+        {
+          "region_id": "r022",
+          "reading_order": 22,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.2357373833656311,
+          "bbox_xyxy_normalized": [
+            0.043273,
+            0.922824,
+            0.102545,
+            0.933412
+          ],
+          "bbox_xyxy_pixels": [
+            119,
+            3922,
+            282,
+            3967
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r022_article_text_conf_0p24.png",
+          "ocr_text": "Sincerely,",
+          "ocr_confidence": 95.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r023",
+          "reading_order": 23,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.32489264011383057,
+          "bbox_xyxy_normalized": [
+            0.043636,
+            0.935059,
+            0.121818,
+            0.945176
+          ],
+          "bbox_xyxy_pixels": [
+            120,
+            3974,
+            335,
+            4017
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_004/page_004_r023_article_text_conf_0p32.png",
+          "ocr_text": "Drake Tasker",
+          "ocr_confidence": 76.0,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "page_id": "issue_test_p005",
+      "page_number": 5,
+      "rendered_image_path": "data/output_poc/run_20260611_181207/rendered_pages/page_005.png",
+      "regions": [
+        {
+          "region_id": "r001",
+          "reading_order": 1,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.4414796531200409,
+          "bbox_xyxy_normalized": [
+            0.045455,
+            0.043059,
+            0.306182,
+            0.063529
+          ],
+          "bbox_xyxy_pixels": [
+            125,
+            183,
+            842,
+            270
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r001_headline_conf_0p44.png",
+          "ocr_text": "GRADUATION ISSUE",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r002",
+          "reading_order": 2,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.5901263356208801,
+          "bbox_xyxy_normalized": [
+            0.852364,
+            0.044235,
+            0.945818,
+            0.062824
+          ],
+          "bbox_xyxy_pixels": [
+            2344,
+            188,
+            2601,
+            267
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r002_unknown_conf_0p59.png",
+          "ocr_text": "PAGE 5",
+          "ocr_confidence": 92.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r003",
+          "reading_order": 3,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.2717741131782532,
+          "bbox_xyxy_normalized": [
+            0.852364,
+            0.044235,
+            0.945818,
+            0.062824
+          ],
+          "bbox_xyxy_pixels": [
+            2344,
+            188,
+            2601,
+            267
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r003_article_text_conf_0p27.png",
+          "ocr_text": "PAGE 5",
+          "ocr_confidence": 92.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r004",
+          "reading_order": 4,
+          "label": "unknown",
+          "raw_label": "table",
+          "confidence": 0.44718655943870544,
+          "bbox_xyxy_normalized": [
+            0.090909,
+            0.146118,
+            0.946545,
+            0.972
+          ],
+          "bbox_xyxy_pixels": [
+            250,
+            621,
+            2603,
+            4131
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r004_unknown_conf_0p45.png",
+          "ocr_text": "Art of the Tariff: Inside\nnp’s Tariff Formula\nHEnprIx “26\ncalled Liberation Day, April 2nd, 2025,\nTrump did what no president had done\nhe slapped tariffs on every country on earth.\n) put a tariff on Heard and Mcdonald Island,\n; solely inhabited by penguins (America’s\nightmare).To further clarify in case you did\n»gnize this place on Trump’s chart immedi-\nis an island with zero inhabitants and only\n1S.\n| do a deep dive, let me clarify what a tariffs.\nis a tax imposed on imported goods and has\niced by presidents throughout U.S. history.\nthe most notable was the Smoot-Hawley\nposed by Herbert Hoover in 1930, which\n) protect American farmers and manufactur-\nwever, this majorly backfired as retaliatory\nere placed, which led to a decline in interna-\nade and ultimately played a significant role\nng the U.S. into the great depression.\nunderstand the impulse to balance global\n1 idea that it can be solved with a neat\nis laughable. tariffs are being imposed to\nbalance the major trade deficit the US has\n‘countries—a total deficit of 12.2.7 billion\nin February. That deficit has ballooned in\nears, thanks to the cheaper and younger\nroad causing manufacturers to make fewer\nnthe U.S.. This isTrump’s main reason for\nts being placed. He plans to bring back\nin manufacturing in order to make goods at\nid make America more self reliant.\nump released a formula that he claims will\ne the exact tariff needed to balance this\nalloon sized deficit. The formula stated by\nis the change in tariffs (At) from any country\nnted as subscript “i” equals the value of\n(xi) subtracted by the value of exports (mi),\n‘lectric State Could’ve Been More.\nR PANG ‘26\nectric State”: “I’m about to tear this thing\nisa from Temecula, SNL\nview contains minor spoilers.\nfailed potential. Stalenhag’s book is\na beautiful, bleak, contemplative tale\nig Corporations use enticing products\nasters) to literally take over people’s lives,\ning themes of collective consciousness and\neality with the main character’s loneliness\nichment from the rest of the world. The huge,\n»ss robots dotting the landscape are a literal\nntation of the consequences of their society\nngly neglecting itself when people become\nrossed in smaller, more immersive forms of\nnment. The movie attempts to expand on\nect of the book with a racism allegory (that\narently only be expressed with nonhuman\nrs) in which sentient robots have actually\n‘ced to live in the Exclusion Zone, and most\novie is the main character Michelle deciding\nhese robots stage an uprising to get her\n[i sucks about this movie to me is its\nthen dividing it by the value of imports. This formula\nhas two key flaws. First, Trump’s calculation for\nhow to find trade debt percentages. The formula\nsuggests you can subtract imports from exports,\ndivide by imports, and suddenly get a meaningful\nnumber. Spoiler, this is not true and is not the cor-\nrect way to calculate deficit. The only justification of|\nhow this is an official formula is if some intern used\nChatGPT to pass high school economics, landed a\njob in the District of Columbia, and then got called\non ina board meeting to explain the trade deficit\npercentage formula. The second flaw is found in the\ndenominator once again with the elasticity of goods\ndonated as @ and e. These values are stated to be,\nno matter the country, .25 and 4 respectively. Ifyou\nwonder what .25 x 4 equals? One. it equals exactly\none. If that same intern was given a math test, he\nwould put that in the “show your work” part so it\nlooks like he didn’t just guess. In short, the Trump\nadministration added unnecessary values to make\nthe graph seem more complex since this issue is so\ncomplex. They even mention how this issue is so\ncomplex and multifaceted that it would be almost\nimpossible to solve and much less with one formula.\nUltimately, This formula is trying to simplify a\ncomplex issue into simple terms. This is not to\nsay that tariffs are inherently bad and should never\nbe placed. There are plenty of academic research\narticles that have explanations on how to impose\ntariffs effectively to protect domestic industries fro\nforeign competition. For instance, after the war of\n1812, then president James Monroe passed the Tar\niff of 1816 to protect fledgling American industries\nfrom the much cheaper British imports. This in fact\nboosted the US economy and allowed America to\nbecome more self-sufficient.\nThis is all to say that Trump should not have im-\nposed these tariffs because it is ineffective in its goal\nand risks real American lives. Mostly because these\ntariffs will increase prices, strain important supply\nchains, and worsen inflation, ultimately putting\nmany Americans left financially in the red struggling\nto get by.\nPlay ENA: DREAM BBQ Instead!\nbrother back from the villainous Neurocaster compa-\nny Sentre. However, this comes at the cost of leaving\nout the anti-consumerism plot for most of the movie\n(there is only one scene where the Neurocasters’\nnegative effects are actually showcased), and even\nmassively contradicts it when one of the main heroes\nis MR. PEANUT???? THEY COLLABED WITH\nmovie attempts to blend the two messages at the end,\nwhen Michelle records a PSA after the Neurocaster\nnetwork is shut down to tell people to go outside and\ncome in contact with other human beings. It’s a good\ncliché message, but then she decides to leave human\nsociety and live with...robots.\nAt the end of the day, it’s a robot action film whose\ncreation would’ve been justified if it wasn’t an adap-\ntation of a book with a completely different atmo-\nsphere and much deeper story.\n2/10\nPhoto: Dylan Zanotti, ‘28\nTo: The Girls In My Classes Who | Injured\nMr. ALLEN\nDear Youthful Image of God....\nDear Queen Mother\nDear Venus of Victories\nSometimes covered in silence\nMost times covered in shame\nT admit.\nI soared along on shelves of male privilege for as\nlong as I could Remember\nBut you bore the brunt of the burden.\nI tell myself that I’m different.....Because I have a\nwife.\nShe is:\nNot my possession.\nNeither is she somehow unhappy because | didn’t\ndo something.\nAll of this can be true,\nAnd simultaneously, I can still be guilty of con-\ntrolling the narrative.\nIgnoring your wise words sometimes came easy for\nme.\nFor you were inclined to Deliver mysteries\nIn w-h-i-s-p-e-r-s because\nHIS-tory was always so LOUD.\nNever did I approach our story as equal co-editors.\nCinderella stood waiting on a prince to bring his\nprize back to an Ivory Palace.\nA space where she would not have to cook, clean,\nor care for kinders full-time.\nThe other women were\nMaids\nHousekeepers\nWives\nhappy to serve.\nIn Grimms’ patriarchal recollection, her sisters\nwere transfigured into statues for the indiscre-\ntions. Cindy, for her obedient submission, was\nupgraded to status symbol.\nIn class, I learned these lessons naturally from a\nmale teacher who never bothered to question the\nunbelievable amounts of super-human patriarchy\nprevalent in historical periodicals.\nI hope this letter finds room in your ballot boxes.\nVote-polish, perfume, parenthood, or poles.",
+          "ocr_confidence": 93.46,
+          "warnings": []
+        },
+        {
+          "region_id": "r005",
+          "reading_order": 5,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.8916863799095154,
+          "bbox_xyxy_normalized": [
+            0.045091,
+            0.203059,
+            0.306909,
+            0.241412
+          ],
+          "bbox_xyxy_pixels": [
+            124,
+            863,
+            844,
+            1026
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r005_headline_conf_0p89.png",
+          "ocr_text": "The Art of the Tariff: Inside\nTrump’s Tariff Formula",
+          "ocr_confidence": 95.11,
+          "warnings": []
+        },
+        {
+          "region_id": "r006",
+          "reading_order": 6,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.636116623878479,
+          "bbox_xyxy_normalized": [
+            0.328727,
+            0.201647,
+            0.6,
+            0.342824
+          ],
+          "bbox_xyxy_pixels": [
+            904,
+            857,
+            1650,
+            1457
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r006_article_text_conf_0p64.png",
+          "ocr_text": "then dividing it by the value of imports. This formul\nhas two key flaws. First, Trump’s calculation for\nhow to find trade debt percentages. The formula\nsuggests you can subtract imports from exports,\ndivide by imports, and suddenly get a meaningful\nnumber. Spoiler, this is not true and is not the cor-\nrect way to calculate deficit. The only justification of\nhow this is an official formula is if some intern used\nChatGPT to pass high school economics, landed a\njob in the District of Columbia, and then got called\non ina board meeting to explain the trade deficit\npercentage formula. The second flaw is found in the\ndenominator once again with the elasticity of goods",
+          "ocr_confidence": 94.62,
+          "warnings": []
+        },
+        {
+          "region_id": "r007",
+          "reading_order": 7,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.37052613496780396,
+          "bbox_xyxy_normalized": [
+            0.608727,
+            0.208,
+            0.931636,
+            0.222588
+          ],
+          "bbox_xyxy_pixels": [
+            1674,
+            884,
+            2562,
+            946
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r007_article_text_conf_0p37.png",
+          "ocr_text": "To: The Girls In My Classes Who | Injured",
+          "ocr_confidence": 91.44,
+          "warnings": []
+        },
+        {
+          "region_id": "r008",
+          "reading_order": 8,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.30450695753097534,
+          "bbox_xyxy_normalized": [
+            0.605455,
+            0.236471,
+            0.684,
+            0.247765
+          ],
+          "bbox_xyxy_pixels": [
+            1665,
+            1005,
+            1881,
+            1053
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r008_headline_conf_0p30.png",
+          "ocr_text": "Mr. ALLEN",
+          "ocr_confidence": 95.5,
+          "warnings": []
+        },
+        {
+          "region_id": "r009",
+          "reading_order": 9,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.20935340225696564,
+          "bbox_xyxy_normalized": [
+            0.605455,
+            0.236471,
+            0.684,
+            0.247765
+          ],
+          "bbox_xyxy_pixels": [
+            1665,
+            1005,
+            1881,
+            1053
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r009_article_text_conf_0p21.png",
+          "ocr_text": "Mr. ALLEN",
+          "ocr_confidence": 95.5,
+          "warnings": []
+        },
+        {
+          "region_id": "r010",
+          "reading_order": 10,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.8572701811790466,
+          "bbox_xyxy_normalized": [
+            0.045091,
+            0.252,
+            0.170909,
+            0.264941
+          ],
+          "bbox_xyxy_pixels": [
+            124,
+            1071,
+            470,
+            1126
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r010_headline_conf_0p86.png",
+          "ocr_text": "Noau Henprix ‘26",
+          "ocr_confidence": 69.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r011",
+          "reading_order": 11,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3934618830680847,
+          "bbox_xyxy_normalized": [
+            0.606182,
+            0.253412,
+            0.814909,
+            0.267529
+          ],
+          "bbox_xyxy_pixels": [
+            1667,
+            1077,
+            2241,
+            1137
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r011_article_text_conf_0p39.png",
+          "ocr_text": "Dear Youthful Image of God....",
+          "ocr_confidence": 93.6,
+          "warnings": []
+        },
+        {
+          "region_id": "r012",
+          "reading_order": 12,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8923735022544861,
+          "bbox_xyxy_normalized": [
+            0.044,
+            0.271059,
+            0.310545,
+            0.368235
+          ],
+          "bbox_xyxy_pixels": [
+            121,
+            1152,
+            854,
+            1565
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r012_article_text_conf_0p89.png",
+          "ocr_text": "On so-called Liberation Day, April 2nd, 2025,\nDonald Trump did what no president had done\nbefore, he slapped tariffs on every country on earth.\nHe even put a tariff on Heard and Mcdonald Island,\nwhich is solely inhabited by penguins (America’s\nworst nightmare).To further clarify in case you did\nnot recognize this place on Trump’s chart immedi-\nately, itis an island with zero inhabitants and only\npenguins.",
+          "ocr_confidence": 94.07,
+          "warnings": []
+        },
+        {
+          "region_id": "r013",
+          "reading_order": 13,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3324533998966217,
+          "bbox_xyxy_normalized": [
+            0.606909,
+            0.281176,
+            0.744,
+            0.294824
+          ],
+          "bbox_xyxy_pixels": [
+            1669,
+            1195,
+            2046,
+            1253
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r013_article_text_conf_0p33.png",
+          "ocr_text": "Dear Queen Mother",
+          "ocr_confidence": 95.33,
+          "warnings": []
+        },
+        {
+          "region_id": "r014",
+          "reading_order": 14,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3429792523384094,
+          "bbox_xyxy_normalized": [
+            0.607273,
+            0.308706,
+            0.769091,
+            0.321647
+          ],
+          "bbox_xyxy_pixels": [
+            1670,
+            1312,
+            2115,
+            1367
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r014_article_text_conf_0p34.png",
+          "ocr_text": "Dear Venus of Victories",
+          "ocr_confidence": 95.75,
+          "warnings": []
+        },
+        {
+          "region_id": "r015",
+          "reading_order": 15,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.21646621823310852,
+          "bbox_xyxy_normalized": [
+            0.608,
+            0.336471,
+            0.849455,
+            0.376706
+          ],
+          "bbox_xyxy_pixels": [
+            1672,
+            1430,
+            2336,
+            1601
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r015_article_text_conf_0p22.png",
+          "ocr_text": "Sometimes covered in silence\nMost times covered in shame\nT admit.",
+          "ocr_confidence": 92.91,
+          "warnings": []
+        },
+        {
+          "region_id": "r016",
+          "reading_order": 16,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.421491414308548,
+          "bbox_xyxy_normalized": [
+            0.328727,
+            0.345647,
+            0.598909,
+            0.594824
+          ],
+          "bbox_xyxy_pixels": [
+            904,
+            1469,
+            1647,
+            2528
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r016_article_text_conf_0p42.png",
+          "ocr_text": "donated as @ and e. These values are stated to be,\nno matter the country, .25 and 4 respectively. If you\nwonder what .25 x 4 equals? One. it equals exactly\none. If that same intern was given a math test, he\nwould put that in the “show your work” part so it\nlooks like he didn’t just guess. In short, the Trump\nadministration added unnecessary values to make\nthe graph seem more complex since this issue is so\ncomplex. They even mention how this issue is so\ncomplex and multifaceted that it would be almost\nimpossible to solve and much less with one formula.\nUltimately, This formula is trying to simplify a\ncomplex issue into simple terms. This is not to\nsay that tariffs are inherently bad and should never\nbe placed. There are plenty of academic research\narticles that have explanations on how to impose\ntariffs effectively to protect domestic industries fro\nforeign competition. For instance, after the war of\n1812, then president James Monroe passed the Tar\niff of 1816 to protect fledgling American industries\nfrom the much cheaper British imports. This in fact\nboosted the US economy and allowed America to\nbecome more self-sufficient.\nis a) en bs a s ss ch i",
+          "ocr_confidence": 90.92,
+          "warnings": []
+        },
+        {
+          "region_id": "r017",
+          "reading_order": 17,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.23395653069019318,
+          "bbox_xyxy_normalized": [
+            0.044,
+            0.369647,
+            0.314909,
+            0.476
+          ],
+          "bbox_xyxy_pixels": [
+            121,
+            1571,
+            866,
+            2023
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r017_article_text_conf_0p23.png",
+          "ocr_text": "“\nBefore I do a deep dive, let me clarify what a tariff is.\nA tariffis a tax imposed on imported goods and has\nbeen placed by presidents throughout U.S. history.\nOne of the most notable was the Smoot-Hawley\ntariff imposed by Herbert Hoover in 1930, which\naimed to protect American farmers and manufactur-\ners. However, this majorly backfired as retaliatory\ntariffs were placed, which led to a decline in interna-\ntional trade and ultimately played a significant role\nin sending the U.S. into the great depression.",
+          "ocr_confidence": 91.84,
+          "warnings": []
+        },
+        {
+          "region_id": "r018",
+          "reading_order": 18,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.24397242069244385,
+          "bbox_xyxy_normalized": [
+            0.606545,
+            0.500941,
+            0.935636,
+            0.528
+          ],
+          "bbox_xyxy_pixels": [
+            1668,
+            2129,
+            2573,
+            2244
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r018_article_text_conf_0p24.png",
+          "ocr_text": "Neither is she somehow unhappy because | didn’t\ndo something.",
+          "ocr_confidence": 94.6,
+          "warnings": []
+        },
+        {
+          "region_id": "r019",
+          "reading_order": 19,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.20703500509262085,
+          "bbox_xyxy_normalized": [
+            0.606182,
+            0.542118,
+            0.942909,
+            0.651765
+          ],
+          "bbox_xyxy_pixels": [
+            1667,
+            2304,
+            2593,
+            2770
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r019_article_text_conf_0p21.png",
+          "ocr_text": "All of this can be true,\nAnd simultaneously, I can still be guilty of con-\ntrolling the narrative.\nIgnoring your wise words sometimes came easy for\nme.\nFor you were inclined to Deliver mysteries\nIn w-h-i-s-p-e-r-s because\nHIS-tory was always so LOUD.",
+          "ocr_confidence": 93.14,
+          "warnings": []
+        },
+        {
+          "region_id": "r020",
+          "reading_order": 20,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.20798291265964508,
+          "bbox_xyxy_normalized": [
+            0.044727,
+            0.606118,
+            0.310909,
+            0.670824
+          ],
+          "bbox_xyxy_pixels": [
+            123,
+            2576,
+            855,
+            2851
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r020_article_text_conf_0p21.png",
+          "ocr_text": "Now, Trump p released a formula that he claims will\ncalculate the exact tariff needed to balance this\nhot air balloon sized deficit. The formula stated by\nTrump is the change in tariffs (At) from any country\nrepresented as subscript “i” equals the value of\nimports (xi) subtracted by the value of exports (mi),",
+          "ocr_confidence": 94.78,
+          "warnings": []
+        },
+        {
+          "region_id": "r021",
+          "reading_order": 21,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8004132509231567,
+          "bbox_xyxy_normalized": [
+            0.329091,
+            0.593412,
+            0.598909,
+            0.669647
+          ],
+          "bbox_xyxy_pixels": [
+            905,
+            2522,
+            1647,
+            2846
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r021_article_text_conf_0p80.png",
+          "ocr_text": "This is all to say that Trump should not have im-\nposed these tariffs because it is ineffective in its goal\nand risks real American lives. Mostly because these\ntariffs will increase prices, strain important supply\nchains, and worsen inflation, ultimately putting\nmany Americans left financially in the red struggling\nto get by.",
+          "ocr_confidence": 95.53,
+          "warnings": []
+        },
+        {
+          "region_id": "r022",
+          "reading_order": 22,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.6078418493270874,
+          "bbox_xyxy_normalized": [
+            0.046545,
+            0.677176,
+            0.573455,
+            0.691765
+          ],
+          "bbox_xyxy_pixels": [
+            128,
+            2878,
+            1577,
+            2940
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r022_article_text_conf_0p61.png",
+          "ocr_text": "The Electric State Could’ve Been More. Play ENA: DREAM BBQ Instead!",
+          "ocr_confidence": 95.09,
+          "warnings": []
+        },
+        {
+          "region_id": "r023",
+          "reading_order": 23,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.7668741941452026,
+          "bbox_xyxy_normalized": [
+            0.047636,
+            0.701412,
+            0.152364,
+            0.713412
+          ],
+          "bbox_xyxy_pixels": [
+            131,
+            2981,
+            419,
+            3032
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r023_headline_conf_0p77.png",
+          "ocr_text": "OLIver Panc ‘26",
+          "ocr_confidence": 89.67,
+          "warnings": []
+        },
+        {
+          "region_id": "r024",
+          "reading_order": 24,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8164469003677368,
+          "bbox_xyxy_normalized": [
+            0.044364,
+            0.719765,
+            0.295636,
+            0.740941
+          ],
+          "bbox_xyxy_pixels": [
+            122,
+            3059,
+            813,
+            3149
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r024_article_text_conf_0p82.png",
+          "ocr_text": "“The Electric State”: “Pm about to tear this thing\nup.” - Lisa from Temecula, SNL",
+          "ocr_confidence": 91.53,
+          "warnings": []
+        },
+        {
+          "region_id": "r025",
+          "reading_order": 25,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7254996299743652,
+          "bbox_xyxy_normalized": [
+            0.325091,
+            0.720235,
+            0.595273,
+            0.876706
+          ],
+          "bbox_xyxy_pixels": [
+            894,
+            3061,
+            1637,
+            3726
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r025_article_text_conf_0p73.png",
+          "ocr_text": "brother back from the villainous Neurocaster compa-\nny Sentre. However, this comes at the cost of leaving\nout the anti-consumerism plot for most of the movie\n(there is only one scene where the Neurocasters’\nnegative effects are actually showcased), and even\nmassively contradicts it when one of the main heroes\nis MR. PEANUT???? THEY COLLABED WITH\nPLANTERS PEANUTS????? AND ADVERTISED\nmovie attempts to blend the two messages at the end,\nwhen Michelle records a PSA after the Neurocaster\nnetwork is shut down to tell people to go outside and\ncome in contact with other human beings. It’s a good\ncliché message, but then she decides to leave human\nsociety and live with...robots.",
+          "ocr_confidence": 94.74,
+          "warnings": []
+        },
+        {
+          "region_id": "r026",
+          "reading_order": 26,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7950464487075806,
+          "bbox_xyxy_normalized": [
+            0.045818,
+            0.750824,
+            0.235636,
+            0.761412
+          ],
+          "bbox_xyxy_pixels": [
+            126,
+            3191,
+            648,
+            3236
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r026_article_text_conf_0p80.png",
+          "ocr_text": "*This review contains minor spoilers.",
+          "ocr_confidence": 94.8,
+          "warnings": []
+        },
+        {
+          "region_id": "r027",
+          "reading_order": 27,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.47355028986930847,
+          "bbox_xyxy_normalized": [
+            0.042545,
+            0.771059,
+            0.311636,
+            0.970588
+          ],
+          "bbox_xyxy_pixels": [
+            117,
+            3277,
+            857,
+            4125
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r027_article_text_conf_0p47.png",
+          "ocr_text": "at sucks about this movie to me is its\nfailed potential. Stalenhag’s book is\na beautiful, bleak, contemplative tale\nof how big corporations use enticing products\n(Neurocasters) to literally take over people’s lives,\ncontrasting themes of collective consciousness and\nvirtual reality with the main character’s loneliness\nand detachment from the rest of the world. The huge,\nmasterless robots dotting the landscape are a literal\nrepresentation of the consequences of their society\nincreasingly neglecting itself when people become\ntoo engrossed in smaller, more immersive forms of\nentertainment. The movie attempts to expand on\nthis aspect of the book with a racism allegory (that\ncan apparently only be expressed with nonhuman\ncharacters) in which sentient robots have actually\nbeen forced to live in the Exclusion Zone, and most\nof the movie is the main character Michelle deciding\nto help these robots stage an uprising to get her",
+          "ocr_confidence": 95.46,
+          "warnings": []
+        },
+        {
+          "region_id": "r028",
+          "reading_order": 28,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.44870123267173767,
+          "bbox_xyxy_normalized": [
+            0.741818,
+            0.790353,
+            0.843273,
+            0.802118
+          ],
+          "bbox_xyxy_pixels": [
+            2040,
+            3359,
+            2319,
+            3409
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r028_article_text_conf_0p45.png",
+          "ocr_text": "; happy to serve.",
+          "ocr_confidence": 75.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r029",
+          "reading_order": 29,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3905135989189148,
+          "bbox_xyxy_normalized": [
+            0.606545,
+            0.803294,
+            0.918545,
+            0.857176
+          ],
+          "bbox_xyxy_pixels": [
+            1668,
+            3414,
+            2526,
+            3643
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r029_article_text_conf_0p39.png",
+          "ocr_text": "figd\nIn Grimms’ patriarchal recollection, her sisters\nwere transfigured into statues for the indiscre-\ntions. Cindy, for her obedient submission, was\nupgraded to status symbol.",
+          "ocr_confidence": 92.36,
+          "warnings": []
+        },
+        {
+          "region_id": "r030",
+          "reading_order": 30,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3644847571849823,
+          "bbox_xyxy_normalized": [
+            0.607273,
+            0.858824,
+            0.931636,
+            0.912
+          ],
+          "bbox_xyxy_pixels": [
+            1670,
+            3650,
+            2562,
+            3876
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r030_article_text_conf_0p36.png",
+          "ocr_text": "In class, I learned these lessons naturally from a\nmale teacher who never bothered to question the\nunbelievable amounts of super-human patriarchy\nprevalent in historical periodicals.",
+          "ocr_confidence": 93.31,
+          "warnings": []
+        },
+        {
+          "region_id": "r031",
+          "reading_order": 31,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.5690268874168396,
+          "bbox_xyxy_normalized": [
+            0.325818,
+            0.887529,
+            0.589091,
+            0.929882
+          ],
+          "bbox_xyxy_pixels": [
+            896,
+            3772,
+            1620,
+            3952
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r031_article_text_conf_0p57.png",
+          "ocr_text": "At the end of the day, it’s a robot action film whose\ncreation would’ve been justified if it wasn’t an adap-\ntation of a book with a completely different atmo-\nsphere and much deeper story.",
+          "ocr_confidence": 90.31,
+          "warnings": []
+        },
+        {
+          "region_id": "r032",
+          "reading_order": 32,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.2561217248439789,
+          "bbox_xyxy_normalized": [
+            0.326909,
+            0.939765,
+            0.357091,
+            0.949882
+          ],
+          "bbox_xyxy_pixels": [
+            899,
+            3994,
+            982,
+            4037
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r032_article_text_conf_0p26.png",
+          "ocr_text": "2/10",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r033",
+          "reading_order": 33,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.21694506704807281,
+          "bbox_xyxy_normalized": [
+            0.325455,
+            0.960941,
+            0.46,
+            0.971059
+          ],
+          "bbox_xyxy_pixels": [
+            895,
+            4084,
+            1265,
+            4127
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_005/page_005_r033_article_text_conf_0p22.png",
+          "ocr_text": "Photo: Dylan Zanotti, ‘28",
+          "ocr_confidence": 95.75,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "page_id": "issue_test_p006",
+      "page_number": 6,
+      "rendered_image_path": "data/output_poc/run_20260611_181207/rendered_pages/page_006.png",
+      "regions": [
+        {
+          "region_id": "r001",
+          "reading_order": 1,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.7263811230659485,
+          "bbox_xyxy_normalized": [
+            0.045455,
+            0.043294,
+            0.305455,
+            0.063529
+          ],
+          "bbox_xyxy_pixels": [
+            125,
+            184,
+            840,
+            270
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r001_headline_conf_0p73.png",
+          "ocr_text": "GRADUATION ISSUE",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r002",
+          "reading_order": 2,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.6595709919929504,
+          "bbox_xyxy_normalized": [
+            0.849091,
+            0.044235,
+            0.942182,
+            0.062824
+          ],
+          "bbox_xyxy_pixels": [
+            2335,
+            188,
+            2591,
+            267
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r002_unknown_conf_0p66.png",
+          "ocr_text": "PAGE 6",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r003",
+          "reading_order": 3,
+          "label": "image",
+          "raw_label": "figure",
+          "confidence": 0.905858039855957,
+          "bbox_xyxy_normalized": [
+            0.646545,
+            0.068235,
+            0.953091,
+            0.284941
+          ],
+          "bbox_xyxy_pixels": [
+            1778,
+            290,
+            2621,
+            1211
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r003_image_conf_0p91.png",
+          "ocr_text": "",
+          "ocr_confidence": null,
+          "warnings": [
+            "ocr_skipped_for_label"
+          ]
+        },
+        {
+          "region_id": "r004",
+          "reading_order": 4,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.5733599662780762,
+          "bbox_xyxy_normalized": [
+            0.045818,
+            0.075529,
+            0.185455,
+            0.090824
+          ],
+          "bbox_xyxy_pixels": [
+            126,
+            321,
+            510,
+            386
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r004_headline_conf_0p57.png",
+          "ocr_text": "The Maine Event",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r005",
+          "reading_order": 5,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.48809513449668884,
+          "bbox_xyxy_normalized": [
+            0.045455,
+            0.098588,
+            0.154182,
+            0.109882
+          ],
+          "bbox_xyxy_pixels": [
+            125,
+            419,
+            424,
+            467
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r005_headline_conf_0p49.png",
+          "ocr_text": "ETHAN Arias ‘26",
+          "ocr_confidence": 73.33,
+          "warnings": []
+        },
+        {
+          "region_id": "r006",
+          "reading_order": 6,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3633832633495331,
+          "bbox_xyxy_normalized": [
+            0.045455,
+            0.098588,
+            0.154182,
+            0.109882
+          ],
+          "bbox_xyxy_pixels": [
+            125,
+            419,
+            424,
+            467
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r006_article_text_conf_0p36.png",
+          "ocr_text": "ETHAN Arias ‘26",
+          "ocr_confidence": 73.33,
+          "warnings": []
+        },
+        {
+          "region_id": "r007",
+          "reading_order": 7,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9300390481948853,
+          "bbox_xyxy_normalized": [
+            0.043273,
+            0.118588,
+            0.334182,
+            0.227059
+          ],
+          "bbox_xyxy_pixels": [
+            119,
+            504,
+            919,
+            965
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r007_article_text_conf_0p93.png",
+          "ocr_text": "his past season, the college basketball world was\nintroduced to Cooper Flagg— a man hailed as one of\nthe greatest NBA prospects of the 21st century. The\n6°9” forward from Newport, Maine (hence the title) began\nattracting major Division-I attention at a very young age. In\nMay 2022, the Duke Blue Devils offered him a scholarship at\njust 15 years old. Despite an offer from the reigning (and later\nback-to-back) National Champions UConn, Flagg decided to\ncommit to Duke on October 30, 2023.",
+          "ocr_confidence": 94.24,
+          "warnings": []
+        },
+        {
+          "region_id": "r008",
+          "reading_order": 8,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9653268456459045,
+          "bbox_xyxy_normalized": [
+            0.349455,
+            0.118353,
+            0.637818,
+            0.202824
+          ],
+          "bbox_xyxy_pixels": [
+            961,
+            503,
+            1754,
+            862
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r008_article_text_conf_0p97.png",
+          "ocr_text": "IfFlage declares this year and goes first overall, he’d earn\n$45.0 million over four years, including $10.8 million in\nhis rookie season. By age 21, he’d be eligible for a five-year,\n$349.6 million extension (a 30% rookie max). Atage 27, he\ncould sign a two-year, $205.9 million Super Max contract.\nTotal earnings by age 28: $603.6 million (assuming a 7%\nyearly salary cap increase).",
+          "ocr_confidence": 94.25,
+          "warnings": []
+        },
+        {
+          "region_id": "r009",
+          "reading_order": 9,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9506890177726746,
+          "bbox_xyxy_normalized": [
+            0.349455,
+            0.204471,
+            0.636364,
+            0.288706
+          ],
+          "bbox_xyxy_pixels": [
+            961,
+            869,
+            1750,
+            1227
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r009_article_text_conf_0p95.png",
+          "ocr_text": "Ifhe waits a year and stays at Duke, Flagg would reportedly\nearn $12 million in NIL deals. He’d then sign a four-year,\n$51.4 million rookie contract starting at age 19. His 30%\nrookie extension would be 5-years $374.1 million, followed\nby a Super Max of 2-years $220.3 million. His total earn-\nings by age 29 would be $645.8 million, or $657.8 million\nincluding his NIL earnings.",
+          "ocr_confidence": 93.2,
+          "warnings": []
+        },
+        {
+          "region_id": "r010",
+          "reading_order": 10,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3045000433921814,
+          "bbox_xyxy_normalized": [
+            0.043273,
+            0.229412,
+            0.329091,
+            0.350824
+          ],
+          "bbox_xyxy_pixels": [
+            119,
+            975,
+            905,
+            1491
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r010_article_text_conf_0p30.png",
+          "ocr_text": "Upon his arrival in Durham, Flagg immediately made an\nimpact. In his first five games, he averaged 17.8 points,\n9.0 rebounds, and 3.8 assists per game, leading Duke to a\n4-1 record with a dominant win over #17 Arizona. He only\nimproved from there, finishing the season averaging 19.2\npoints, 7.5 rebounds, and 4.2 assists. These weren’t empty\nstats cither—Flagg powered Duke to a 31-3 regular season\nrecord — including a 16-game win streak — allowing the Blue\nDevils to capture both the ACC regular season and tourna-\nment titles, and be statistically the best team since 2000.",
+          "ocr_confidence": 93.36,
+          "warnings": []
+        },
+        {
+          "region_id": "r011",
+          "reading_order": 11,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.960056722164154,
+          "bbox_xyxy_normalized": [
+            0.349455,
+            0.289647,
+            0.640364,
+            0.361647
+          ],
+          "bbox_xyxy_pixels": [
+            961,
+            1231,
+            1761,
+            1537
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r011_article_text_conf_0p96.png",
+          "ocr_text": "The difference is mainly timing. Declaring now means more\nmoney earlier—by age 22, he’d have earned $113.1 million,\ncompared to $133 million by age 23 ifhe waits a year. But by\nage 24, he’d have $249.7 million ifhe declared today, versus\n$202.6 million ifhe waits. The earnings aren’t lost—just\noffset.",
+          "ocr_confidence": 93.48,
+          "warnings": []
+        },
+        {
+          "region_id": "r012",
+          "reading_order": 12,
+          "label": "caption",
+          "raw_label": "figure_caption",
+          "confidence": 0.6894546747207642,
+          "bbox_xyxy_normalized": [
+            0.651636,
+            0.287294,
+            0.756364,
+            0.298824
+          ],
+          "bbox_xyxy_pixels": [
+            1792,
+            1221,
+            2080,
+            1270
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r012_caption_conf_0p69.png",
+          "ocr_text": "| Rosin Lacy ‘25,",
+          "ocr_confidence": 83.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r013",
+          "reading_order": 13,
+          "label": "image",
+          "raw_label": "figure",
+          "confidence": 0.8874799013137817,
+          "bbox_xyxy_normalized": [
+            0.649091,
+            0.298824,
+            0.949818,
+            0.558353
+          ],
+          "bbox_xyxy_pixels": [
+            1785,
+            1270,
+            2612,
+            2373
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r013_image_conf_0p89.png",
+          "ocr_text": "",
+          "ocr_confidence": null,
+          "warnings": [
+            "ocr_skipped_for_label"
+          ]
+        },
+        {
+          "region_id": "r014",
+          "reading_order": 14,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7437289953231812,
+          "bbox_xyxy_normalized": [
+            0.349818,
+            0.376235,
+            0.618545,
+            0.386588
+          ],
+          "bbox_xyxy_pixels": [
+            962,
+            1599,
+            1701,
+            1643
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r014_article_text_conf_0p74.png",
+          "ocr_text": "With that being said, the worry for an injury is warranted",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r015",
+          "reading_order": 15,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.4451627731323242,
+          "bbox_xyxy_normalized": [
+            0.349091,
+            0.400471,
+            0.643636,
+            0.510118
+          ],
+          "bbox_xyxy_pixels": [
+            960,
+            1702,
+            1770,
+            2168
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r015_article_text_conf_0p45.png",
+          "ocr_text": "Despite what the statistics say, on April 21st, 2025, Flagg de-\nclared for the draft. The team’s most likely to get the first pick\nin the upcoming draft are the Utah Jazz (17-65), Washington\nWizards (18-64), and the Charlotte Hornets (19-63) — all\nthree teams have 14% odds to earn the first overall pick in\nNBA Draft Lottery being held on May 12th.\nThere was no wrong pick for Flagg, and he will become one of\nthe greatest “what if”s for the Cameron Crazies in respect to\nif he had stayed.",
+          "ocr_confidence": 94.13,
+          "warnings": []
+        },
+        {
+          "region_id": "r016",
+          "reading_order": 16,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3845005929470062,
+          "bbox_xyxy_normalized": [
+            0.349455,
+            0.400235,
+            0.643273,
+            0.472
+          ],
+          "bbox_xyxy_pixels": [
+            961,
+            1701,
+            1769,
+            2006
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r016_article_text_conf_0p38.png",
+          "ocr_text": "Despite what the statistics say, on April 21st, 2025, Flagg de-\nclared for the draft. The team’s most likely to get the first pick\nin the upcoming draft are the Utah Jazz (17-65), Washington\nWizards (18-64), and the Charlotte Hornets (19-63) — all\nthree teams have 14% odds to earn the first overall pick in\nNBA Draft Lottery being held on May 12th.",
+          "ocr_confidence": 94.76,
+          "warnings": []
+        },
+        {
+          "region_id": "r017",
+          "reading_order": 17,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.42860984802246094,
+          "bbox_xyxy_normalized": [
+            0.043636,
+            0.437176,
+            0.336727,
+            0.496706
+          ],
+          "bbox_xyxy_pixels": [
+            120,
+            1858,
+            926,
+            2111
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r017_article_text_conf_0p43.png",
+          "ocr_text": "After the loss, many assumed Flagg would declare for the NBA\nDraft. But in an interview with The Athletic, he surprised fans\nby saying, “I want to come back next year.” Many claimed it\nwould be “stupid to stay at Duke”, citing injury risk and the\npossibility of forfeiting a massive rookie contract.",
+          "ocr_confidence": 95.23,
+          "warnings": []
+        },
+        {
+          "region_id": "r018",
+          "reading_order": 18,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.2128830850124359,
+          "bbox_xyxy_normalized": [
+            0.349455,
+            0.473882,
+            0.642909,
+            0.509412
+          ],
+          "bbox_xyxy_pixels": [
+            961,
+            2014,
+            1768,
+            2165
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r018_article_text_conf_0p21.png",
+          "ocr_text": "There was no wrong pick for Flagg, and he will become one of\nthe greatest “what if”s for the Cameron Crazies in respect to\nif he had stayed.",
+          "ocr_confidence": 92.64,
+          "warnings": []
+        },
+        {
+          "region_id": "r019",
+          "reading_order": 19,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.205921471118927,
+          "bbox_xyxy_normalized": [
+            0.044727,
+            0.498824,
+            0.326909,
+            0.521412
+          ],
+          "bbox_xyxy_pixels": [
+            123,
+            2120,
+            899,
+            2216
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r019_article_text_conf_0p21.png",
+          "ocr_text": "So what would be the logistical difference between entering\nthe 2025 NBA Draft versus waiting until 2026?",
+          "ocr_confidence": 95.94,
+          "warnings": []
+        },
+        {
+          "region_id": "r020",
+          "reading_order": 20,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.8047940135002136,
+          "bbox_xyxy_normalized": [
+            0.045091,
+            0.530824,
+            0.341818,
+            0.545647
+          ],
+          "bbox_xyxy_pixels": [
+            124,
+            2256,
+            940,
+            2319
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r020_headline_conf_0p80.png",
+          "ocr_text": "It’s What’s on the Inside that Matters",
+          "ocr_confidence": 91.71,
+          "warnings": []
+        },
+        {
+          "region_id": "r021",
+          "reading_order": 21,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.8521155714988708,
+          "bbox_xyxy_normalized": [
+            0.044727,
+            0.554353,
+            0.333455,
+            0.567059
+          ],
+          "bbox_xyxy_pixels": [
+            123,
+            2356,
+            917,
+            2410
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r021_headline_conf_0p85.png",
+          "ocr_text": "(A Poem By: ANNA GRACE TREMBLAY-Cox ‘26",
+          "ocr_confidence": 80.29,
+          "warnings": []
+        },
+        {
+          "region_id": "r022",
+          "reading_order": 22,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.35211700201034546,
+          "bbox_xyxy_normalized": [
+            0.650182,
+            0.562824,
+            0.754182,
+            0.574824
+          ],
+          "bbox_xyxy_pixels": [
+            1788,
+            2392,
+            2074,
+            2443
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r022_headline_conf_0p35.png",
+          "ocr_text": "Rosin Lacy ‘25",
+          "ocr_confidence": 88.33,
+          "warnings": []
+        },
+        {
+          "region_id": "r023",
+          "reading_order": 23,
+          "label": "caption",
+          "raw_label": "figure_caption",
+          "confidence": 0.31628280878067017,
+          "bbox_xyxy_normalized": [
+            0.650182,
+            0.562824,
+            0.754182,
+            0.574824
+          ],
+          "bbox_xyxy_pixels": [
+            1788,
+            2392,
+            2074,
+            2443
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r023_caption_conf_0p32.png",
+          "ocr_text": "Rosin Lacy ‘25",
+          "ocr_confidence": 88.33,
+          "warnings": []
+        },
+        {
+          "region_id": "r024",
+          "reading_order": 24,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8997945189476013,
+          "bbox_xyxy_normalized": [
+            0.043636,
+            0.573882,
+            0.191273,
+            0.620706
+          ],
+          "bbox_xyxy_pixels": [
+            120,
+            2439,
+            526,
+            2638
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r024_article_text_conf_0p90.png",
+          "ocr_text": "We always blame the gun.\nWith its color of death,\nWith its trigger so loose,\nWith its sound of war.",
+          "ocr_confidence": 87.1,
+          "warnings": []
+        },
+        {
+          "region_id": "r025",
+          "reading_order": 25,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8316307663917542,
+          "bbox_xyxy_normalized": [
+            0.350545,
+            0.574118,
+            0.513455,
+            0.585647
+          ],
+          "bbox_xyxy_pixels": [
+            964,
+            2440,
+            1412,
+            2489
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r025_article_text_conf_0p83.png",
+          "ocr_text": "They treat them all the same.",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r026",
+          "reading_order": 26,
+          "label": "image",
+          "raw_label": "figure",
+          "confidence": 0.8845798969268799,
+          "bbox_xyxy_normalized": [
+            0.648,
+            0.575294,
+            0.945818,
+            0.950118
+          ],
+          "bbox_xyxy_pixels": [
+            1782,
+            2445,
+            2601,
+            4038
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r026_image_conf_0p88.png",
+          "ocr_text": "",
+          "ocr_confidence": null,
+          "warnings": [
+            "ocr_skipped_for_label"
+          ]
+        },
+        {
+          "region_id": "r027",
+          "reading_order": 27,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8953915238380432,
+          "bbox_xyxy_normalized": [
+            0.350182,
+            0.596941,
+            0.624364,
+            0.679529
+          ],
+          "bbox_xyxy_pixels": [
+            963,
+            2537,
+            1717,
+            2888
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r027_article_text_conf_0p90.png",
+          "ocr_text": "The gun: black and few,\nThe bullet: shiny and many,\nThe bullet does the harm, but the gun is blamed.\nTheld a gun once, it felt like death.\nThe bullets felt safe,\nLike the beads to make bracelets.\nLittle did I know, the bullets were to blame.",
+          "ocr_confidence": 95.38,
+          "warnings": []
+        },
+        {
+          "region_id": "r028",
+          "reading_order": 28,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8869761228561401,
+          "bbox_xyxy_normalized": [
+            0.043273,
+            0.632706,
+            0.279273,
+            0.703765
+          ],
+          "bbox_xyxy_pixels": [
+            119,
+            2689,
+            768,
+            2991
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r028_article_text_conf_0p89.png",
+          "ocr_text": "It brings pain, war, death.\nThe sound is the same;\nIn the hands of villain or hero,\nIn the hands of adult or child.\nTt shows no bias to the hands that grasp it,\nLetting them handle it how they like.",
+          "ocr_confidence": 95.07,
+          "warnings": []
+        },
+        {
+          "region_id": "r029",
+          "reading_order": 29,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9300092458724976,
+          "bbox_xyxy_normalized": [
+            0.349091,
+            0.691529,
+            0.64,
+            0.774353
+          ],
+          "bbox_xyxy_pixels": [
+            960,
+            2939,
+            1760,
+            3291
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r029_article_text_conf_0p93.png",
+          "ocr_text": "We always blame the gun,\nWith its black exterior but mechanical inside,\nWhose purpose is to be used by the bullet,\nThe bullet that never takes the blame,\nWith its golden exterior but lead inside,\nCutting through its victims while the gun complies,\nTaking the blame for the torture, pain, death.",
+          "ocr_confidence": 95.92,
+          "warnings": []
+        },
+        {
+          "region_id": "r030",
+          "reading_order": 30,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8644233345985413,
+          "bbox_xyxy_normalized": [
+            0.042545,
+            0.714824,
+            0.321091,
+            0.797882
+          ],
+          "bbox_xyxy_pixels": [
+            117,
+            3038,
+            883,
+            3391
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r030_article_text_conf_0p86.png",
+          "ocr_text": "We always blame the gun, don’t we?\nBut why the gun when the bullets cause the pain?\nThe bullets.\nWith their golden shell that shines in the light,\nWith their smooth path during flight,\nThey seem innocent, so shiny and new,\nBut they cause the pain, and we blame the gun.",
+          "ocr_confidence": 93.51,
+          "warnings": []
+        },
+        {
+          "region_id": "r031",
+          "reading_order": 31,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.47445589303970337,
+          "bbox_xyxy_normalized": [
+            0.348727,
+            0.785176,
+            0.634182,
+            0.856706
+          ],
+          "bbox_xyxy_pixels": [
+            959,
+            3337,
+            1744,
+            3641
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r031_article_text_conf_0p47.png",
+          "ocr_text": "So why do we blame the gun?\nWe encourage water guns but never ones with\nbullets,\nBut we still blame the gun?\nIf the inside matters, why is the outer part so vital?\nIfthe gun was pink, would we blame the bullets?",
+          "ocr_confidence": 93.86,
+          "warnings": []
+        },
+        {
+          "region_id": "r032",
+          "reading_order": 32,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8948113918304443,
+          "bbox_xyxy_normalized": [
+            0.041455,
+            0.808941,
+            0.276727,
+            0.963059
+          ],
+          "bbox_xyxy_pixels": [
+            114,
+            3438,
+            761,
+            4093
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r032_article_text_conf_0p89.png",
+          "ocr_text": "The bullets don’t care.\nThey penetrate the same.\nThe skin of the bad,\nThe skin of the good,\nThe bone of a criminal,\nThe bone of a cop,\nThe heart of the old,\nThe heart of the young.\nRace, age, gender, the bullets don’t care,\n‘As long as they’re fired and fly in the air,\nHitting their victim, wherever they can,\nTearing through flesh and organs,\nTearing through hopes and dreams.",
+          "ocr_confidence": 92.39,
+          "warnings": []
+        },
+        {
+          "region_id": "r033",
+          "reading_order": 33,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9053564071655273,
+          "bbox_xyxy_normalized": [
+            0.349455,
+            0.868,
+            0.589455,
+            0.927529
+          ],
+          "bbox_xyxy_pixels": [
+            961,
+            3689,
+            1621,
+            3942
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r033_article_text_conf_0p91.png",
+          "ocr_text": "Both are needed: the gun and bullet,\nTo project and splice through the heart,\nBut we blame the gun.\nThe bullet kills, but we see its gold.\nThe gun is compliant, but we see its black.",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r034",
+          "reading_order": 34,
+          "label": "caption",
+          "raw_label": "figure_caption",
+          "confidence": 0.5142695903778076,
+          "bbox_xyxy_normalized": [
+            0.652364,
+            0.953647,
+            0.757818,
+            0.967059
+          ],
+          "bbox_xyxy_pixels": [
+            1794,
+            4053,
+            2084,
+            4110
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r034_caption_conf_0p51.png",
+          "ocr_text": "Rosin Lacy ‘25",
+          "ocr_confidence": 82.33,
+          "warnings": []
+        },
+        {
+          "region_id": "r035",
+          "reading_order": 35,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3266720771789551,
+          "bbox_xyxy_normalized": [
+            0.652364,
+            0.953647,
+            0.757818,
+            0.967059
+          ],
+          "bbox_xyxy_pixels": [
+            1794,
+            4053,
+            2084,
+            4110
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_006/page_006_r035_article_text_conf_0p33.png",
+          "ocr_text": "Rosin Lacy ‘25",
+          "ocr_confidence": 82.33,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "page_id": "issue_test_p007",
+      "page_number": 7,
+      "rendered_image_path": "data/output_poc/run_20260611_181207/rendered_pages/page_007.png",
+      "regions": [
+        {
+          "region_id": "r001",
+          "reading_order": 1,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.37418118119239807,
+          "bbox_xyxy_normalized": [
+            0.045818,
+            0.040706,
+            0.304,
+            0.061176
+          ],
+          "bbox_xyxy_pixels": [
+            126,
+            173,
+            836,
+            260
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r001_headline_conf_0p37.png",
+          "ocr_text": "GRADUATION ISSUE",
+          "ocr_confidence": 95.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r002",
+          "reading_order": 2,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3292037546634674,
+          "bbox_xyxy_normalized": [
+            0.849091,
+            0.041647,
+            0.942182,
+            0.060471
+          ],
+          "bbox_xyxy_pixels": [
+            2335,
+            177,
+            2591,
+            257
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r002_article_text_conf_0p33.png",
+          "ocr_text": "PAGE 7",
+          "ocr_confidence": 95.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r003",
+          "reading_order": 3,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.5803118348121643,
+          "bbox_xyxy_normalized": [
+            0.043273,
+            0.068706,
+            0.550182,
+            0.084
+          ],
+          "bbox_xyxy_pixels": [
+            119,
+            292,
+            1513,
+            357
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r003_headline_conf_0p58.png",
+          "ocr_text": "[Barry Bonds Should Be Inducted into the Baseball Hall of Fame",
+          "ocr_confidence": 95.09,
+          "warnings": []
+        },
+        {
+          "region_id": "r004",
+          "reading_order": 4,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.7446911931037903,
+          "bbox_xyxy_normalized": [
+            0.044364,
+            0.090353,
+            0.165818,
+            0.103294
+          ],
+          "bbox_xyxy_pixels": [
+            122,
+            384,
+            456,
+            439
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r004_headline_conf_0p74.png",
+          "ocr_text": "(Timorny Katz ‘29",
+          "ocr_confidence": 52.33,
+          "warnings": []
+        },
+        {
+          "region_id": "r005",
+          "reading_order": 5,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.20459498465061188,
+          "bbox_xyxy_normalized": [
+            0.043636,
+            0.107294,
+            0.332727,
+            0.32
+          ],
+          "bbox_xyxy_pixels": [
+            120,
+            456,
+            915,
+            1360
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r005_article_text_conf_0p20.png",
+          "ocr_text": "here are many points of debate between\nbaseball purists and the younger generation\nwhether it be regarding rules changes, ifa\nplayer should have to receive a 90 mile per hour\npitch to his body for celebrating, and even whether\nlor not Barry Bonds should be in the Hall of Fame.\nBonds is one of the greatest hitters of all time, as\ne holds the record for most career home runs with\n762. This topic holds little to no debate, what is\ncontroversial is how deserving is he to be grouped\nith other baseball legends, as he took steroids the\nsecond half of his career that heightened his play.\nthough Barry Bonds use of steroids improved\nis abilities, The Baseball Hall of Fame should\ninduct him because of his accomplishment prior to\nis use of steroids, his matchup against other Hall\nlof Famers, and projected statistics without using\nperformance enhancing drugs (PEDs),\n—",
+          "ocr_confidence": 94.98,
+          "warnings": []
+        },
+        {
+          "region_id": "r006",
+          "reading_order": 6,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7803217172622681,
+          "bbox_xyxy_normalized": [
+            0.349818,
+            0.107529,
+            0.637091,
+            0.201412
+          ],
+          "bbox_xyxy_pixels": [
+            962,
+            457,
+            1752,
+            856
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r006_article_text_conf_0p78.png",
+          "ocr_text": "importantly 3 time National League Most Valuable\nPlayer (NL MVP). Along with this, he managed to\nmaintain a batting average over .300 for 5 of these\nseasons. From this 12 year stretch alone, Bonds\nhad Hall of Fame numbers, especially when you\ncompare them to weaker members of the society.\nAs impressive as Bond’s batting statistics are, they\nare not as great as his numbers while on steroids.",
+          "ocr_confidence": 95.21,
+          "warnings": []
+        },
+        {
+          "region_id": "r007",
+          "reading_order": 7,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3912636935710907,
+          "bbox_xyxy_normalized": [
+            0.655636,
+            0.107059,
+            0.950182,
+            0.389412
+          ],
+          "bbox_xyxy_pixels": [
+            1803,
+            455,
+            2613,
+            1655
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r007_article_text_conf_0p39.png",
+          "ocr_text": "signs, or gambling. The Hall of Fame clearly has an\nagenda against more recent players, as they have\ninducted three members of the 1919 White Sox,\nEddie Collins, Urban Faber, and spitball pitcher,\nRay Schalk. These three bet for the Reds to win the\nWorld Series and purposely lost. Gaylord Perry, a\npitcher in the Hall of Fame, is notorious for doctor-\ning the baseball while on the mound. In his novel,\n“Mc and The Spitter’, Perry wrote, “Man I tried\neverything... When my wife was having babies the\ndoctor would send over all kinds of stuffand Pd try\nthat, too. Once I even used fishing line oil” (Perry\n79). One player often praised by baseball purists\nis Mickey Mantle because of his skill, accomplish-\nments, and traditional style of play. Mantle is a Hall\nof Famer who was inducted even though it was\nknown he used steroids. Adam Dunevant, a jour-\nnalist for Bleacher Report writes, “Mickey Mantle\nmissed the end of the 1961 season because of an\ninfection from an injection site of, you guessed it,\nsteroids. But I guess it is different, he was a Yan-\nkee” (Dunevant 2). Mantle proves that steroids\nwere not just being abused by players in the 90s,\nbut the issue has a deeper root in the sport.",
+          "ocr_confidence": 94.44,
+          "warnings": []
+        },
+        {
+          "region_id": "r008",
+          "reading_order": 8,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7757043242454529,
+          "bbox_xyxy_normalized": [
+            0.656364,
+            0.390588,
+            0.948364,
+            0.519294
+          ],
+          "bbox_xyxy_pixels": [
+            1805,
+            1660,
+            2608,
+            2207
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r008_article_text_conf_0p78.png",
+          "ocr_text": "Barry Bonds with or without steroids, dwarfs the\naccolades, and statistics of the majority of the Hall\nof Fame. Voters should take this into account and\nadmit that they have already admitted cheaters in\nthe society. Along with this they need to realize that\nthe game is changing whether it be the rules, such\nas bigger bases and the introduction of the pitch\nclock or the style of play, as home runs and strike-\nouts are both up. The Baseball Hall of Fame has to\nleave the past behind and stop fighting this losing\nbattle with baseball fans.",
+          "ocr_confidence": 95.83,
+          "warnings": []
+        },
+        {
+          "region_id": "r009",
+          "reading_order": 9,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.2948961853981018,
+          "bbox_xyxy_normalized": [
+            0.351636,
+            0.531529,
+            0.619636,
+            0.555294
+          ],
+          "bbox_xyxy_pixels": [
+            967,
+            2259,
+            1704,
+            2360
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r009_article_text_conf_0p29.png",
+          "ocr_text": "Cheating has always had a space in the MLB,\nwhether it was using sticky substances, stealing",
+          "ocr_confidence": 95.5,
+          "warnings": []
+        },
+        {
+          "region_id": "r010",
+          "reading_order": 10,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.478717565536499,
+          "bbox_xyxy_normalized": [
+            0.356364,
+            0.531765,
+            0.614909,
+            0.542824
+          ],
+          "bbox_xyxy_pixels": [
+            980,
+            2260,
+            1691,
+            2307
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r010_article_text_conf_0p48.png",
+          "ocr_text": "Cheating has always had a space in the MLB,",
+          "ocr_confidence": 95.11,
+          "warnings": []
+        },
+        {
+          "region_id": "r011",
+          "reading_order": 11,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.24157261848449707,
+          "bbox_xyxy_normalized": [
+            0.350909,
+            0.543765,
+            0.619273,
+            0.555059
+          ],
+          "bbox_xyxy_pixels": [
+            965,
+            2311,
+            1703,
+            2359
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r011_article_text_conf_0p24.png",
+          "ocr_text": "tl o\nwhether it was using sticky substances, stealing",
+          "ocr_confidence": 79.78,
+          "warnings": []
+        },
+        {
+          "region_id": "r012",
+          "reading_order": 12,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.901630699634552,
+          "bbox_xyxy_normalized": [
+            0.044727,
+            0.56,
+            0.353091,
+            0.575294
+          ],
+          "bbox_xyxy_pixels": [
+            123,
+            2380,
+            971,
+            2445
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r012_headline_conf_0p90.png",
+          "ocr_text": "An Open Letter by Annelise Nordlund",
+          "ocr_confidence": 91.67,
+          "warnings": []
+        },
+        {
+          "region_id": "r013",
+          "reading_order": 13,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.7985056042671204,
+          "bbox_xyxy_normalized": [
+            0.044727,
+            0.581882,
+            0.205455,
+            0.593882
+          ],
+          "bbox_xyxy_pixels": [
+            123,
+            2473,
+            565,
+            2524
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r013_headline_conf_0p80.png",
+          "ocr_text": "[ANNELISE NorDLUND “29",
+          "ocr_confidence": 73.67,
+          "warnings": []
+        },
+        {
+          "region_id": "r014",
+          "reading_order": 14,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8938113451004028,
+          "bbox_xyxy_normalized": [
+            0.046545,
+            0.595765,
+            0.676364,
+            0.608
+          ],
+          "bbox_xyxy_pixels": [
+            128,
+            2532,
+            1860,
+            2584
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r014_article_text_conf_0p89.png",
+          "ocr_text": "“Dance is not a sport,” some might say. “It is just wearing pretty and sparkly tutus,” or maybe, just “entertainment.”",
+          "ocr_confidence": 91.3,
+          "warnings": []
+        },
+        {
+          "region_id": "r015",
+          "reading_order": 15,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7829039692878723,
+          "bbox_xyxy_normalized": [
+            0.045455,
+            0.618353,
+            0.156364,
+            0.630118
+          ],
+          "bbox_xyxy_pixels": [
+            125,
+            2628,
+            430,
+            2678
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r015_article_text_conf_0p78.png",
+          "ocr_text": "Dear ballet skeptics,",
+          "ocr_confidence": 90.33,
+          "warnings": []
+        },
+        {
+          "region_id": "r016",
+          "reading_order": 16,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.6694036722183228,
+          "bbox_xyxy_normalized": [
+            0.198182,
+            0.641412,
+            0.921818,
+            0.664941
+          ],
+          "bbox_xyxy_pixels": [
+            545,
+            2726,
+            2535,
+            2826
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r016_article_text_conf_0p67.png",
+          "ocr_text": "nly to change your mind about the topic but to protect you from offending so many other dancers, such as myself. Your words, though si\ndismissive of the art and sport that us dancers put ourselves through every day.",
+          "ocr_confidence": 95.51,
+          "warnings": []
+        },
+        {
+          "region_id": "r017",
+          "reading_order": 17,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.41586482524871826,
+          "bbox_xyxy_normalized": [
+            0.198182,
+            0.675059,
+            0.921091,
+            0.698824
+          ],
+          "bbox_xyxy_pixels": [
+            545,
+            2869,
+            2533,
+            2970
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r017_article_text_conf_0p42.png",
+          "ocr_text": "ictionary, section 1.4, a sport is defined as any activity in which skill is required, physical exertion takes place, individuals or teams com\nactivity is entertaining. Ballet involves not one, not two, but all of these.",
+          "ocr_confidence": 94.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r018",
+          "reading_order": 18,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9216362833976746,
+          "bbox_xyxy_normalized": [
+            0.041818,
+            0.709412,
+            0.946182,
+            0.744706
+          ],
+          "bbox_xyxy_pixels": [
+            115,
+            3015,
+            2602,
+            3165
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r018_article_text_conf_0p92.png",
+          "ocr_text": "This is not to say that dance is not an art as well - a good dancer is supposed to please and astonish the audience, and make everything look easy - possibly one of the\nhardest things one has to work on. Behind the smiling face of a graceful Odette or a fiery Kitri, there is a person who has worked so incredibly hard to achieve the level\nthey are now.",
+          "ocr_confidence": 93.58,
+          "warnings": []
+        },
+        {
+          "region_id": "r019",
+          "reading_order": 19,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9268438816070557,
+          "bbox_xyxy_normalized": [
+            0.042545,
+            0.754353,
+            0.947273,
+            0.800706
+          ],
+          "bbox_xyxy_pixels": [
+            117,
+            3206,
+            2605,
+            3403
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r019_article_text_conf_0p93.png",
+          "ocr_text": "But besides the fact, ballet requires constant physical exertion. You can’t just show up to class every day and expect to get better. Some dancers spend hours in the gym\nland the studio each day, perfecting their extremely physically demanding sport and art form. In a study conducted by InsuranceProviders.com, it was found that dance\nas ranked the most physically demanding job you could have - even above other sports. While ballet was ranked #1, athletes and sports competitors were ranked num\nber #3, and choreographers were even ranked #9.",
+          "ocr_confidence": 95.41,
+          "warnings": []
+        },
+        {
+          "region_id": "r020",
+          "reading_order": 20,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8744553327560425,
+          "bbox_xyxy_normalized": [
+            0.042182,
+            0.811059,
+            0.948,
+            0.835765
+          ],
+          "bbox_xyxy_pixels": [
+            116,
+            3447,
+            2607,
+            3552
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r020_article_text_conf_0p87.png",
+          "ocr_text": "Ballet also requires skill. Of course, you can try ballet just for fun, but if you want to be a known artist who actually makes a decent paycheck, you have got to have your\ntechnique down. Clean technique is the base of a good dancer, and on top of that, you have to make it look like you are floating in the air, and that everything is easy.",
+          "ocr_confidence": 95.12,
+          "warnings": []
+        },
+        {
+          "region_id": "r021",
+          "reading_order": 21,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9049263000488281,
+          "bbox_xyxy_normalized": [
+            0.042909,
+            0.845176,
+            0.947636,
+            0.880706
+          ],
+          "bbox_xyxy_pixels": [
+            118,
+            3592,
+            2606,
+            3743
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r021_article_text_conf_0p90.png",
+          "ocr_text": "d, if nothing else, many participate in extremely competitive ballet competitions as an individual. As a dancer who has competed in many ballet competitions before,\nI can assure you that it is extremely hard to place, yet alone take home the gold medal. Along with technique, you have to learn how to encapsulate your character and\nentertain your audience; the fourth and final part of Oxford’s definition.",
+          "ocr_confidence": 91.85,
+          "warnings": []
+        },
+        {
+          "region_id": "r022",
+          "reading_order": 22,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.9200502634048462,
+          "bbox_xyxy_normalized": [
+            0.041818,
+            0.890824,
+            0.949455,
+            0.926118
+          ],
+          "bbox_xyxy_pixels": [
+            115,
+            3786,
+            2611,
+            3936
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r022_article_text_conf_0p92.png",
+          "ocr_text": "ith all of this to say, if this does not yet prove that dance is a sport, there may be something wrong with you. But I strongly encourage you to attend a ballet perfor-\nmance or try a serious ballet class, whenever possible. I would like to see you try to pirouette. I would like to see you try to developé your leg to your ear. I would like to\nsee you try to jump as high as Natalia Osipova. I would like to see you try.",
+          "ocr_confidence": 94.16,
+          "warnings": []
+        },
+        {
+          "region_id": "r023",
+          "reading_order": 23,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.5300945043563843,
+          "bbox_xyxy_normalized": [
+            0.044364,
+            0.937647,
+            0.099636,
+            0.947529
+          ],
+          "bbox_xyxy_pixels": [
+            122,
+            3985,
+            274,
+            4027
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r023_article_text_conf_0p53.png",
+          "ocr_text": "Sincerely,",
+          "ocr_confidence": 95.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r024",
+          "reading_order": 24,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.5696597099304199,
+          "bbox_xyxy_normalized": [
+            0.044364,
+            0.948706,
+            0.150182,
+            0.96
+          ],
+          "bbox_xyxy_pixels": [
+            122,
+            4032,
+            413,
+            4080
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_007/page_007_r024_article_text_conf_0p57.png",
+          "ocr_text": "[Annelise Nordlund",
+          "ocr_confidence": 70.5,
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "page_id": "issue_test_p008",
+      "page_number": 8,
+      "rendered_image_path": "data/output_poc/run_20260611_181207/rendered_pages/page_008.png",
+      "regions": [
+        {
+          "region_id": "r001",
+          "reading_order": 1,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.8256284594535828,
+          "bbox_xyxy_normalized": [
+            0.043636,
+            0.042118,
+            0.305455,
+            0.062824
+          ],
+          "bbox_xyxy_pixels": [
+            120,
+            179,
+            840,
+            267
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r001_headline_conf_0p83.png",
+          "ocr_text": "GRADUATION ISSUE",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r002",
+          "reading_order": 2,
+          "label": "unknown",
+          "raw_label": "abandon",
+          "confidence": 0.8258743286132812,
+          "bbox_xyxy_normalized": [
+            0.849455,
+            0.044,
+            0.942182,
+            0.061647
+          ],
+          "bbox_xyxy_pixels": [
+            2336,
+            187,
+            2591,
+            262
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r002_unknown_conf_0p83.png",
+          "ocr_text": "PAGES",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r003",
+          "reading_order": 3,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.8143784403800964,
+          "bbox_xyxy_normalized": [
+            0.049455,
+            0.078824,
+            0.196727,
+            0.090824
+          ],
+          "bbox_xyxy_pixels": [
+            136,
+            335,
+            541,
+            386
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r003_headline_conf_0p81.png",
+          "ocr_text": "| Letter From the Editor:",
+          "ocr_confidence": 95.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r004",
+          "reading_order": 4,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8483452200889587,
+          "bbox_xyxy_normalized": [
+            0.051273,
+            0.101412,
+            0.456364,
+            0.133882
+          ],
+          "bbox_xyxy_pixels": [
+            141,
+            431,
+            1255,
+            569
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r004_article_text_conf_0p85.png",
+          "ocr_text": "To the readers, writers, and overall community of Springs, this is my final\nLetter from the Editor. Whether anyone reads this part or not, | thought it was\nimportant to leave all of you with a sort of goodbye.",
+          "ocr_confidence": 94.74,
+          "warnings": []
+        },
+        {
+          "region_id": "r005",
+          "reading_order": 5,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.20162560045719147,
+          "bbox_xyxy_normalized": [
+            0.588,
+            0.110824,
+            0.808364,
+            0.148
+          ],
+          "bbox_xyxy_pixels": [
+            1617,
+            471,
+            2223,
+            629
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r005_headline_conf_0p20.png",
+          "ocr_text": "Meet the Staff For this Issue!\nEditor-in-Chief:\nSarah Khamis",
+          "ocr_confidence": 95.89,
+          "warnings": []
+        },
+        {
+          "region_id": "r006",
+          "reading_order": 6,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7499343156814575,
+          "bbox_xyxy_normalized": [
+            0.050545,
+            0.134353,
+            0.453091,
+            0.198588
+          ],
+          "bbox_xyxy_pixels": [
+            139,
+            571,
+            1246,
+            844
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r006_article_text_conf_0p75.png",
+          "ocr_text": "1am not particularly good at goodbyes, but really I don’t know anyone who is.\nSometimes goodbyes are sudden or unexpected, leaving you startled or un-\nbalanced. Other times, like graduation goodbyes or last summer hugs before\nheading offto college goodbyes are always expected, but nevertheless can be\njust as equally sad. To say goodbye to something, means an ending. But at the\nsame time, it also means the start of something new.",
+          "ocr_confidence": 94.24,
+          "warnings": []
+        },
+        {
+          "region_id": "r007",
+          "reading_order": 7,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8182555437088013,
+          "bbox_xyxy_normalized": [
+            0.050182,
+            0.199294,
+            0.453818,
+            0.252
+          ],
+          "bbox_xyxy_pixels": [
+            138,
+            847,
+            1248,
+            1071
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r007_article_text_conf_0p82.png",
+          "ocr_text": "While yes, I am saying goodbye to this wonderful campus full of life both in\nits environment and its community who never cease to amaze me every day, I\nalong with all the other Seniors are welcoming in a new era in our lives. And I\nknow with a foundation such as Springs, we will all make it far in life no matter\nwhat each of us do.",
+          "ocr_confidence": 93.34,
+          "warnings": []
+        },
+        {
+          "region_id": "r008",
+          "reading_order": 8,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8025772571563721,
+          "bbox_xyxy_normalized": [
+            0.050182,
+            0.252941,
+            0.454909,
+            0.317176
+          ],
+          "bbox_xyxy_pixels": [
+            138,
+            1075,
+            1251,
+            1348
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r008_article_text_conf_0p80.png",
+          "ocr_text": "And yes, I know this is a very corny and predictable way to write my final good-\nbye as Editor-In-Chief, but after this printed issue goes out and you either\nmake it to the end of the newspaper or give up at the first article’s paragraph,\nT along with all the other officers and writers of The Woodward Post will only\nbecome a memory tied to the archives or hopefully forever in the digital space.\nWhatever it will end up being, it is still a goodbye nevertheless.",
+          "ocr_confidence": 93.49,
+          "warnings": []
+        },
+        {
+          "region_id": "r009",
+          "reading_order": 9,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.3795855641365051,
+          "bbox_xyxy_normalized": [
+            0.049455,
+            0.317882,
+            0.454909,
+            0.413882
+          ],
+          "bbox_xyxy_pixels": [
+            136,
+            1351,
+            1251,
+            1759
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r009_article_text_conf_0p38.png",
+          "ocr_text": "But this goodbye also involves a whole lot of thanks. Firstly, to Mr. Griffin who\nhas helped The Woodward Post be what it is today and whose dedication to\njournalism and the pursuit of knowledge is truly commendable. To Alex, who\nwas the Publisher for this year, and has been my friend for all of high school,\nyour persistence and dedication is one of the main reasons we were able to\nprint this year. To Syla, whose hard work and genuine passion | admire every\ntime I see Syla’s graphic design work. To Duncan, who consistently wrote and\nedited other articles for every issue, | know from your work ethic that you will\nmake an excellent Editor-In-Chief.",
+          "ocr_confidence": 94.18,
+          "warnings": []
+        },
+        {
+          "region_id": "r010",
+          "reading_order": 10,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.20114471018314362,
+          "bbox_xyxy_normalized": [
+            0.050182,
+            0.361176,
+            0.453455,
+            0.413882
+          ],
+          "bbox_xyxy_pixels": [
+            138,
+            1535,
+            1247,
+            1759
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r010_article_text_conf_0p20.png",
+          "ocr_text": "Ye\nne “ -\nyour persistence and dedication is one of the main reasons we were able to\nprint this year. To Syla, whose hard work and genuine passion | admire every\ntime I see Syla’s graphic design work. To Duncan, who consistently wrote and\nedited other articles for every issue, | know from your work ethic that you will\nmake an excellent Editor-In-Chief.",
+          "ocr_confidence": 90.59,
+          "warnings": []
+        },
+        {
+          "region_id": "r011",
+          "reading_order": 11,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.49186626076698303,
+          "bbox_xyxy_normalized": [
+            0.050545,
+            0.414353,
+            0.448,
+            0.490824
+          ],
+          "bbox_xyxy_pixels": [
+            139,
+            1761,
+            1232,
+            2086
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r011_article_text_conf_0p49.png",
+          "ocr_text": "Now, as I have already hinted at, here are The Woodward Post’s next leaders:\nEditor-In-Chief: Duncan Holditch\nCopy Editor: Hopper Akins\nPublisher: Jett Waara\nGraphic Designer: Josie Buder\nAgain, thank you all for reading this newspaper! I look forward to seeing the\nfuture of The Woodward Post!",
+          "ocr_confidence": 93.89,
+          "warnings": []
+        },
+        {
+          "region_id": "r012",
+          "reading_order": 12,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8150753378868103,
+          "bbox_xyxy_normalized": [
+            0.050182,
+            0.500706,
+            0.245455,
+            0.512706
+          ],
+          "bbox_xyxy_pixels": [
+            138,
+            2128,
+            675,
+            2179
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r012_article_text_conf_0p82.png",
+          "ocr_text": "Sarah Khamis, Editor in Chief ‘25",
+          "ocr_confidence": 68.33,
+          "warnings": []
+        },
+        {
+          "region_id": "r013",
+          "reading_order": 13,
+          "label": "headline",
+          "raw_label": "title",
+          "confidence": 0.8171856999397278,
+          "bbox_xyxy_normalized": [
+            0.051636,
+            0.526118,
+            0.160727,
+            0.545412
+          ],
+          "bbox_xyxy_pixels": [
+            142,
+            2236,
+            442,
+            2318
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r013_headline_conf_0p82.png",
+          "ocr_text": "AP Exams",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r014",
+          "reading_order": 14,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.8075021505355835,
+          "bbox_xyxy_normalized": [
+            0.573091,
+            0.522824,
+            0.933818,
+            0.558118
+          ],
+          "bbox_xyxy_pixels": [
+            1576,
+            2222,
+            2568,
+            2372
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r014_article_text_conf_0p81.png",
+          "ocr_text": "Questions? Comments? Concerns? Complaints? Letters for\nthe Editor? Theories as to why the snakes won't leave me\nalone?",
+          "ocr_confidence": 95.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r015",
+          "reading_order": 15,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.5957002639770508,
+          "bbox_xyxy_normalized": [
+            0.438182,
+            0.56,
+            0.514182,
+            0.692706
+          ],
+          "bbox_xyxy_pixels": [
+            1205,
+            2380,
+            1414,
+            2944
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r015_article_text_conf_0p60.png",
+          "ocr_text": "CALCULUS\nSPANISH\nCHINESE\nBIOLOGY\nCHEMISTRY\nSTATISTICS\nENGLISH\nFRENCH\nHISTORY\nPHYSICS\nMUSIC THEORY",
+          "ocr_confidence": 95.83,
+          "warnings": []
+        },
+        {
+          "region_id": "r016",
+          "reading_order": 16,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.7152099609375,
+          "bbox_xyxy_normalized": [
+            0.574182,
+            0.569882,
+            0.648727,
+            0.581412
+          ],
+          "bbox_xyxy_pixels": [
+            1579,
+            2422,
+            1784,
+            2471
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r016_article_text_conf_0p72.png",
+          "ocr_text": "Contact Us!",
+          "ocr_confidence": 96.0,
+          "warnings": []
+        },
+        {
+          "region_id": "r017",
+          "reading_order": 17,
+          "label": "article_text",
+          "raw_label": "plain text",
+          "confidence": 0.6498522758483887,
+          "bbox_xyxy_normalized": [
+            0.573091,
+            0.593647,
+            0.946182,
+            0.652
+          ],
+          "bbox_xyxy_pixels": [
+            1576,
+            2523,
+            2602,
+            2771
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r017_article_text_conf_0p65.png",
+          "ocr_text": "You can email me at sarah.khamis@indiansprings.org OR\nJust walk up to any of us at school :) We all have our rabies\nshot and WILL NOT BITE YOU. I promise guys. I'd never lie\nto you. We're friends.\nSwan Photo: Dylan Zanotti ‘28",
+          "ocr_confidence": 93.91,
+          "warnings": []
+        },
+        {
+          "region_id": "r018",
+          "reading_order": 18,
+          "label": "image",
+          "raw_label": "figure",
+          "confidence": 0.4296238124370575,
+          "bbox_xyxy_normalized": [
+            0.569455,
+            0.654353,
+            0.952364,
+            0.968941
+          ],
+          "bbox_xyxy_pixels": [
+            1566,
+            2781,
+            2619,
+            4118
+          ],
+          "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r018_image_conf_0p43.png",
+          "ocr_text": "",
+          "ocr_confidence": null,
+          "warnings": [
+            "ocr_skipped_for_label"
+          ]
+        }
+      ]
+    }
+  ]
+}

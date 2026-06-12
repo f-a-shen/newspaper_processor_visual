@@ -1,0 +1,5937 @@
+{
+  "page": {
+    "page_id": "issue_test_p008",
+    "issue_id": "issue_test",
+    "page_number": 8,
+    "source_path": "data/input/sample1.pdf",
+    "source_type": "pdf",
+    "rendered_image_path": "data/output_poc/run_20260611_181207/rendered_pages/page_008.png",
+    "rendered_width": 2750,
+    "rendered_height": 4250,
+    "render_dpi": 250,
+    "rotation": 0,
+    "warnings": []
+  },
+  "detector_config": {
+    "detector_name": "doclayout_yolo",
+    "use_mock_detector": false,
+    "allow_mock_fallback": false,
+    "doclayout_model_path": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+    "doclayout_hf_repo": "juliozhao/DocLayout-YOLO-DocStructBench",
+    "device": "cpu",
+    "img_size": 1024,
+    "confidence_threshold": 0.2,
+    "min_box_area_px": 200,
+    "nms_iou_threshold": 0.85
+  },
+  "ocr_config": {
+    "ocr_enabled": true,
+    "ocr_engine": "tesseract",
+    "ocr_lang": "eng",
+    "ocr_skip_labels": [
+      "image",
+      "separator"
+    ],
+    "ocr_on_unknown": true
+  },
+  "regions": [
+    {
+      "region_id": "r001",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "title",
+      "mapped_label": "headline",
+      "confidence": 0.8256284594535828,
+      "bbox_xyxy_pixels": [
+        120,
+        179,
+        840,
+        267
+      ],
+      "bbox_xyxy_normalized": [
+        0.043636,
+        0.042118,
+        0.305455,
+        0.062824
+      ],
+      "reading_order": 1,
+      "warnings": []
+    },
+    {
+      "region_id": "r002",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "abandon",
+      "mapped_label": "unknown",
+      "confidence": 0.8258743286132812,
+      "bbox_xyxy_pixels": [
+        2336,
+        187,
+        2591,
+        262
+      ],
+      "bbox_xyxy_normalized": [
+        0.849455,
+        0.044,
+        0.942182,
+        0.061647
+      ],
+      "reading_order": 2,
+      "warnings": []
+    },
+    {
+      "region_id": "r003",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "title",
+      "mapped_label": "headline",
+      "confidence": 0.8143784403800964,
+      "bbox_xyxy_pixels": [
+        136,
+        335,
+        541,
+        386
+      ],
+      "bbox_xyxy_normalized": [
+        0.049455,
+        0.078824,
+        0.196727,
+        0.090824
+      ],
+      "reading_order": 3,
+      "warnings": []
+    },
+    {
+      "region_id": "r004",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.8483452200889587,
+      "bbox_xyxy_pixels": [
+        141,
+        431,
+        1255,
+        569
+      ],
+      "bbox_xyxy_normalized": [
+        0.051273,
+        0.101412,
+        0.456364,
+        0.133882
+      ],
+      "reading_order": 4,
+      "warnings": []
+    },
+    {
+      "region_id": "r005",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "title",
+      "mapped_label": "headline",
+      "confidence": 0.20162560045719147,
+      "bbox_xyxy_pixels": [
+        1617,
+        471,
+        2223,
+        629
+      ],
+      "bbox_xyxy_normalized": [
+        0.588,
+        0.110824,
+        0.808364,
+        0.148
+      ],
+      "reading_order": 5,
+      "warnings": []
+    },
+    {
+      "region_id": "r006",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.7499343156814575,
+      "bbox_xyxy_pixels": [
+        139,
+        571,
+        1246,
+        844
+      ],
+      "bbox_xyxy_normalized": [
+        0.050545,
+        0.134353,
+        0.453091,
+        0.198588
+      ],
+      "reading_order": 6,
+      "warnings": []
+    },
+    {
+      "region_id": "r007",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.8182555437088013,
+      "bbox_xyxy_pixels": [
+        138,
+        847,
+        1248,
+        1071
+      ],
+      "bbox_xyxy_normalized": [
+        0.050182,
+        0.199294,
+        0.453818,
+        0.252
+      ],
+      "reading_order": 7,
+      "warnings": []
+    },
+    {
+      "region_id": "r008",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.8025772571563721,
+      "bbox_xyxy_pixels": [
+        138,
+        1075,
+        1251,
+        1348
+      ],
+      "bbox_xyxy_normalized": [
+        0.050182,
+        0.252941,
+        0.454909,
+        0.317176
+      ],
+      "reading_order": 8,
+      "warnings": []
+    },
+    {
+      "region_id": "r009",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.3795855641365051,
+      "bbox_xyxy_pixels": [
+        136,
+        1351,
+        1251,
+        1759
+      ],
+      "bbox_xyxy_normalized": [
+        0.049455,
+        0.317882,
+        0.454909,
+        0.413882
+      ],
+      "reading_order": 9,
+      "warnings": []
+    },
+    {
+      "region_id": "r010",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.20114471018314362,
+      "bbox_xyxy_pixels": [
+        138,
+        1535,
+        1247,
+        1759
+      ],
+      "bbox_xyxy_normalized": [
+        0.050182,
+        0.361176,
+        0.453455,
+        0.413882
+      ],
+      "reading_order": 10,
+      "warnings": []
+    },
+    {
+      "region_id": "r011",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.49186626076698303,
+      "bbox_xyxy_pixels": [
+        139,
+        1761,
+        1232,
+        2086
+      ],
+      "bbox_xyxy_normalized": [
+        0.050545,
+        0.414353,
+        0.448,
+        0.490824
+      ],
+      "reading_order": 11,
+      "warnings": []
+    },
+    {
+      "region_id": "r012",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.8150753378868103,
+      "bbox_xyxy_pixels": [
+        138,
+        2128,
+        675,
+        2179
+      ],
+      "bbox_xyxy_normalized": [
+        0.050182,
+        0.500706,
+        0.245455,
+        0.512706
+      ],
+      "reading_order": 12,
+      "warnings": []
+    },
+    {
+      "region_id": "r013",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "title",
+      "mapped_label": "headline",
+      "confidence": 0.8171856999397278,
+      "bbox_xyxy_pixels": [
+        142,
+        2236,
+        442,
+        2318
+      ],
+      "bbox_xyxy_normalized": [
+        0.051636,
+        0.526118,
+        0.160727,
+        0.545412
+      ],
+      "reading_order": 13,
+      "warnings": []
+    },
+    {
+      "region_id": "r014",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.8075021505355835,
+      "bbox_xyxy_pixels": [
+        1576,
+        2222,
+        2568,
+        2372
+      ],
+      "bbox_xyxy_normalized": [
+        0.573091,
+        0.522824,
+        0.933818,
+        0.558118
+      ],
+      "reading_order": 14,
+      "warnings": []
+    },
+    {
+      "region_id": "r015",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.5957002639770508,
+      "bbox_xyxy_pixels": [
+        1205,
+        2380,
+        1414,
+        2944
+      ],
+      "bbox_xyxy_normalized": [
+        0.438182,
+        0.56,
+        0.514182,
+        0.692706
+      ],
+      "reading_order": 15,
+      "warnings": []
+    },
+    {
+      "region_id": "r016",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.7152099609375,
+      "bbox_xyxy_pixels": [
+        1579,
+        2422,
+        1784,
+        2471
+      ],
+      "bbox_xyxy_normalized": [
+        0.574182,
+        0.569882,
+        0.648727,
+        0.581412
+      ],
+      "reading_order": 16,
+      "warnings": []
+    },
+    {
+      "region_id": "r017",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.6498522758483887,
+      "bbox_xyxy_pixels": [
+        1576,
+        2523,
+        2602,
+        2771
+      ],
+      "bbox_xyxy_normalized": [
+        0.573091,
+        0.593647,
+        0.946182,
+        0.652
+      ],
+      "reading_order": 17,
+      "warnings": []
+    },
+    {
+      "region_id": "r018",
+      "page_id": "issue_test_p008",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "figure",
+      "mapped_label": "image",
+      "confidence": 0.4296238124370575,
+      "bbox_xyxy_pixels": [
+        1566,
+        2781,
+        2619,
+        4118
+      ],
+      "bbox_xyxy_normalized": [
+        0.569455,
+        0.654353,
+        0.952364,
+        0.968941
+      ],
+      "reading_order": 18,
+      "warnings": []
+    }
+  ],
+  "crops": [
+    {
+      "crop_id": "c_r001",
+      "region_id": "r001",
+      "page_id": "issue_test_p008",
+      "mapped_label": "headline",
+      "original_bbox_xyxy_pixels": [
+        120,
+        179,
+        840,
+        267
+      ],
+      "padded_bbox_xyxy_pixels": [
+        110,
+        169,
+        850,
+        277
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        110,
+        169,
+        850,
+        277
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r001_headline_conf_0p83.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r002",
+      "region_id": "r002",
+      "page_id": "issue_test_p008",
+      "mapped_label": "unknown",
+      "original_bbox_xyxy_pixels": [
+        2336,
+        187,
+        2591,
+        262
+      ],
+      "padded_bbox_xyxy_pixels": [
+        2324,
+        175,
+        2603,
+        274
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        2324,
+        175,
+        2603,
+        274
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r002_unknown_conf_0p83.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r003",
+      "region_id": "r003",
+      "page_id": "issue_test_p008",
+      "mapped_label": "headline",
+      "original_bbox_xyxy_pixels": [
+        136,
+        335,
+        541,
+        386
+      ],
+      "padded_bbox_xyxy_pixels": [
+        126,
+        325,
+        551,
+        396
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        126,
+        325,
+        551,
+        396
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r003_headline_conf_0p81.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r004",
+      "region_id": "r004",
+      "page_id": "issue_test_p008",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        141,
+        431,
+        1255,
+        569
+      ],
+      "padded_bbox_xyxy_pixels": [
+        127,
+        417,
+        1269,
+        583
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        127,
+        417,
+        1269,
+        583
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r004_article_text_conf_0p85.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r005",
+      "region_id": "r005",
+      "page_id": "issue_test_p008",
+      "mapped_label": "headline",
+      "original_bbox_xyxy_pixels": [
+        1617,
+        471,
+        2223,
+        629
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1607,
+        461,
+        2233,
+        639
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1607,
+        461,
+        2233,
+        639
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r005_headline_conf_0p20.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r006",
+      "region_id": "r006",
+      "page_id": "issue_test_p008",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        139,
+        571,
+        1246,
+        844
+      ],
+      "padded_bbox_xyxy_pixels": [
+        125,
+        557,
+        1260,
+        858
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        125,
+        557,
+        1260,
+        858
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r006_article_text_conf_0p75.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r007",
+      "region_id": "r007",
+      "page_id": "issue_test_p008",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        138,
+        847,
+        1248,
+        1071
+      ],
+      "padded_bbox_xyxy_pixels": [
+        124,
+        833,
+        1262,
+        1085
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        124,
+        833,
+        1262,
+        1085
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r007_article_text_conf_0p82.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r008",
+      "region_id": "r008",
+      "page_id": "issue_test_p008",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        138,
+        1075,
+        1251,
+        1348
+      ],
+      "padded_bbox_xyxy_pixels": [
+        124,
+        1061,
+        1265,
+        1362
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        124,
+        1061,
+        1265,
+        1362
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r008_article_text_conf_0p80.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r009",
+      "region_id": "r009",
+      "page_id": "issue_test_p008",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        136,
+        1351,
+        1251,
+        1759
+      ],
+      "padded_bbox_xyxy_pixels": [
+        122,
+        1337,
+        1265,
+        1773
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        122,
+        1337,
+        1265,
+        1773
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r009_article_text_conf_0p38.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r010",
+      "region_id": "r010",
+      "page_id": "issue_test_p008",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        138,
+        1535,
+        1247,
+        1759
+      ],
+      "padded_bbox_xyxy_pixels": [
+        124,
+        1521,
+        1261,
+        1773
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        124,
+        1521,
+        1261,
+        1773
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r010_article_text_conf_0p20.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r011",
+      "region_id": "r011",
+      "page_id": "issue_test_p008",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        139,
+        1761,
+        1232,
+        2086
+      ],
+      "padded_bbox_xyxy_pixels": [
+        125,
+        1747,
+        1246,
+        2100
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        125,
+        1747,
+        1246,
+        2100
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r011_article_text_conf_0p49.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r012",
+      "region_id": "r012",
+      "page_id": "issue_test_p008",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        138,
+        2128,
+        675,
+        2179
+      ],
+      "padded_bbox_xyxy_pixels": [
+        124,
+        2114,
+        689,
+        2193
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        124,
+        2114,
+        689,
+        2193
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r012_article_text_conf_0p82.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r013",
+      "region_id": "r013",
+      "page_id": "issue_test_p008",
+      "mapped_label": "headline",
+      "original_bbox_xyxy_pixels": [
+        142,
+        2236,
+        442,
+        2318
+      ],
+      "padded_bbox_xyxy_pixels": [
+        132,
+        2226,
+        452,
+        2328
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        132,
+        2226,
+        452,
+        2328
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r013_headline_conf_0p82.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r014",
+      "region_id": "r014",
+      "page_id": "issue_test_p008",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1576,
+        2222,
+        2568,
+        2372
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1562,
+        2208,
+        2582,
+        2386
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1562,
+        2208,
+        2582,
+        2386
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r014_article_text_conf_0p81.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r015",
+      "region_id": "r015",
+      "page_id": "issue_test_p008",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1205,
+        2380,
+        1414,
+        2944
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1191,
+        2366,
+        1428,
+        2958
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1191,
+        2366,
+        1428,
+        2958
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r015_article_text_conf_0p60.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r016",
+      "region_id": "r016",
+      "page_id": "issue_test_p008",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1579,
+        2422,
+        1784,
+        2471
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1565,
+        2408,
+        1798,
+        2485
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1565,
+        2408,
+        1798,
+        2485
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r016_article_text_conf_0p72.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r017",
+      "region_id": "r017",
+      "page_id": "issue_test_p008",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1576,
+        2523,
+        2602,
+        2771
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1562,
+        2509,
+        2616,
+        2785
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1562,
+        2509,
+        2616,
+        2785
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r017_article_text_conf_0p65.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r018",
+      "region_id": "r018",
+      "page_id": "issue_test_p008",
+      "mapped_label": "image",
+      "original_bbox_xyxy_pixels": [
+        1566,
+        2781,
+        2619,
+        4118
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1548,
+        2763,
+        2637,
+        4136
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1548,
+        2763,
+        2637,
+        4136
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_181207/crops/page_008/page_008_r018_image_conf_0p43.png",
+      "should_ocr": false,
+      "warnings": []
+    }
+  ],
+  "ocr_results": [
+    {
+      "crop_id": "c_r001",
+      "region_id": "r001",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "GRADUATION ISSUE\n",
+      "clean_text": "GRADUATION ISSUE",
+      "mean_confidence": 96.0,
+      "word_boxes": [
+        {
+          "text": "GRADUATION",
+          "conf": 96.0,
+          "left": 20,
+          "top": 26,
+          "width": 484,
+          "height": 57
+        },
+        {
+          "text": "ISSUE",
+          "conf": 96.0,
+          "left": 522,
+          "top": 26,
+          "width": 201,
+          "height": 57
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r002",
+      "region_id": "r002",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "PAGES\n",
+      "clean_text": "PAGES",
+      "mean_confidence": 96.0,
+      "word_boxes": [
+        {
+          "text": "PAGES",
+          "conf": 96.0,
+          "left": 19,
+          "top": 20,
+          "width": 240,
+          "height": 57
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r003",
+      "region_id": "r003",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "| Letter From the Editor:\n",
+      "clean_text": "| Letter From the Editor:",
+      "mean_confidence": 95.0,
+      "word_boxes": [
+        {
+          "text": "|",
+          "conf": 91.0,
+          "left": 2,
+          "top": 4,
+          "width": 4,
+          "height": 67
+        },
+        {
+          "text": "Letter",
+          "conf": 96.0,
+          "left": 22,
+          "top": 19,
+          "width": 103,
+          "height": 32
+        },
+        {
+          "text": "From",
+          "conf": 96.0,
+          "left": 135,
+          "top": 18,
+          "width": 91,
+          "height": 32
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 236,
+          "top": 18,
+          "width": 52,
+          "height": 33
+        },
+        {
+          "text": "Editor:",
+          "conf": 96.0,
+          "left": 298,
+          "top": 18,
+          "width": 116,
+          "height": 33
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r004",
+      "region_id": "r004",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "To the readers, writers, and overall community of Springs, this is my final\nLetter from the Editor. Whether anyone reads this part or not, | thought it was\nimportant to leave all of you with a sort of goodbye.\n",
+      "clean_text": "To the readers, writers, and overall community of Springs, this is my final\nLetter from the Editor. Whether anyone reads this part or not, | thought it was\nimportant to leave all of you with a sort of goodbye.",
+      "mean_confidence": 94.74,
+      "word_boxes": [
+        {
+          "text": "To",
+          "conf": 96.0,
+          "left": 20,
+          "top": 23,
+          "width": 38,
+          "height": 27
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 67,
+          "top": 23,
+          "width": 44,
+          "height": 27
+        },
+        {
+          "text": "readers,",
+          "conf": 96.0,
+          "left": 120,
+          "top": 23,
+          "width": 113,
+          "height": 32
+        },
+        {
+          "text": "writers,",
+          "conf": 96.0,
+          "left": 241,
+          "top": 24,
+          "width": 109,
+          "height": 30
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 360,
+          "top": 23,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "overall",
+          "conf": 96.0,
+          "left": 419,
+          "top": 23,
+          "width": 93,
+          "height": 27
+        },
+        {
+          "text": "community",
+          "conf": 96.0,
+          "left": 521,
+          "top": 24,
+          "width": 160,
+          "height": 36
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 689,
+          "top": 23,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "Springs,",
+          "conf": 94.0,
+          "left": 725,
+          "top": 23,
+          "width": 117,
+          "height": 37
+        },
+        {
+          "text": "this",
+          "conf": 94.0,
+          "left": 852,
+          "top": 23,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "is",
+          "conf": 96.0,
+          "left": 912,
+          "top": 24,
+          "width": 21,
+          "height": 26
+        },
+        {
+          "text": "my",
+          "conf": 97.0,
+          "left": 942,
+          "top": 33,
+          "width": 42,
+          "height": 27
+        },
+        {
+          "text": "final",
+          "conf": 96.0,
+          "left": 992,
+          "top": 23,
+          "width": 60,
+          "height": 27
+        },
+        {
+          "text": "Letter",
+          "conf": 96.0,
+          "left": 20,
+          "top": 68,
+          "width": 88,
+          "height": 27
+        },
+        {
+          "text": "from",
+          "conf": 96.0,
+          "left": 116,
+          "top": 68,
+          "width": 67,
+          "height": 27
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 191,
+          "top": 68,
+          "width": 44,
+          "height": 27
+        },
+        {
+          "text": "Editor.",
+          "conf": 96.0,
+          "left": 244,
+          "top": 68,
+          "width": 98,
+          "height": 27
+        },
+        {
+          "text": "Whether",
+          "conf": 96.0,
+          "left": 351,
+          "top": 68,
+          "width": 129,
+          "height": 27
+        },
+        {
+          "text": "anyone",
+          "conf": 96.0,
+          "left": 488,
+          "top": 78,
+          "width": 100,
+          "height": 27
+        },
+        {
+          "text": "reads",
+          "conf": 96.0,
+          "left": 597,
+          "top": 68,
+          "width": 75,
+          "height": 27
+        },
+        {
+          "text": "this",
+          "conf": 96.0,
+          "left": 681,
+          "top": 68,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "part",
+          "conf": 96.0,
+          "left": 740,
+          "top": 75,
+          "width": 58,
+          "height": 30
+        },
+        {
+          "text": "or",
+          "conf": 94.0,
+          "left": 806,
+          "top": 78,
+          "width": 30,
+          "height": 17
+        },
+        {
+          "text": "not,",
+          "conf": 94.0,
+          "left": 844,
+          "top": 75,
+          "width": 55,
+          "height": 24
+        },
+        {
+          "text": "|",
+          "conf": 83.0,
+          "left": 909,
+          "top": 68,
+          "width": 9,
+          "height": 27
+        },
+        {
+          "text": "thought",
+          "conf": 96.0,
+          "left": 927,
+          "top": 68,
+          "width": 113,
+          "height": 37
+        },
+        {
+          "text": "it",
+          "conf": 95.0,
+          "left": 1048,
+          "top": 69,
+          "width": 20,
+          "height": 26
+        },
+        {
+          "text": "was",
+          "conf": 96.0,
+          "left": 1074,
+          "top": 78,
+          "width": 51,
+          "height": 17
+        },
+        {
+          "text": "important",
+          "conf": 96.0,
+          "left": 20,
+          "top": 115,
+          "width": 141,
+          "height": 36
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 169,
+          "top": 121,
+          "width": 27,
+          "height": 20
+        },
+        {
+          "text": "leave",
+          "conf": 96.0,
+          "left": 205,
+          "top": 114,
+          "width": 70,
+          "height": 27
+        },
+        {
+          "text": "all",
+          "conf": 94.0,
+          "left": 284,
+          "top": 114,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 85.0,
+          "left": 324,
+          "top": 114,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "you",
+          "conf": 85.0,
+          "left": 358,
+          "top": 124,
+          "width": 53,
+          "height": 27
+        },
+        {
+          "text": "with",
+          "conf": 96.0,
+          "left": 417,
+          "top": 114,
+          "width": 62,
+          "height": 27
+        },
+        {
+          "text": "a",
+          "conf": 94.0,
+          "left": 488,
+          "top": 124,
+          "width": 15,
+          "height": 17
+        },
+        {
+          "text": "sort",
+          "conf": 94.0,
+          "left": 511,
+          "top": 121,
+          "width": 54,
+          "height": 20
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 573,
+          "top": 114,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "goodbye.",
+          "conf": 96.0,
+          "left": 607,
+          "top": 114,
+          "width": 130,
+          "height": 37
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r005",
+      "region_id": "r005",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Meet the Staff For this Issue!\nEditor-in-Chief:\nSarah Khamis\n",
+      "clean_text": "Meet the Staff For this Issue!\nEditor-in-Chief:\nSarah Khamis",
+      "mean_confidence": 95.89,
+      "word_boxes": [
+        {
+          "text": "Meet",
+          "conf": 96.0,
+          "left": 21,
+          "top": 22,
+          "width": 105,
+          "height": 35
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 140,
+          "top": 19,
+          "width": 63,
+          "height": 38
+        },
+        {
+          "text": "Staff",
+          "conf": 96.0,
+          "left": 218,
+          "top": 19,
+          "width": 96,
+          "height": 38
+        },
+        {
+          "text": "For",
+          "conf": 96.0,
+          "left": 323,
+          "top": 22,
+          "width": 69,
+          "height": 35
+        },
+        {
+          "text": "this",
+          "conf": 96.0,
+          "left": 405,
+          "top": 19,
+          "width": 75,
+          "height": 38
+        },
+        {
+          "text": "Issue!",
+          "conf": 96.0,
+          "left": 495,
+          "top": 21,
+          "width": 112,
+          "height": 36
+        },
+        {
+          "text": "Editor-in-Chief:",
+          "conf": 95.0,
+          "left": 182,
+          "top": 76,
+          "width": 267,
+          "height": 31
+        },
+        {
+          "text": "Sarah",
+          "conf": 96.0,
+          "left": 202,
+          "top": 127,
+          "width": 91,
+          "height": 30
+        },
+        {
+          "text": "Khamis",
+          "conf": 96.0,
+          "left": 305,
+          "top": 127,
+          "width": 126,
+          "height": 29
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r006",
+      "region_id": "r006",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "1am not particularly good at goodbyes, but really I don’t know anyone who is.\nSometimes goodbyes are sudden or unexpected, leaving you startled or un-\nbalanced. Other times, like graduation goodbyes or last summer hugs before\nheading offto college goodbyes are always expected, but nevertheless can be\njust as equally sad. To say goodbye to something, means an ending. But at the\nsame time, it also means the start of something new.\n\n",
+      "clean_text": "1am not particularly good at goodbyes, but really I don’t know anyone who is.\nSometimes goodbyes are sudden or unexpected, leaving you startled or un-\nbalanced. Other times, like graduation goodbyes or last summer hugs before\nheading offto college goodbyes are always expected, but nevertheless can be\njust as equally sad. To say goodbye to something, means an ending. But at the\nsame time, it also means the start of something new.",
+      "mean_confidence": 94.24,
+      "word_boxes": [
+        {
+          "text": "1am",
+          "conf": 46.0,
+          "left": 22,
+          "top": 20,
+          "width": 59,
+          "height": 27
+        },
+        {
+          "text": "not",
+          "conf": 96.0,
+          "left": 90,
+          "top": 27,
+          "width": 47,
+          "height": 20
+        },
+        {
+          "text": "particularly",
+          "conf": 96.0,
+          "left": 144,
+          "top": 20,
+          "width": 163,
+          "height": 37
+        },
+        {
+          "text": "good",
+          "conf": 96.0,
+          "left": 314,
+          "top": 20,
+          "width": 72,
+          "height": 37
+        },
+        {
+          "text": "at",
+          "conf": 96.0,
+          "left": 395,
+          "top": 27,
+          "width": 25,
+          "height": 20
+        },
+        {
+          "text": "goodbyes,",
+          "conf": 96.0,
+          "left": 427,
+          "top": 20,
+          "width": 145,
+          "height": 37
+        },
+        {
+          "text": "but",
+          "conf": 94.0,
+          "left": 581,
+          "top": 20,
+          "width": 48,
+          "height": 27
+        },
+        {
+          "text": "really",
+          "conf": 94.0,
+          "left": 636,
+          "top": 20,
+          "width": 78,
+          "height": 37
+        },
+        {
+          "text": "I",
+          "conf": 70.0,
+          "left": 722,
+          "top": 20,
+          "width": 9,
+          "height": 27
+        },
+        {
+          "text": "don’t",
+          "conf": 95.0,
+          "left": 741,
+          "top": 20,
+          "width": 75,
+          "height": 27
+        },
+        {
+          "text": "know",
+          "conf": 96.0,
+          "left": 823,
+          "top": 20,
+          "width": 78,
+          "height": 27
+        },
+        {
+          "text": "anyone",
+          "conf": 96.0,
+          "left": 909,
+          "top": 30,
+          "width": 100,
+          "height": 27
+        },
+        {
+          "text": "who",
+          "conf": 96.0,
+          "left": 1016,
+          "top": 20,
+          "width": 60,
+          "height": 27
+        },
+        {
+          "text": "is.",
+          "conf": 96.0,
+          "left": 1085,
+          "top": 21,
+          "width": 29,
+          "height": 26
+        },
+        {
+          "text": "Sometimes",
+          "conf": 96.0,
+          "left": 23,
+          "top": 66,
+          "width": 155,
+          "height": 27
+        },
+        {
+          "text": "goodbyes",
+          "conf": 96.0,
+          "left": 186,
+          "top": 66,
+          "width": 136,
+          "height": 37
+        },
+        {
+          "text": "are",
+          "conf": 97.0,
+          "left": 331,
+          "top": 76,
+          "width": 42,
+          "height": 17
+        },
+        {
+          "text": "sudden",
+          "conf": 96.0,
+          "left": 383,
+          "top": 66,
+          "width": 102,
+          "height": 27
+        },
+        {
+          "text": "or",
+          "conf": 96.0,
+          "left": 494,
+          "top": 76,
+          "width": 30,
+          "height": 17
+        },
+        {
+          "text": "unexpected,",
+          "conf": 96.0,
+          "left": 532,
+          "top": 66,
+          "width": 173,
+          "height": 37
+        },
+        {
+          "text": "leaving",
+          "conf": 96.0,
+          "left": 715,
+          "top": 66,
+          "width": 101,
+          "height": 37
+        },
+        {
+          "text": "you",
+          "conf": 96.0,
+          "left": 822,
+          "top": 76,
+          "width": 53,
+          "height": 27
+        },
+        {
+          "text": "startled",
+          "conf": 88.0,
+          "left": 884,
+          "top": 66,
+          "width": 105,
+          "height": 27
+        },
+        {
+          "text": "or",
+          "conf": 91.0,
+          "left": 997,
+          "top": 76,
+          "width": 30,
+          "height": 17
+        },
+        {
+          "text": "un-",
+          "conf": 91.0,
+          "left": 1035,
+          "top": 76,
+          "width": 48,
+          "height": 17
+        },
+        {
+          "text": "balanced.",
+          "conf": 96.0,
+          "left": 21,
+          "top": 112,
+          "width": 133,
+          "height": 27
+        },
+        {
+          "text": "Other",
+          "conf": 96.0,
+          "left": 166,
+          "top": 112,
+          "width": 84,
+          "height": 27
+        },
+        {
+          "text": "times,",
+          "conf": 96.0,
+          "left": 258,
+          "top": 113,
+          "width": 85,
+          "height": 31
+        },
+        {
+          "text": "like",
+          "conf": 96.0,
+          "left": 353,
+          "top": 112,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "graduation",
+          "conf": 96.0,
+          "left": 412,
+          "top": 112,
+          "width": 155,
+          "height": 37
+        },
+        {
+          "text": "goodbyes",
+          "conf": 96.0,
+          "left": 574,
+          "top": 112,
+          "width": 136,
+          "height": 37
+        },
+        {
+          "text": "or",
+          "conf": 96.0,
+          "left": 719,
+          "top": 122,
+          "width": 30,
+          "height": 17
+        },
+        {
+          "text": "last",
+          "conf": 96.0,
+          "left": 757,
+          "top": 112,
+          "width": 49,
+          "height": 27
+        },
+        {
+          "text": "summer",
+          "conf": 96.0,
+          "left": 814,
+          "top": 122,
+          "width": 114,
+          "height": 17
+        },
+        {
+          "text": "hugs",
+          "conf": 96.0,
+          "left": 935,
+          "top": 112,
+          "width": 68,
+          "height": 37
+        },
+        {
+          "text": "before",
+          "conf": 96.0,
+          "left": 1011,
+          "top": 112,
+          "width": 91,
+          "height": 27
+        },
+        {
+          "text": "heading",
+          "conf": 93.0,
+          "left": 21,
+          "top": 158,
+          "width": 115,
+          "height": 37
+        },
+        {
+          "text": "offto",
+          "conf": 80.0,
+          "left": 143,
+          "top": 158,
+          "width": 73,
+          "height": 27
+        },
+        {
+          "text": "college",
+          "conf": 96.0,
+          "left": 225,
+          "top": 158,
+          "width": 100,
+          "height": 37
+        },
+        {
+          "text": "goodbyes",
+          "conf": 96.0,
+          "left": 333,
+          "top": 158,
+          "width": 136,
+          "height": 37
+        },
+        {
+          "text": "are",
+          "conf": 96.0,
+          "left": 479,
+          "top": 168,
+          "width": 42,
+          "height": 17
+        },
+        {
+          "text": "always",
+          "conf": 96.0,
+          "left": 530,
+          "top": 158,
+          "width": 89,
+          "height": 37
+        },
+        {
+          "text": "expected,",
+          "conf": 96.0,
+          "left": 629,
+          "top": 158,
+          "width": 135,
+          "height": 37
+        },
+        {
+          "text": "but",
+          "conf": 96.0,
+          "left": 773,
+          "top": 158,
+          "width": 48,
+          "height": 27
+        },
+        {
+          "text": "nevertheless",
+          "conf": 96.0,
+          "left": 829,
+          "top": 158,
+          "width": 176,
+          "height": 27
+        },
+        {
+          "text": "can",
+          "conf": 96.0,
+          "left": 1014,
+          "top": 168,
+          "width": 48,
+          "height": 17
+        },
+        {
+          "text": "be",
+          "conf": 97.0,
+          "left": 1070,
+          "top": 158,
+          "width": 33,
+          "height": 27
+        },
+        {
+          "text": "just",
+          "conf": 92.0,
+          "left": 20,
+          "top": 204,
+          "width": 54,
+          "height": 36
+        },
+        {
+          "text": "as",
+          "conf": 92.0,
+          "left": 82,
+          "top": 213,
+          "width": 26,
+          "height": 17
+        },
+        {
+          "text": "equally",
+          "conf": 95.0,
+          "left": 118,
+          "top": 203,
+          "width": 100,
+          "height": 37
+        },
+        {
+          "text": "sad.",
+          "conf": 96.0,
+          "left": 227,
+          "top": 203,
+          "width": 52,
+          "height": 27
+        },
+        {
+          "text": "To",
+          "conf": 96.0,
+          "left": 290,
+          "top": 203,
+          "width": 39,
+          "height": 27
+        },
+        {
+          "text": "say",
+          "conf": 96.0,
+          "left": 339,
+          "top": 213,
+          "width": 43,
+          "height": 27
+        },
+        {
+          "text": "goodbye",
+          "conf": 96.0,
+          "left": 388,
+          "top": 203,
+          "width": 122,
+          "height": 37
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 519,
+          "top": 210,
+          "width": 27,
+          "height": 20
+        },
+        {
+          "text": "something,",
+          "conf": 96.0,
+          "left": 556,
+          "top": 203,
+          "width": 157,
+          "height": 37
+        },
+        {
+          "text": "means",
+          "conf": 96.0,
+          "left": 723,
+          "top": 213,
+          "width": 89,
+          "height": 17
+        },
+        {
+          "text": "an",
+          "conf": 96.0,
+          "left": 821,
+          "top": 213,
+          "width": 32,
+          "height": 17
+        },
+        {
+          "text": "ending.",
+          "conf": 96.0,
+          "left": 862,
+          "top": 203,
+          "width": 105,
+          "height": 37
+        },
+        {
+          "text": "But",
+          "conf": 95.0,
+          "left": 979,
+          "top": 203,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "at",
+          "conf": 95.0,
+          "left": 1037,
+          "top": 210,
+          "width": 25,
+          "height": 20
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 1070,
+          "top": 203,
+          "width": 43,
+          "height": 27
+        },
+        {
+          "text": "same",
+          "conf": 96.0,
+          "left": 23,
+          "top": 259,
+          "width": 69,
+          "height": 17
+        },
+        {
+          "text": "time,",
+          "conf": 96.0,
+          "left": 101,
+          "top": 250,
+          "width": 71,
+          "height": 31
+        },
+        {
+          "text": "it",
+          "conf": 96.0,
+          "left": 182,
+          "top": 250,
+          "width": 20,
+          "height": 26
+        },
+        {
+          "text": "also",
+          "conf": 96.0,
+          "left": 210,
+          "top": 249,
+          "width": 54,
+          "height": 27
+        },
+        {
+          "text": "means",
+          "conf": 96.0,
+          "left": 273,
+          "top": 259,
+          "width": 89,
+          "height": 17
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 371,
+          "top": 249,
+          "width": 43,
+          "height": 27
+        },
+        {
+          "text": "start",
+          "conf": 96.0,
+          "left": 424,
+          "top": 256,
+          "width": 62,
+          "height": 20
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 494,
+          "top": 249,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "something",
+          "conf": 96.0,
+          "left": 530,
+          "top": 249,
+          "width": 150,
+          "height": 37
+        },
+        {
+          "text": "new.",
+          "conf": 96.0,
+          "left": 688,
+          "top": 259,
+          "width": 63,
+          "height": 17
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r007",
+      "region_id": "r007",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "While yes, I am saying goodbye to this wonderful campus full of life both in\nits environment and its community who never cease to amaze me every day, I\nalong with all the other Seniors are welcoming in a new era in our lives. And I\nknow with a foundation such as Springs, we will all make it far in life no matter\nwhat each of us do.\n",
+      "clean_text": "While yes, I am saying goodbye to this wonderful campus full of life both in\nits environment and its community who never cease to amaze me every day, I\nalong with all the other Seniors are welcoming in a new era in our lives. And I\nknow with a foundation such as Springs, we will all make it far in life no matter\nwhat each of us do.",
+      "mean_confidence": 93.34,
+      "word_boxes": [
+        {
+          "text": "While",
+          "conf": 96.0,
+          "left": 21,
+          "top": 19,
+          "width": 88,
+          "height": 27
+        },
+        {
+          "text": "yes,",
+          "conf": 96.0,
+          "left": 116,
+          "top": 29,
+          "width": 55,
+          "height": 27
+        },
+        {
+          "text": "I",
+          "conf": 48.0,
+          "left": 181,
+          "top": 19,
+          "width": 9,
+          "height": 27
+        },
+        {
+          "text": "am",
+          "conf": 84.0,
+          "left": 200,
+          "top": 29,
+          "width": 40,
+          "height": 17
+        },
+        {
+          "text": "saying",
+          "conf": 96.0,
+          "left": 250,
+          "top": 20,
+          "width": 89,
+          "height": 36
+        },
+        {
+          "text": "goodbye",
+          "conf": 96.0,
+          "left": 345,
+          "top": 19,
+          "width": 122,
+          "height": 37
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 476,
+          "top": 26,
+          "width": 27,
+          "height": 20
+        },
+        {
+          "text": "this",
+          "conf": 96.0,
+          "left": 512,
+          "top": 19,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "wonderful",
+          "conf": 96.0,
+          "left": 570,
+          "top": 19,
+          "width": 145,
+          "height": 27
+        },
+        {
+          "text": "campus",
+          "conf": 96.0,
+          "left": 725,
+          "top": 29,
+          "width": 106,
+          "height": 27
+        },
+        {
+          "text": "full",
+          "conf": 96.0,
+          "left": 841,
+          "top": 19,
+          "width": 44,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 894,
+          "top": 19,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "life",
+          "conf": 95.0,
+          "left": 929,
+          "top": 19,
+          "width": 44,
+          "height": 27
+        },
+        {
+          "text": "both",
+          "conf": 92.0,
+          "left": 981,
+          "top": 19,
+          "width": 65,
+          "height": 27
+        },
+        {
+          "text": "in",
+          "conf": 92.0,
+          "left": 1055,
+          "top": 20,
+          "width": 27,
+          "height": 26
+        },
+        {
+          "text": "its",
+          "conf": 94.0,
+          "left": 23,
+          "top": 66,
+          "width": 32,
+          "height": 26
+        },
+        {
+          "text": "environment",
+          "conf": 94.0,
+          "left": 64,
+          "top": 66,
+          "width": 182,
+          "height": 26
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 254,
+          "top": 65,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "its",
+          "conf": 96.0,
+          "left": 313,
+          "top": 66,
+          "width": 32,
+          "height": 26
+        },
+        {
+          "text": "community",
+          "conf": 95.0,
+          "left": 354,
+          "top": 66,
+          "width": 160,
+          "height": 36
+        },
+        {
+          "text": "who",
+          "conf": 96.0,
+          "left": 520,
+          "top": 65,
+          "width": 59,
+          "height": 27
+        },
+        {
+          "text": "never",
+          "conf": 96.0,
+          "left": 589,
+          "top": 75,
+          "width": 77,
+          "height": 17
+        },
+        {
+          "text": "cease",
+          "conf": 96.0,
+          "left": 675,
+          "top": 75,
+          "width": 75,
+          "height": 17
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 759,
+          "top": 72,
+          "width": 27,
+          "height": 20
+        },
+        {
+          "text": "amaze",
+          "conf": 96.0,
+          "left": 796,
+          "top": 75,
+          "width": 86,
+          "height": 17
+        },
+        {
+          "text": "me",
+          "conf": 96.0,
+          "left": 891,
+          "top": 75,
+          "width": 41,
+          "height": 17
+        },
+        {
+          "text": "every",
+          "conf": 96.0,
+          "left": 942,
+          "top": 75,
+          "width": 75,
+          "height": 27
+        },
+        {
+          "text": "day,",
+          "conf": 96.0,
+          "left": 1025,
+          "top": 65,
+          "width": 55,
+          "height": 37
+        },
+        {
+          "text": "I",
+          "conf": 81.0,
+          "left": 1090,
+          "top": 65,
+          "width": 10,
+          "height": 27
+        },
+        {
+          "text": "along",
+          "conf": 96.0,
+          "left": 23,
+          "top": 111,
+          "width": 79,
+          "height": 37
+        },
+        {
+          "text": "with",
+          "conf": 96.0,
+          "left": 107,
+          "top": 111,
+          "width": 62,
+          "height": 27
+        },
+        {
+          "text": "all",
+          "conf": 96.0,
+          "left": 178,
+          "top": 111,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 218,
+          "top": 111,
+          "width": 43,
+          "height": 27
+        },
+        {
+          "text": "other",
+          "conf": 96.0,
+          "left": 271,
+          "top": 111,
+          "width": 75,
+          "height": 27
+        },
+        {
+          "text": "Seniors",
+          "conf": 96.0,
+          "left": 355,
+          "top": 111,
+          "width": 106,
+          "height": 27
+        },
+        {
+          "text": "are",
+          "conf": 96.0,
+          "left": 470,
+          "top": 121,
+          "width": 42,
+          "height": 17
+        },
+        {
+          "text": "welcoming",
+          "conf": 96.0,
+          "left": 520,
+          "top": 111,
+          "width": 157,
+          "height": 37
+        },
+        {
+          "text": "in",
+          "conf": 96.0,
+          "left": 684,
+          "top": 112,
+          "width": 27,
+          "height": 26
+        },
+        {
+          "text": "a",
+          "conf": 90.0,
+          "left": 720,
+          "top": 121,
+          "width": 15,
+          "height": 17
+        },
+        {
+          "text": "new",
+          "conf": 90.0,
+          "left": 742,
+          "top": 121,
+          "width": 57,
+          "height": 17
+        },
+        {
+          "text": "era",
+          "conf": 96.0,
+          "left": 807,
+          "top": 121,
+          "width": 44,
+          "height": 17
+        },
+        {
+          "text": "in",
+          "conf": 96.0,
+          "left": 859,
+          "top": 112,
+          "width": 26,
+          "height": 26
+        },
+        {
+          "text": "our",
+          "conf": 89.0,
+          "left": 894,
+          "top": 121,
+          "width": 48,
+          "height": 17
+        },
+        {
+          "text": "lives.",
+          "conf": 96.0,
+          "left": 950,
+          "top": 111,
+          "width": 70,
+          "height": 27
+        },
+        {
+          "text": "And",
+          "conf": 66.0,
+          "left": 1029,
+          "top": 111,
+          "width": 61,
+          "height": 27
+        },
+        {
+          "text": "I",
+          "conf": 66.0,
+          "left": 1098,
+          "top": 111,
+          "width": 10,
+          "height": 27
+        },
+        {
+          "text": "know",
+          "conf": 96.0,
+          "left": 23,
+          "top": 157,
+          "width": 78,
+          "height": 27
+        },
+        {
+          "text": "with",
+          "conf": 95.0,
+          "left": 106,
+          "top": 157,
+          "width": 62,
+          "height": 27
+        },
+        {
+          "text": "a",
+          "conf": 94.0,
+          "left": 177,
+          "top": 167,
+          "width": 15,
+          "height": 17
+        },
+        {
+          "text": "foundation",
+          "conf": 94.0,
+          "left": 199,
+          "top": 157,
+          "width": 155,
+          "height": 27
+        },
+        {
+          "text": "such",
+          "conf": 96.0,
+          "left": 363,
+          "top": 157,
+          "width": 64,
+          "height": 27
+        },
+        {
+          "text": "as",
+          "conf": 96.0,
+          "left": 436,
+          "top": 167,
+          "width": 27,
+          "height": 17
+        },
+        {
+          "text": "Springs,",
+          "conf": 96.0,
+          "left": 473,
+          "top": 157,
+          "width": 117,
+          "height": 37
+        },
+        {
+          "text": "we",
+          "conf": 97.0,
+          "left": 598,
+          "top": 167,
+          "width": 39,
+          "height": 17
+        },
+        {
+          "text": "will",
+          "conf": 93.0,
+          "left": 644,
+          "top": 157,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "all",
+          "conf": 93.0,
+          "left": 704,
+          "top": 157,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "make",
+          "conf": 95.0,
+          "left": 744,
+          "top": 157,
+          "width": 74,
+          "height": 27
+        },
+        {
+          "text": "it",
+          "conf": 95.0,
+          "left": 827,
+          "top": 158,
+          "width": 20,
+          "height": 26
+        },
+        {
+          "text": "far",
+          "conf": 96.0,
+          "left": 855,
+          "top": 157,
+          "width": 37,
+          "height": 27
+        },
+        {
+          "text": "in",
+          "conf": 96.0,
+          "left": 900,
+          "top": 158,
+          "width": 27,
+          "height": 26
+        },
+        {
+          "text": "life",
+          "conf": 96.0,
+          "left": 935,
+          "top": 157,
+          "width": 43,
+          "height": 27
+        },
+        {
+          "text": "no",
+          "conf": 96.0,
+          "left": 988,
+          "top": 167,
+          "width": 34,
+          "height": 17
+        },
+        {
+          "text": "matter",
+          "conf": 96.0,
+          "left": 1032,
+          "top": 164,
+          "width": 91,
+          "height": 20
+        },
+        {
+          "text": "what",
+          "conf": 96.0,
+          "left": 21,
+          "top": 202,
+          "width": 68,
+          "height": 27
+        },
+        {
+          "text": "each",
+          "conf": 96.0,
+          "left": 97,
+          "top": 202,
+          "width": 64,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 170,
+          "top": 202,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "us",
+          "conf": 96.0,
+          "left": 205,
+          "top": 212,
+          "width": 31,
+          "height": 17
+        },
+        {
+          "text": "do.",
+          "conf": 96.0,
+          "left": 245,
+          "top": 202,
+          "width": 42,
+          "height": 27
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r008",
+      "region_id": "r008",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "And yes, I know this is a very corny and predictable way to write my final good-\nbye as Editor-In-Chief, but after this printed issue goes out and you either\nmake it to the end of the newspaper or give up at the first article’s paragraph,\n\nT along with all the other officers and writers of The Woodward Post will only\nbecome a memory tied to the archives or hopefully forever in the digital space.\nWhatever it will end up being, it is still a goodbye nevertheless.\n",
+      "clean_text": "And yes, I know this is a very corny and predictable way to write my final good-\nbye as Editor-In-Chief, but after this printed issue goes out and you either\nmake it to the end of the newspaper or give up at the first article’s paragraph,\nT along with all the other officers and writers of The Woodward Post will only\nbecome a memory tied to the archives or hopefully forever in the digital space.\nWhatever it will end up being, it is still a goodbye nevertheless.",
+      "mean_confidence": 93.49,
+      "word_boxes": [
+        {
+          "text": "And",
+          "conf": 95.0,
+          "left": 21,
+          "top": 20,
+          "width": 60,
+          "height": 27
+        },
+        {
+          "text": "yes,",
+          "conf": 95.0,
+          "left": 88,
+          "top": 30,
+          "width": 55,
+          "height": 27
+        },
+        {
+          "text": "I",
+          "conf": 90.0,
+          "left": 153,
+          "top": 20,
+          "width": 9,
+          "height": 27
+        },
+        {
+          "text": "know",
+          "conf": 95.0,
+          "left": 171,
+          "top": 20,
+          "width": 78,
+          "height": 27
+        },
+        {
+          "text": "this",
+          "conf": 96.0,
+          "left": 256,
+          "top": 20,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "is",
+          "conf": 96.0,
+          "left": 316,
+          "top": 21,
+          "width": 21,
+          "height": 26
+        },
+        {
+          "text": "a",
+          "conf": 92.0,
+          "left": 350,
+          "top": 30,
+          "width": 12,
+          "height": 17
+        },
+        {
+          "text": "very",
+          "conf": 92.0,
+          "left": 367,
+          "top": 30,
+          "width": 60,
+          "height": 27
+        },
+        {
+          "text": "corny",
+          "conf": 96.0,
+          "left": 435,
+          "top": 30,
+          "width": 80,
+          "height": 27
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 523,
+          "top": 20,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "predictable",
+          "conf": 96.0,
+          "left": 581,
+          "top": 20,
+          "width": 160,
+          "height": 37
+        },
+        {
+          "text": "way",
+          "conf": 96.0,
+          "left": 749,
+          "top": 30,
+          "width": 54,
+          "height": 27
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 811,
+          "top": 27,
+          "width": 27,
+          "height": 20
+        },
+        {
+          "text": "write",
+          "conf": 96.0,
+          "left": 846,
+          "top": 21,
+          "width": 72,
+          "height": 26
+        },
+        {
+          "text": "my",
+          "conf": 96.0,
+          "left": 927,
+          "top": 30,
+          "width": 42,
+          "height": 27
+        },
+        {
+          "text": "final",
+          "conf": 92.0,
+          "left": 977,
+          "top": 20,
+          "width": 60,
+          "height": 27
+        },
+        {
+          "text": "good-",
+          "conf": 92.0,
+          "left": 1044,
+          "top": 20,
+          "width": 84,
+          "height": 37
+        },
+        {
+          "text": "bye",
+          "conf": 94.0,
+          "left": 22,
+          "top": 66,
+          "width": 49,
+          "height": 37
+        },
+        {
+          "text": "as",
+          "conf": 94.0,
+          "left": 80,
+          "top": 76,
+          "width": 27,
+          "height": 17
+        },
+        {
+          "text": "Editor-In-Chief,",
+          "conf": 96.0,
+          "left": 116,
+          "top": 66,
+          "width": 233,
+          "height": 31
+        },
+        {
+          "text": "but",
+          "conf": 97.0,
+          "left": 358,
+          "top": 66,
+          "width": 48,
+          "height": 27
+        },
+        {
+          "text": "after",
+          "conf": 96.0,
+          "left": 414,
+          "top": 66,
+          "width": 64,
+          "height": 27
+        },
+        {
+          "text": "this",
+          "conf": 96.0,
+          "left": 486,
+          "top": 66,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "printed",
+          "conf": 96.0,
+          "left": 545,
+          "top": 66,
+          "width": 104,
+          "height": 37
+        },
+        {
+          "text": "issue",
+          "conf": 96.0,
+          "left": 658,
+          "top": 67,
+          "width": 70,
+          "height": 26
+        },
+        {
+          "text": "goes",
+          "conf": 96.0,
+          "left": 736,
+          "top": 76,
+          "width": 66,
+          "height": 27
+        },
+        {
+          "text": "out",
+          "conf": 95.0,
+          "left": 811,
+          "top": 73,
+          "width": 47,
+          "height": 20
+        },
+        {
+          "text": "and",
+          "conf": 95.0,
+          "left": 866,
+          "top": 66,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "you",
+          "conf": 96.0,
+          "left": 923,
+          "top": 76,
+          "width": 54,
+          "height": 27
+        },
+        {
+          "text": "either",
+          "conf": 96.0,
+          "left": 985,
+          "top": 66,
+          "width": 83,
+          "height": 27
+        },
+        {
+          "text": "make",
+          "conf": 96.0,
+          "left": 23,
+          "top": 112,
+          "width": 74,
+          "height": 27
+        },
+        {
+          "text": "it",
+          "conf": 96.0,
+          "left": 107,
+          "top": 113,
+          "width": 19,
+          "height": 26
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 134,
+          "top": 119,
+          "width": 27,
+          "height": 20
+        },
+        {
+          "text": "the",
+          "conf": 97.0,
+          "left": 170,
+          "top": 112,
+          "width": 43,
+          "height": 27
+        },
+        {
+          "text": "end",
+          "conf": 96.0,
+          "left": 223,
+          "top": 112,
+          "width": 52,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 283,
+          "top": 112,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 318,
+          "top": 112,
+          "width": 44,
+          "height": 27
+        },
+        {
+          "text": "newspaper",
+          "conf": 96.0,
+          "left": 371,
+          "top": 122,
+          "width": 153,
+          "height": 27
+        },
+        {
+          "text": "or",
+          "conf": 97.0,
+          "left": 532,
+          "top": 122,
+          "width": 30,
+          "height": 17
+        },
+        {
+          "text": "give",
+          "conf": 96.0,
+          "left": 569,
+          "top": 113,
+          "width": 58,
+          "height": 36
+        },
+        {
+          "text": "up",
+          "conf": 96.0,
+          "left": 636,
+          "top": 122,
+          "width": 35,
+          "height": 27
+        },
+        {
+          "text": "at",
+          "conf": 96.0,
+          "left": 681,
+          "top": 119,
+          "width": 25,
+          "height": 20
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 713,
+          "top": 112,
+          "width": 44,
+          "height": 27
+        },
+        {
+          "text": "first",
+          "conf": 92.0,
+          "left": 766,
+          "top": 112,
+          "width": 56,
+          "height": 27
+        },
+        {
+          "text": "article’s",
+          "conf": 92.0,
+          "left": 830,
+          "top": 112,
+          "width": 111,
+          "height": 27
+        },
+        {
+          "text": "paragraph,",
+          "conf": 96.0,
+          "left": 950,
+          "top": 112,
+          "width": 152,
+          "height": 37
+        },
+        {
+          "text": "T",
+          "conf": 0.0,
+          "left": 23,
+          "top": 158,
+          "width": 10,
+          "height": 27
+        },
+        {
+          "text": "along",
+          "conf": 65.0,
+          "left": 42,
+          "top": 158,
+          "width": 79,
+          "height": 37
+        },
+        {
+          "text": "with",
+          "conf": 95.0,
+          "left": 126,
+          "top": 158,
+          "width": 62,
+          "height": 27
+        },
+        {
+          "text": "all",
+          "conf": 95.0,
+          "left": 197,
+          "top": 158,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 237,
+          "top": 158,
+          "width": 43,
+          "height": 27
+        },
+        {
+          "text": "other",
+          "conf": 96.0,
+          "left": 290,
+          "top": 158,
+          "width": 75,
+          "height": 27
+        },
+        {
+          "text": "officers",
+          "conf": 96.0,
+          "left": 374,
+          "top": 158,
+          "width": 104,
+          "height": 27
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 487,
+          "top": 158,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "writers",
+          "conf": 96.0,
+          "left": 544,
+          "top": 159,
+          "width": 99,
+          "height": 26
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 653,
+          "top": 158,
+          "width": 30,
+          "height": 27
+        },
+        {
+          "text": "The",
+          "conf": 96.0,
+          "left": 688,
+          "top": 158,
+          "width": 55,
+          "height": 27
+        },
+        {
+          "text": "Woodward",
+          "conf": 96.0,
+          "left": 750,
+          "top": 158,
+          "width": 159,
+          "height": 27
+        },
+        {
+          "text": "Post",
+          "conf": 96.0,
+          "left": 918,
+          "top": 158,
+          "width": 62,
+          "height": 27
+        },
+        {
+          "text": "will",
+          "conf": 96.0,
+          "left": 986,
+          "top": 158,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "only",
+          "conf": 96.0,
+          "left": 1045,
+          "top": 158,
+          "width": 61,
+          "height": 37
+        },
+        {
+          "text": "become",
+          "conf": 96.0,
+          "left": 22,
+          "top": 204,
+          "width": 111,
+          "height": 27
+        },
+        {
+          "text": "a",
+          "conf": 94.0,
+          "left": 142,
+          "top": 214,
+          "width": 15,
+          "height": 17
+        },
+        {
+          "text": "memory",
+          "conf": 94.0,
+          "left": 164,
+          "top": 214,
+          "width": 116,
+          "height": 27
+        },
+        {
+          "text": "tied",
+          "conf": 96.0,
+          "left": 288,
+          "top": 204,
+          "width": 54,
+          "height": 27
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 350,
+          "top": 211,
+          "width": 27,
+          "height": 20
+        },
+        {
+          "text": "the",
+          "conf": 97.0,
+          "left": 386,
+          "top": 204,
+          "width": 44,
+          "height": 27
+        },
+        {
+          "text": "archives",
+          "conf": 96.0,
+          "left": 439,
+          "top": 204,
+          "width": 114,
+          "height": 27
+        },
+        {
+          "text": "or",
+          "conf": 96.0,
+          "left": 563,
+          "top": 214,
+          "width": 30,
+          "height": 17
+        },
+        {
+          "text": "hopefully",
+          "conf": 96.0,
+          "left": 600,
+          "top": 204,
+          "width": 134,
+          "height": 37
+        },
+        {
+          "text": "forever",
+          "conf": 96.0,
+          "left": 742,
+          "top": 204,
+          "width": 100,
+          "height": 27
+        },
+        {
+          "text": "in",
+          "conf": 96.0,
+          "left": 851,
+          "top": 205,
+          "width": 26,
+          "height": 26
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 886,
+          "top": 204,
+          "width": 43,
+          "height": 27
+        },
+        {
+          "text": "digital",
+          "conf": 96.0,
+          "left": 939,
+          "top": 204,
+          "width": 88,
+          "height": 37
+        },
+        {
+          "text": "space.",
+          "conf": 96.0,
+          "left": 1037,
+          "top": 214,
+          "width": 84,
+          "height": 27
+        },
+        {
+          "text": "Whatever",
+          "conf": 96.0,
+          "left": 21,
+          "top": 249,
+          "width": 140,
+          "height": 27
+        },
+        {
+          "text": "it",
+          "conf": 95.0,
+          "left": 170,
+          "top": 250,
+          "width": 19,
+          "height": 26
+        },
+        {
+          "text": "will",
+          "conf": 95.0,
+          "left": 195,
+          "top": 249,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "end",
+          "conf": 96.0,
+          "left": 255,
+          "top": 249,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "up",
+          "conf": 96.0,
+          "left": 315,
+          "top": 259,
+          "width": 35,
+          "height": 27
+        },
+        {
+          "text": "being,",
+          "conf": 96.0,
+          "left": 359,
+          "top": 249,
+          "width": 89,
+          "height": 37
+        },
+        {
+          "text": "it",
+          "conf": 75.0,
+          "left": 458,
+          "top": 250,
+          "width": 19,
+          "height": 26
+        },
+        {
+          "text": "is",
+          "conf": 75.0,
+          "left": 485,
+          "top": 250,
+          "width": 21,
+          "height": 26
+        },
+        {
+          "text": "still",
+          "conf": 94.0,
+          "left": 516,
+          "top": 249,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "a",
+          "conf": 94.0,
+          "left": 583,
+          "top": 259,
+          "width": 7,
+          "height": 17
+        },
+        {
+          "text": "goodbye",
+          "conf": 95.0,
+          "left": 596,
+          "top": 249,
+          "width": 122,
+          "height": 37
+        },
+        {
+          "text": "nevertheless.",
+          "conf": 95.0,
+          "left": 727,
+          "top": 249,
+          "width": 183,
+          "height": 27
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r009",
+      "region_id": "r009",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "But this goodbye also involves a whole lot of thanks. Firstly, to Mr. Griffin who\nhas helped The Woodward Post be what it is today and whose dedication to\njournalism and the pursuit of knowledge is truly commendable. To Alex, who\nwas the Publisher for this year, and has been my friend for all of high school,\nyour persistence and dedication is one of the main reasons we were able to\nprint this year. To Syla, whose hard work and genuine passion | admire every\ntime I see Syla’s graphic design work. To Duncan, who consistently wrote and\nedited other articles for every issue, | know from your work ethic that you will\nmake an excellent Editor-In-Chief.\n",
+      "clean_text": "But this goodbye also involves a whole lot of thanks. Firstly, to Mr. Griffin who\nhas helped The Woodward Post be what it is today and whose dedication to\njournalism and the pursuit of knowledge is truly commendable. To Alex, who\nwas the Publisher for this year, and has been my friend for all of high school,\nyour persistence and dedication is one of the main reasons we were able to\nprint this year. To Syla, whose hard work and genuine passion | admire every\ntime I see Syla’s graphic design work. To Duncan, who consistently wrote and\nedited other articles for every issue, | know from your work ethic that you will\nmake an excellent Editor-In-Chief.",
+      "mean_confidence": 94.18,
+      "word_boxes": [
+        {
+          "text": "But",
+          "conf": 96.0,
+          "left": 25,
+          "top": 19,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "this",
+          "conf": 96.0,
+          "left": 83,
+          "top": 19,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "goodbye",
+          "conf": 96.0,
+          "left": 142,
+          "top": 19,
+          "width": 122,
+          "height": 37
+        },
+        {
+          "text": "also",
+          "conf": 96.0,
+          "left": 273,
+          "top": 19,
+          "width": 54,
+          "height": 27
+        },
+        {
+          "text": "involves",
+          "conf": 96.0,
+          "left": 336,
+          "top": 19,
+          "width": 113,
+          "height": 27
+        },
+        {
+          "text": "a",
+          "conf": 96.0,
+          "left": 459,
+          "top": 29,
+          "width": 12,
+          "height": 17
+        },
+        {
+          "text": "whole",
+          "conf": 96.0,
+          "left": 479,
+          "top": 19,
+          "width": 84,
+          "height": 27
+        },
+        {
+          "text": "lot",
+          "conf": 95.0,
+          "left": 572,
+          "top": 19,
+          "width": 38,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 618,
+          "top": 19,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "thanks.",
+          "conf": 96.0,
+          "left": 653,
+          "top": 19,
+          "width": 101,
+          "height": 27
+        },
+        {
+          "text": "Firstly,",
+          "conf": 96.0,
+          "left": 765,
+          "top": 19,
+          "width": 100,
+          "height": 37
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 874,
+          "top": 26,
+          "width": 27,
+          "height": 20
+        },
+        {
+          "text": "Mr.",
+          "conf": 96.0,
+          "left": 911,
+          "top": 19,
+          "width": 47,
+          "height": 27
+        },
+        {
+          "text": "Griffin",
+          "conf": 96.0,
+          "left": 970,
+          "top": 19,
+          "width": 94,
+          "height": 27
+        },
+        {
+          "text": "who",
+          "conf": 96.0,
+          "left": 1070,
+          "top": 19,
+          "width": 60,
+          "height": 27
+        },
+        {
+          "text": "has",
+          "conf": 96.0,
+          "left": 24,
+          "top": 65,
+          "width": 46,
+          "height": 27
+        },
+        {
+          "text": "helped",
+          "conf": 96.0,
+          "left": 78,
+          "top": 65,
+          "width": 97,
+          "height": 37
+        },
+        {
+          "text": "The",
+          "conf": 96.0,
+          "left": 183,
+          "top": 65,
+          "width": 55,
+          "height": 27
+        },
+        {
+          "text": "Woodward",
+          "conf": 96.0,
+          "left": 246,
+          "top": 65,
+          "width": 159,
+          "height": 27
+        },
+        {
+          "text": "Post",
+          "conf": 96.0,
+          "left": 413,
+          "top": 65,
+          "width": 62,
+          "height": 27
+        },
+        {
+          "text": "be",
+          "conf": 96.0,
+          "left": 482,
+          "top": 65,
+          "width": 33,
+          "height": 27
+        },
+        {
+          "text": "what",
+          "conf": 96.0,
+          "left": 523,
+          "top": 65,
+          "width": 68,
+          "height": 27
+        },
+        {
+          "text": "it",
+          "conf": 94.0,
+          "left": 599,
+          "top": 66,
+          "width": 20,
+          "height": 26
+        },
+        {
+          "text": "is",
+          "conf": 94.0,
+          "left": 626,
+          "top": 66,
+          "width": 22,
+          "height": 26
+        },
+        {
+          "text": "today",
+          "conf": 96.0,
+          "left": 656,
+          "top": 65,
+          "width": 78,
+          "height": 37
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 742,
+          "top": 65,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "whose",
+          "conf": 96.0,
+          "left": 799,
+          "top": 65,
+          "width": 89,
+          "height": 27
+        },
+        {
+          "text": "dedication",
+          "conf": 96.0,
+          "left": 898,
+          "top": 65,
+          "width": 149,
+          "height": 27
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 1055,
+          "top": 72,
+          "width": 27,
+          "height": 20
+        },
+        {
+          "text": "journalism",
+          "conf": 96.0,
+          "left": 23,
+          "top": 111,
+          "width": 152,
+          "height": 37
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 184,
+          "top": 111,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 243,
+          "top": 111,
+          "width": 43,
+          "height": 27
+        },
+        {
+          "text": "pursuit",
+          "conf": 96.0,
+          "left": 295,
+          "top": 112,
+          "width": 103,
+          "height": 36
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 406,
+          "top": 111,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "knowledge",
+          "conf": 96.0,
+          "left": 441,
+          "top": 111,
+          "width": 154,
+          "height": 37
+        },
+        {
+          "text": "is",
+          "conf": 96.0,
+          "left": 605,
+          "top": 112,
+          "width": 21,
+          "height": 26
+        },
+        {
+          "text": "truly",
+          "conf": 96.0,
+          "left": 635,
+          "top": 111,
+          "width": 66,
+          "height": 37
+        },
+        {
+          "text": "commendable.",
+          "conf": 96.0,
+          "left": 709,
+          "top": 111,
+          "width": 205,
+          "height": 27
+        },
+        {
+          "text": "To",
+          "conf": 96.0,
+          "left": 925,
+          "top": 111,
+          "width": 39,
+          "height": 27
+        },
+        {
+          "text": "Alex,",
+          "conf": 96.0,
+          "left": 972,
+          "top": 111,
+          "width": 73,
+          "height": 32
+        },
+        {
+          "text": "who",
+          "conf": 97.0,
+          "left": 1053,
+          "top": 111,
+          "width": 59,
+          "height": 27
+        },
+        {
+          "text": "was",
+          "conf": 95.0,
+          "left": 23,
+          "top": 167,
+          "width": 52,
+          "height": 17
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 84,
+          "top": 157,
+          "width": 43,
+          "height": 27
+        },
+        {
+          "text": "Publisher",
+          "conf": 96.0,
+          "left": 137,
+          "top": 157,
+          "width": 135,
+          "height": 27
+        },
+        {
+          "text": "for",
+          "conf": 96.0,
+          "left": 280,
+          "top": 157,
+          "width": 40,
+          "height": 27
+        },
+        {
+          "text": "this",
+          "conf": 96.0,
+          "left": 328,
+          "top": 157,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "year,",
+          "conf": 96.0,
+          "left": 386,
+          "top": 167,
+          "width": 69,
+          "height": 27
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 465,
+          "top": 157,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "has",
+          "conf": 96.0,
+          "left": 523,
+          "top": 157,
+          "width": 46,
+          "height": 27
+        },
+        {
+          "text": "been",
+          "conf": 96.0,
+          "left": 577,
+          "top": 157,
+          "width": 70,
+          "height": 27
+        },
+        {
+          "text": "my",
+          "conf": 96.0,
+          "left": 655,
+          "top": 167,
+          "width": 42,
+          "height": 27
+        },
+        {
+          "text": "friend",
+          "conf": 96.0,
+          "left": 705,
+          "top": 157,
+          "width": 84,
+          "height": 27
+        },
+        {
+          "text": "for",
+          "conf": 96.0,
+          "left": 798,
+          "top": 157,
+          "width": 39,
+          "height": 27
+        },
+        {
+          "text": "all",
+          "conf": 96.0,
+          "left": 846,
+          "top": 157,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 23.0,
+          "left": 886,
+          "top": 157,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "high",
+          "conf": 23.0,
+          "left": 921,
+          "top": 157,
+          "width": 63,
+          "height": 37
+        },
+        {
+          "text": "school,",
+          "conf": 96.0,
+          "left": 993,
+          "top": 157,
+          "width": 100,
+          "height": 31
+        },
+        {
+          "text": "your",
+          "conf": 96.0,
+          "left": 23,
+          "top": 213,
+          "width": 66,
+          "height": 27
+        },
+        {
+          "text": "persistence",
+          "conf": 96.0,
+          "left": 96,
+          "top": 204,
+          "width": 162,
+          "height": 36
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 268,
+          "top": 203,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "dedication",
+          "conf": 95.0,
+          "left": 327,
+          "top": 203,
+          "width": 149,
+          "height": 27
+        },
+        {
+          "text": "is",
+          "conf": 95.0,
+          "left": 485,
+          "top": 204,
+          "width": 21,
+          "height": 26
+        },
+        {
+          "text": "one",
+          "conf": 96.0,
+          "left": 515,
+          "top": 213,
+          "width": 51,
+          "height": 17
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 576,
+          "top": 203,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 611,
+          "top": 203,
+          "width": 43,
+          "height": 27
+        },
+        {
+          "text": "main",
+          "conf": 96.0,
+          "left": 664,
+          "top": 204,
+          "width": 68,
+          "height": 26
+        },
+        {
+          "text": "reasons",
+          "conf": 96.0,
+          "left": 741,
+          "top": 213,
+          "width": 107,
+          "height": 17
+        },
+        {
+          "text": "we",
+          "conf": 97.0,
+          "left": 855,
+          "top": 213,
+          "width": 39,
+          "height": 17
+        },
+        {
+          "text": "were",
+          "conf": 96.0,
+          "left": 902,
+          "top": 213,
+          "width": 68,
+          "height": 17
+        },
+        {
+          "text": "able",
+          "conf": 96.0,
+          "left": 980,
+          "top": 203,
+          "width": 56,
+          "height": 27
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 1045,
+          "top": 210,
+          "width": 27,
+          "height": 20
+        },
+        {
+          "text": "print",
+          "conf": 96.0,
+          "left": 24,
+          "top": 249,
+          "width": 71,
+          "height": 36
+        },
+        {
+          "text": "this",
+          "conf": 96.0,
+          "left": 102,
+          "top": 248,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "year.",
+          "conf": 96.0,
+          "left": 160,
+          "top": 258,
+          "width": 68,
+          "height": 27
+        },
+        {
+          "text": "To",
+          "conf": 92.0,
+          "left": 239,
+          "top": 248,
+          "width": 39,
+          "height": 27
+        },
+        {
+          "text": "Syla,",
+          "conf": 92.0,
+          "left": 288,
+          "top": 248,
+          "width": 65,
+          "height": 37
+        },
+        {
+          "text": "whose",
+          "conf": 96.0,
+          "left": 361,
+          "top": 248,
+          "width": 89,
+          "height": 27
+        },
+        {
+          "text": "hard",
+          "conf": 96.0,
+          "left": 458,
+          "top": 248,
+          "width": 64,
+          "height": 27
+        },
+        {
+          "text": "work",
+          "conf": 96.0,
+          "left": 529,
+          "top": 248,
+          "width": 74,
+          "height": 27
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 610,
+          "top": 248,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "genuine",
+          "conf": 96.0,
+          "left": 668,
+          "top": 249,
+          "width": 115,
+          "height": 36
+        },
+        {
+          "text": "passion",
+          "conf": 96.0,
+          "left": 792,
+          "top": 249,
+          "width": 107,
+          "height": 36
+        },
+        {
+          "text": "|",
+          "conf": 88.0,
+          "left": 908,
+          "top": 248,
+          "width": 9,
+          "height": 27
+        },
+        {
+          "text": "admire",
+          "conf": 96.0,
+          "left": 927,
+          "top": 248,
+          "width": 97,
+          "height": 27
+        },
+        {
+          "text": "every",
+          "conf": 97.0,
+          "left": 1033,
+          "top": 258,
+          "width": 75,
+          "height": 27
+        },
+        {
+          "text": "time",
+          "conf": 96.0,
+          "left": 25,
+          "top": 295,
+          "width": 61,
+          "height": 26
+        },
+        {
+          "text": "I",
+          "conf": 87.0,
+          "left": 96,
+          "top": 294,
+          "width": 9,
+          "height": 27
+        },
+        {
+          "text": "see",
+          "conf": 93.0,
+          "left": 115,
+          "top": 304,
+          "width": 44,
+          "height": 17
+        },
+        {
+          "text": "Syla’s",
+          "conf": 92.0,
+          "left": 169,
+          "top": 294,
+          "width": 80,
+          "height": 37
+        },
+        {
+          "text": "graphic",
+          "conf": 96.0,
+          "left": 257,
+          "top": 294,
+          "width": 108,
+          "height": 37
+        },
+        {
+          "text": "design",
+          "conf": 96.0,
+          "left": 373,
+          "top": 294,
+          "width": 93,
+          "height": 37
+        },
+        {
+          "text": "work.",
+          "conf": 96.0,
+          "left": 473,
+          "top": 294,
+          "width": 79,
+          "height": 27
+        },
+        {
+          "text": "To",
+          "conf": 96.0,
+          "left": 563,
+          "top": 294,
+          "width": 39,
+          "height": 27
+        },
+        {
+          "text": "Duncan,",
+          "conf": 95.0,
+          "left": 612,
+          "top": 294,
+          "width": 121,
+          "height": 31
+        },
+        {
+          "text": "who",
+          "conf": 96.0,
+          "left": 741,
+          "top": 294,
+          "width": 59,
+          "height": 27
+        },
+        {
+          "text": "consistently",
+          "conf": 96.0,
+          "left": 810,
+          "top": 294,
+          "width": 170,
+          "height": 37
+        },
+        {
+          "text": "wrote",
+          "conf": 96.0,
+          "left": 986,
+          "top": 301,
+          "width": 81,
+          "height": 20
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 1076,
+          "top": 294,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "edited",
+          "conf": 96.0,
+          "left": 25,
+          "top": 340,
+          "width": 88,
+          "height": 27
+        },
+        {
+          "text": "other",
+          "conf": 96.0,
+          "left": 122,
+          "top": 340,
+          "width": 75,
+          "height": 27
+        },
+        {
+          "text": "articles",
+          "conf": 96.0,
+          "left": 206,
+          "top": 340,
+          "width": 101,
+          "height": 27
+        },
+        {
+          "text": "for",
+          "conf": 96.0,
+          "left": 316,
+          "top": 340,
+          "width": 40,
+          "height": 27
+        },
+        {
+          "text": "every",
+          "conf": 95.0,
+          "left": 365,
+          "top": 350,
+          "width": 74,
+          "height": 27
+        },
+        {
+          "text": "issue,",
+          "conf": 95.0,
+          "left": 447,
+          "top": 341,
+          "width": 80,
+          "height": 30
+        },
+        {
+          "text": "|",
+          "conf": 73.0,
+          "left": 542,
+          "top": 340,
+          "width": 4,
+          "height": 27
+        },
+        {
+          "text": "know",
+          "conf": 96.0,
+          "left": 555,
+          "top": 340,
+          "width": 78,
+          "height": 27
+        },
+        {
+          "text": "from",
+          "conf": 96.0,
+          "left": 641,
+          "top": 340,
+          "width": 66,
+          "height": 27
+        },
+        {
+          "text": "your",
+          "conf": 96.0,
+          "left": 714,
+          "top": 350,
+          "width": 66,
+          "height": 27
+        },
+        {
+          "text": "work",
+          "conf": 96.0,
+          "left": 786,
+          "top": 340,
+          "width": 75,
+          "height": 27
+        },
+        {
+          "text": "ethic",
+          "conf": 96.0,
+          "left": 868,
+          "top": 340,
+          "width": 69,
+          "height": 27
+        },
+        {
+          "text": "that",
+          "conf": 96.0,
+          "left": 945,
+          "top": 340,
+          "width": 55,
+          "height": 27
+        },
+        {
+          "text": "you",
+          "conf": 96.0,
+          "left": 1006,
+          "top": 350,
+          "width": 53,
+          "height": 27
+        },
+        {
+          "text": "will",
+          "conf": 94.0,
+          "left": 1065,
+          "top": 340,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "make",
+          "conf": 96.0,
+          "left": 25,
+          "top": 386,
+          "width": 74,
+          "height": 27
+        },
+        {
+          "text": "an",
+          "conf": 96.0,
+          "left": 109,
+          "top": 396,
+          "width": 32,
+          "height": 17
+        },
+        {
+          "text": "excellent",
+          "conf": 96.0,
+          "left": 149,
+          "top": 386,
+          "width": 128,
+          "height": 27
+        },
+        {
+          "text": "Editor-In-Chief.",
+          "conf": 95.0,
+          "left": 285,
+          "top": 386,
+          "width": 231,
+          "height": 27
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r010",
+      "region_id": "r010",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Ye\n\nne “ -\nyour persistence and dedication is one of the main reasons we were able to\nprint this year. To Syla, whose hard work and genuine passion | admire every\ntime I see Syla’s graphic design work. To Duncan, who consistently wrote and\nedited other articles for every issue, | know from your work ethic that you will\nmake an excellent Editor-In-Chief.\n",
+      "clean_text": "Ye\nne “ -\nyour persistence and dedication is one of the main reasons we were able to\nprint this year. To Syla, whose hard work and genuine passion | admire every\ntime I see Syla’s graphic design work. To Duncan, who consistently wrote and\nedited other articles for every issue, | know from your work ethic that you will\nmake an excellent Editor-In-Chief.",
+      "mean_confidence": 90.59,
+      "word_boxes": [
+        {
+          "text": "Ye",
+          "conf": 45.0,
+          "left": 946,
+          "top": 0,
+          "width": 16,
+          "height": 10
+        },
+        {
+          "text": "ne",
+          "conf": 17.0,
+          "left": 386,
+          "top": 0,
+          "width": 67,
+          "height": 10
+        },
+        {
+          "text": "“",
+          "conf": 37.0,
+          "left": 680,
+          "top": 0,
+          "width": 8,
+          "height": 10
+        },
+        {
+          "text": "-",
+          "conf": 0.0,
+          "left": 1088,
+          "top": 0,
+          "width": 3,
+          "height": 4
+        },
+        {
+          "text": "your",
+          "conf": 96.0,
+          "left": 21,
+          "top": 29,
+          "width": 66,
+          "height": 27
+        },
+        {
+          "text": "persistence",
+          "conf": 96.0,
+          "left": 94,
+          "top": 20,
+          "width": 162,
+          "height": 36
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 266,
+          "top": 19,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "dedication",
+          "conf": 95.0,
+          "left": 325,
+          "top": 19,
+          "width": 149,
+          "height": 27
+        },
+        {
+          "text": "is",
+          "conf": 95.0,
+          "left": 483,
+          "top": 20,
+          "width": 21,
+          "height": 26
+        },
+        {
+          "text": "one",
+          "conf": 96.0,
+          "left": 513,
+          "top": 29,
+          "width": 51,
+          "height": 17
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 574,
+          "top": 19,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 609,
+          "top": 19,
+          "width": 43,
+          "height": 27
+        },
+        {
+          "text": "main",
+          "conf": 96.0,
+          "left": 662,
+          "top": 20,
+          "width": 68,
+          "height": 26
+        },
+        {
+          "text": "reasons",
+          "conf": 96.0,
+          "left": 739,
+          "top": 29,
+          "width": 107,
+          "height": 17
+        },
+        {
+          "text": "we",
+          "conf": 97.0,
+          "left": 853,
+          "top": 29,
+          "width": 39,
+          "height": 17
+        },
+        {
+          "text": "were",
+          "conf": 96.0,
+          "left": 900,
+          "top": 29,
+          "width": 68,
+          "height": 17
+        },
+        {
+          "text": "able",
+          "conf": 96.0,
+          "left": 978,
+          "top": 19,
+          "width": 56,
+          "height": 27
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 1043,
+          "top": 26,
+          "width": 27,
+          "height": 20
+        },
+        {
+          "text": "print",
+          "conf": 96.0,
+          "left": 22,
+          "top": 65,
+          "width": 71,
+          "height": 36
+        },
+        {
+          "text": "this",
+          "conf": 96.0,
+          "left": 100,
+          "top": 64,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "year.",
+          "conf": 96.0,
+          "left": 158,
+          "top": 74,
+          "width": 68,
+          "height": 27
+        },
+        {
+          "text": "To",
+          "conf": 92.0,
+          "left": 237,
+          "top": 64,
+          "width": 39,
+          "height": 27
+        },
+        {
+          "text": "Syla,",
+          "conf": 92.0,
+          "left": 286,
+          "top": 64,
+          "width": 65,
+          "height": 37
+        },
+        {
+          "text": "whose",
+          "conf": 96.0,
+          "left": 359,
+          "top": 64,
+          "width": 89,
+          "height": 27
+        },
+        {
+          "text": "hard",
+          "conf": 96.0,
+          "left": 456,
+          "top": 64,
+          "width": 64,
+          "height": 27
+        },
+        {
+          "text": "work",
+          "conf": 96.0,
+          "left": 527,
+          "top": 64,
+          "width": 74,
+          "height": 27
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 608,
+          "top": 64,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "genuine",
+          "conf": 96.0,
+          "left": 666,
+          "top": 65,
+          "width": 115,
+          "height": 36
+        },
+        {
+          "text": "passion",
+          "conf": 96.0,
+          "left": 790,
+          "top": 65,
+          "width": 107,
+          "height": 36
+        },
+        {
+          "text": "|",
+          "conf": 88.0,
+          "left": 906,
+          "top": 64,
+          "width": 9,
+          "height": 27
+        },
+        {
+          "text": "admire",
+          "conf": 96.0,
+          "left": 925,
+          "top": 64,
+          "width": 97,
+          "height": 27
+        },
+        {
+          "text": "every",
+          "conf": 97.0,
+          "left": 1031,
+          "top": 74,
+          "width": 75,
+          "height": 27
+        },
+        {
+          "text": "time",
+          "conf": 96.0,
+          "left": 23,
+          "top": 111,
+          "width": 61,
+          "height": 26
+        },
+        {
+          "text": "I",
+          "conf": 87.0,
+          "left": 94,
+          "top": 110,
+          "width": 9,
+          "height": 27
+        },
+        {
+          "text": "see",
+          "conf": 93.0,
+          "left": 113,
+          "top": 120,
+          "width": 44,
+          "height": 17
+        },
+        {
+          "text": "Syla’s",
+          "conf": 92.0,
+          "left": 167,
+          "top": 110,
+          "width": 80,
+          "height": 37
+        },
+        {
+          "text": "graphic",
+          "conf": 96.0,
+          "left": 255,
+          "top": 110,
+          "width": 108,
+          "height": 37
+        },
+        {
+          "text": "design",
+          "conf": 96.0,
+          "left": 371,
+          "top": 110,
+          "width": 93,
+          "height": 37
+        },
+        {
+          "text": "work.",
+          "conf": 96.0,
+          "left": 471,
+          "top": 110,
+          "width": 79,
+          "height": 27
+        },
+        {
+          "text": "To",
+          "conf": 96.0,
+          "left": 561,
+          "top": 110,
+          "width": 39,
+          "height": 27
+        },
+        {
+          "text": "Duncan,",
+          "conf": 95.0,
+          "left": 610,
+          "top": 110,
+          "width": 121,
+          "height": 31
+        },
+        {
+          "text": "who",
+          "conf": 96.0,
+          "left": 739,
+          "top": 110,
+          "width": 59,
+          "height": 27
+        },
+        {
+          "text": "consistently",
+          "conf": 96.0,
+          "left": 808,
+          "top": 110,
+          "width": 170,
+          "height": 37
+        },
+        {
+          "text": "wrote",
+          "conf": 96.0,
+          "left": 984,
+          "top": 117,
+          "width": 81,
+          "height": 20
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 1074,
+          "top": 110,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "edited",
+          "conf": 96.0,
+          "left": 23,
+          "top": 156,
+          "width": 88,
+          "height": 27
+        },
+        {
+          "text": "other",
+          "conf": 96.0,
+          "left": 120,
+          "top": 156,
+          "width": 75,
+          "height": 27
+        },
+        {
+          "text": "articles",
+          "conf": 96.0,
+          "left": 204,
+          "top": 156,
+          "width": 101,
+          "height": 27
+        },
+        {
+          "text": "for",
+          "conf": 96.0,
+          "left": 314,
+          "top": 156,
+          "width": 40,
+          "height": 27
+        },
+        {
+          "text": "every",
+          "conf": 95.0,
+          "left": 363,
+          "top": 166,
+          "width": 74,
+          "height": 27
+        },
+        {
+          "text": "issue,",
+          "conf": 95.0,
+          "left": 445,
+          "top": 157,
+          "width": 80,
+          "height": 30
+        },
+        {
+          "text": "|",
+          "conf": 73.0,
+          "left": 540,
+          "top": 156,
+          "width": 4,
+          "height": 27
+        },
+        {
+          "text": "know",
+          "conf": 96.0,
+          "left": 553,
+          "top": 156,
+          "width": 78,
+          "height": 27
+        },
+        {
+          "text": "from",
+          "conf": 96.0,
+          "left": 639,
+          "top": 156,
+          "width": 66,
+          "height": 27
+        },
+        {
+          "text": "your",
+          "conf": 96.0,
+          "left": 712,
+          "top": 166,
+          "width": 66,
+          "height": 27
+        },
+        {
+          "text": "work",
+          "conf": 96.0,
+          "left": 784,
+          "top": 156,
+          "width": 75,
+          "height": 27
+        },
+        {
+          "text": "ethic",
+          "conf": 96.0,
+          "left": 866,
+          "top": 156,
+          "width": 69,
+          "height": 27
+        },
+        {
+          "text": "that",
+          "conf": 96.0,
+          "left": 943,
+          "top": 156,
+          "width": 55,
+          "height": 27
+        },
+        {
+          "text": "you",
+          "conf": 96.0,
+          "left": 1004,
+          "top": 166,
+          "width": 53,
+          "height": 27
+        },
+        {
+          "text": "will",
+          "conf": 94.0,
+          "left": 1063,
+          "top": 156,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "make",
+          "conf": 96.0,
+          "left": 23,
+          "top": 202,
+          "width": 74,
+          "height": 27
+        },
+        {
+          "text": "an",
+          "conf": 96.0,
+          "left": 107,
+          "top": 212,
+          "width": 32,
+          "height": 17
+        },
+        {
+          "text": "excellent",
+          "conf": 96.0,
+          "left": 147,
+          "top": 202,
+          "width": 128,
+          "height": 27
+        },
+        {
+          "text": "Editor-In-Chief.",
+          "conf": 95.0,
+          "left": 283,
+          "top": 202,
+          "width": 231,
+          "height": 27
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r011",
+      "region_id": "r011",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Now, as I have already hinted at, here are The Woodward Post’s next leaders:\nEditor-In-Chief: Duncan Holditch\n\nCopy Editor: Hopper Akins\n\nPublisher: Jett Waara\n\nGraphic Designer: Josie Buder\n\nAgain, thank you all for reading this newspaper! I look forward to seeing the\nfuture of The Woodward Post!\n",
+      "clean_text": "Now, as I have already hinted at, here are The Woodward Post’s next leaders:\nEditor-In-Chief: Duncan Holditch\nCopy Editor: Hopper Akins\nPublisher: Jett Waara\nGraphic Designer: Josie Buder\nAgain, thank you all for reading this newspaper! I look forward to seeing the\nfuture of The Woodward Post!",
+      "mean_confidence": 93.89,
+      "word_boxes": [
+        {
+          "text": "Now,",
+          "conf": 96.0,
+          "left": 21,
+          "top": 22,
+          "width": 74,
+          "height": 32
+        },
+        {
+          "text": "as",
+          "conf": 95.0,
+          "left": 105,
+          "top": 32,
+          "width": 27,
+          "height": 17
+        },
+        {
+          "text": "I",
+          "conf": 85.0,
+          "left": 141,
+          "top": 22,
+          "width": 10,
+          "height": 27
+        },
+        {
+          "text": "have",
+          "conf": 96.0,
+          "left": 160,
+          "top": 22,
+          "width": 63,
+          "height": 27
+        },
+        {
+          "text": "already",
+          "conf": 96.0,
+          "left": 232,
+          "top": 22,
+          "width": 101,
+          "height": 37
+        },
+        {
+          "text": "hinted",
+          "conf": 96.0,
+          "left": 340,
+          "top": 22,
+          "width": 92,
+          "height": 27
+        },
+        {
+          "text": "at,",
+          "conf": 96.0,
+          "left": 440,
+          "top": 29,
+          "width": 33,
+          "height": 25
+        },
+        {
+          "text": "here",
+          "conf": 96.0,
+          "left": 482,
+          "top": 22,
+          "width": 63,
+          "height": 27
+        },
+        {
+          "text": "are",
+          "conf": 96.0,
+          "left": 554,
+          "top": 32,
+          "width": 43,
+          "height": 17
+        },
+        {
+          "text": "The",
+          "conf": 96.0,
+          "left": 606,
+          "top": 22,
+          "width": 55,
+          "height": 27
+        },
+        {
+          "text": "Woodward",
+          "conf": 93.0,
+          "left": 668,
+          "top": 22,
+          "width": 159,
+          "height": 27
+        },
+        {
+          "text": "Post’s",
+          "conf": 86.0,
+          "left": 836,
+          "top": 22,
+          "width": 84,
+          "height": 27
+        },
+        {
+          "text": "next",
+          "conf": 96.0,
+          "left": 929,
+          "top": 29,
+          "width": 61,
+          "height": 20
+        },
+        {
+          "text": "leaders:",
+          "conf": 96.0,
+          "left": 998,
+          "top": 22,
+          "width": 108,
+          "height": 27
+        },
+        {
+          "text": "Editor-In-Chief:",
+          "conf": 78.0,
+          "left": 22,
+          "top": 68,
+          "width": 231,
+          "height": 27
+        },
+        {
+          "text": "Duncan",
+          "conf": 93.0,
+          "left": 264,
+          "top": 68,
+          "width": 113,
+          "height": 27
+        },
+        {
+          "text": "Holditch",
+          "conf": 91.0,
+          "left": 386,
+          "top": 68,
+          "width": 125,
+          "height": 27
+        },
+        {
+          "text": "Copy",
+          "conf": 96.0,
+          "left": 23,
+          "top": 113,
+          "width": 76,
+          "height": 37
+        },
+        {
+          "text": "Editor:",
+          "conf": 96.0,
+          "left": 106,
+          "top": 113,
+          "width": 98,
+          "height": 27
+        },
+        {
+          "text": "Hopper",
+          "conf": 96.0,
+          "left": 216,
+          "top": 113,
+          "width": 110,
+          "height": 37
+        },
+        {
+          "text": "Akins",
+          "conf": 96.0,
+          "left": 333,
+          "top": 113,
+          "width": 83,
+          "height": 27
+        },
+        {
+          "text": "Publisher:",
+          "conf": 96.0,
+          "left": 22,
+          "top": 159,
+          "width": 142,
+          "height": 27
+        },
+        {
+          "text": "Jett",
+          "conf": 93.0,
+          "left": 173,
+          "top": 159,
+          "width": 52,
+          "height": 32
+        },
+        {
+          "text": "Waara",
+          "conf": 91.0,
+          "left": 231,
+          "top": 159,
+          "width": 95,
+          "height": 27
+        },
+        {
+          "text": "Graphic",
+          "conf": 96.0,
+          "left": 23,
+          "top": 205,
+          "width": 113,
+          "height": 37
+        },
+        {
+          "text": "Designer:",
+          "conf": 96.0,
+          "left": 145,
+          "top": 205,
+          "width": 138,
+          "height": 37
+        },
+        {
+          "text": "Josie",
+          "conf": 93.0,
+          "left": 293,
+          "top": 205,
+          "width": 70,
+          "height": 32
+        },
+        {
+          "text": "Buder",
+          "conf": 80.0,
+          "left": 373,
+          "top": 205,
+          "width": 88,
+          "height": 27
+        },
+        {
+          "text": "Again,",
+          "conf": 96.0,
+          "left": 20,
+          "top": 251,
+          "width": 93,
+          "height": 37
+        },
+        {
+          "text": "thank",
+          "conf": 96.0,
+          "left": 123,
+          "top": 251,
+          "width": 81,
+          "height": 27
+        },
+        {
+          "text": "you",
+          "conf": 96.0,
+          "left": 209,
+          "top": 261,
+          "width": 53,
+          "height": 27
+        },
+        {
+          "text": "all",
+          "conf": 96.0,
+          "left": 271,
+          "top": 251,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "for",
+          "conf": 97.0,
+          "left": 311,
+          "top": 251,
+          "width": 40,
+          "height": 27
+        },
+        {
+          "text": "reading",
+          "conf": 96.0,
+          "left": 359,
+          "top": 251,
+          "width": 109,
+          "height": 37
+        },
+        {
+          "text": "this",
+          "conf": 96.0,
+          "left": 475,
+          "top": 251,
+          "width": 50,
+          "height": 27
+        },
+        {
+          "text": "newspaper!",
+          "conf": 96.0,
+          "left": 535,
+          "top": 251,
+          "width": 161,
+          "height": 37
+        },
+        {
+          "text": "I",
+          "conf": 75.0,
+          "left": 709,
+          "top": 251,
+          "width": 10,
+          "height": 27
+        },
+        {
+          "text": "look",
+          "conf": 95.0,
+          "left": 728,
+          "top": 251,
+          "width": 64,
+          "height": 27
+        },
+        {
+          "text": "forward",
+          "conf": 96.0,
+          "left": 799,
+          "top": 251,
+          "width": 109,
+          "height": 27
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 916,
+          "top": 258,
+          "width": 27,
+          "height": 20
+        },
+        {
+          "text": "seeing",
+          "conf": 96.0,
+          "left": 953,
+          "top": 252,
+          "width": 92,
+          "height": 36
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 1052,
+          "top": 251,
+          "width": 44,
+          "height": 27
+        },
+        {
+          "text": "future",
+          "conf": 96.0,
+          "left": 22,
+          "top": 297,
+          "width": 85,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 117,
+          "top": 297,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "The",
+          "conf": 96.0,
+          "left": 152,
+          "top": 297,
+          "width": 55,
+          "height": 27
+        },
+        {
+          "text": "Woodward",
+          "conf": 96.0,
+          "left": 215,
+          "top": 297,
+          "width": 159,
+          "height": 27
+        },
+        {
+          "text": "Post!",
+          "conf": 96.0,
+          "left": 382,
+          "top": 297,
+          "width": 70,
+          "height": 27
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r012",
+      "region_id": "r012",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Sarah Khamis, Editor in Chief ‘25\n",
+      "clean_text": "Sarah Khamis, Editor in Chief ‘25",
+      "mean_confidence": 68.33,
+      "word_boxes": [
+        {
+          "text": "Sarah",
+          "conf": 96.0,
+          "left": 24,
+          "top": 24,
+          "width": 85,
+          "height": 30
+        },
+        {
+          "text": "Khamis,",
+          "conf": 96.0,
+          "left": 119,
+          "top": 24,
+          "width": 127,
+          "height": 34
+        },
+        {
+          "text": "Editor",
+          "conf": 96.0,
+          "left": 256,
+          "top": 24,
+          "width": 100,
+          "height": 30
+        },
+        {
+          "text": "in",
+          "conf": 96.0,
+          "left": 364,
+          "top": 25,
+          "width": 29,
+          "height": 28
+        },
+        {
+          "text": "Chief",
+          "conf": 13.0,
+          "left": 412,
+          "top": 24,
+          "width": 75,
+          "height": 30
+        },
+        {
+          "text": "‘25",
+          "conf": 13.0,
+          "left": 496,
+          "top": 23,
+          "width": 53,
+          "height": 30
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r013",
+      "region_id": "r013",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "AP Exams\n",
+      "clean_text": "AP Exams",
+      "mean_confidence": 96.0,
+      "word_boxes": [
+        {
+          "text": "AP",
+          "conf": 96.0,
+          "left": 21,
+          "top": 21,
+          "width": 71,
+          "height": 60
+        },
+        {
+          "text": "Exams",
+          "conf": 96.0,
+          "left": 135,
+          "top": 21,
+          "width": 170,
+          "height": 60
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r014",
+      "region_id": "r014",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Questions? Comments? Concerns? Complaints? Letters for\nthe Editor? Theories as to why the snakes won't leave me\nalone?\n",
+      "clean_text": "Questions? Comments? Concerns? Complaints? Letters for\nthe Editor? Theories as to why the snakes won't leave me\nalone?",
+      "mean_confidence": 95.0,
+      "word_boxes": [
+        {
+          "text": "Questions?",
+          "conf": 96.0,
+          "left": 25,
+          "top": 24,
+          "width": 180,
+          "height": 35
+        },
+        {
+          "text": "Comments?",
+          "conf": 96.0,
+          "left": 219,
+          "top": 24,
+          "width": 196,
+          "height": 29
+        },
+        {
+          "text": "Concerns?",
+          "conf": 96.0,
+          "left": 429,
+          "top": 24,
+          "width": 172,
+          "height": 29
+        },
+        {
+          "text": "Complaints?",
+          "conf": 96.0,
+          "left": 614,
+          "top": 23,
+          "width": 206,
+          "height": 39
+        },
+        {
+          "text": "Letters",
+          "conf": 96.0,
+          "left": 833,
+          "top": 25,
+          "width": 111,
+          "height": 28
+        },
+        {
+          "text": "for",
+          "conf": 96.0,
+          "left": 956,
+          "top": 22,
+          "width": 46,
+          "height": 31
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 24,
+          "top": 73,
+          "width": 51,
+          "height": 30
+        },
+        {
+          "text": "Editor?",
+          "conf": 96.0,
+          "left": 86,
+          "top": 73,
+          "width": 118,
+          "height": 30
+        },
+        {
+          "text": "Theories",
+          "conf": 96.0,
+          "left": 217,
+          "top": 72,
+          "width": 140,
+          "height": 31
+        },
+        {
+          "text": "as",
+          "conf": 96.0,
+          "left": 370,
+          "top": 83,
+          "width": 30,
+          "height": 19
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 412,
+          "top": 78,
+          "width": 31,
+          "height": 25
+        },
+        {
+          "text": "why",
+          "conf": 97.0,
+          "left": 454,
+          "top": 72,
+          "width": 70,
+          "height": 41
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 534,
+          "top": 73,
+          "width": 50,
+          "height": 29
+        },
+        {
+          "text": "snakes",
+          "conf": 96.0,
+          "left": 597,
+          "top": 73,
+          "width": 107,
+          "height": 29
+        },
+        {
+          "text": "won't",
+          "conf": 77.0,
+          "left": 714,
+          "top": 72,
+          "width": 89,
+          "height": 31
+        },
+        {
+          "text": "leave",
+          "conf": 96.0,
+          "left": 813,
+          "top": 73,
+          "width": 81,
+          "height": 30
+        },
+        {
+          "text": "me",
+          "conf": 96.0,
+          "left": 906,
+          "top": 83,
+          "width": 49,
+          "height": 19
+        },
+        {
+          "text": "alone?",
+          "conf": 96.0,
+          "left": 25,
+          "top": 123,
+          "width": 102,
+          "height": 30
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r015",
+      "region_id": "r015",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "CALCULUS\nSPANISH\nCHINESE\nBIOLOGY\n\nCHEMISTRY\nSTATISTICS\nENGLISH\nFRENCH\nHISTORY\nPHYSICS\nMUSIC THEORY\n",
+      "clean_text": "CALCULUS\nSPANISH\nCHINESE\nBIOLOGY\nCHEMISTRY\nSTATISTICS\nENGLISH\nFRENCH\nHISTORY\nPHYSICS\nMUSIC THEORY",
+      "mean_confidence": 95.83,
+      "word_boxes": [
+        {
+          "text": "CALCULUS",
+          "conf": 96.0,
+          "left": 54,
+          "top": 28,
+          "width": 134,
+          "height": 28
+        },
+        {
+          "text": "SPANISH",
+          "conf": 96.0,
+          "left": 63,
+          "top": 79,
+          "width": 116,
+          "height": 28
+        },
+        {
+          "text": "CHINESE",
+          "conf": 96.0,
+          "left": 63,
+          "top": 130,
+          "width": 116,
+          "height": 28
+        },
+        {
+          "text": "BIOLOGY",
+          "conf": 96.0,
+          "left": 63,
+          "top": 181,
+          "width": 117,
+          "height": 29
+        },
+        {
+          "text": "CHEMISTRY",
+          "conf": 96.0,
+          "left": 46,
+          "top": 232,
+          "width": 151,
+          "height": 29
+        },
+        {
+          "text": "STATISTICS",
+          "conf": 96.0,
+          "left": 38,
+          "top": 283,
+          "width": 167,
+          "height": 29
+        },
+        {
+          "text": "ENGLISH",
+          "conf": 96.0,
+          "left": 64,
+          "top": 334,
+          "width": 115,
+          "height": 29
+        },
+        {
+          "text": "FRENCH",
+          "conf": 96.0,
+          "left": 73,
+          "top": 386,
+          "width": 98,
+          "height": 28
+        },
+        {
+          "text": "HISTORY",
+          "conf": 96.0,
+          "left": 63,
+          "top": 437,
+          "width": 117,
+          "height": 28
+        },
+        {
+          "text": "PHYSICS",
+          "conf": 96.0,
+          "left": 63,
+          "top": 488,
+          "width": 116,
+          "height": 28
+        },
+        {
+          "text": "MUSIC",
+          "conf": 94.0,
+          "left": 19,
+          "top": 539,
+          "width": 83,
+          "height": 28
+        },
+        {
+          "text": "THEORY",
+          "conf": 96.0,
+          "left": 122,
+          "top": 539,
+          "width": 101,
+          "height": 28
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r016",
+      "region_id": "r016",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Contact Us!\n",
+      "clean_text": "Contact Us!",
+      "mean_confidence": 96.0,
+      "word_boxes": [
+        {
+          "text": "Contact",
+          "conf": 96.0,
+          "left": 22,
+          "top": 24,
+          "width": 130,
+          "height": 29
+        },
+        {
+          "text": "Us!",
+          "conf": 96.0,
+          "left": 163,
+          "top": 24,
+          "width": 51,
+          "height": 29
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r017",
+      "region_id": "r017",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "You can email me at sarah.khamis@indiansprings.org OR\nJust walk up to any of us at school :) We all have our rabies\nshot and WILL NOT BITE YOU. I promise guys. I'd never lie\nto you. We're friends.\n\nSwan Photo: Dylan Zanotti ‘28\n",
+      "clean_text": "You can email me at sarah.khamis@indiansprings.org OR\nJust walk up to any of us at school :) We all have our rabies\nshot and WILL NOT BITE YOU. I promise guys. I'd never lie\nto you. We're friends.\nSwan Photo: Dylan Zanotti ‘28",
+      "mean_confidence": 93.91,
+      "word_boxes": [
+        {
+          "text": "You",
+          "conf": 96.0,
+          "left": 24,
+          "top": 24,
+          "width": 63,
+          "height": 28
+        },
+        {
+          "text": "can",
+          "conf": 96.0,
+          "left": 98,
+          "top": 32,
+          "width": 56,
+          "height": 19
+        },
+        {
+          "text": "email",
+          "conf": 96.0,
+          "left": 166,
+          "top": 22,
+          "width": 89,
+          "height": 29
+        },
+        {
+          "text": "me",
+          "conf": 96.0,
+          "left": 267,
+          "top": 32,
+          "width": 49,
+          "height": 19
+        },
+        {
+          "text": "at",
+          "conf": 93.0,
+          "left": 328,
+          "top": 27,
+          "width": 28,
+          "height": 24
+        },
+        {
+          "text": "sarah.khamis@indiansprings.org",
+          "conf": 91.0,
+          "left": 368,
+          "top": 22,
+          "width": 543,
+          "height": 40
+        },
+        {
+          "text": "OR",
+          "conf": 96.0,
+          "left": 922,
+          "top": 23,
+          "width": 56,
+          "height": 29
+        },
+        {
+          "text": "Just",
+          "conf": 97.0,
+          "left": 24,
+          "top": 74,
+          "width": 60,
+          "height": 34
+        },
+        {
+          "text": "walk",
+          "conf": 97.0,
+          "left": 95,
+          "top": 71,
+          "width": 78,
+          "height": 30
+        },
+        {
+          "text": "up",
+          "conf": 96.0,
+          "left": 184,
+          "top": 82,
+          "width": 40,
+          "height": 29
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 236,
+          "top": 77,
+          "width": 31,
+          "height": 25
+        },
+        {
+          "text": "any",
+          "conf": 96.0,
+          "left": 280,
+          "top": 82,
+          "width": 58,
+          "height": 30
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 348,
+          "top": 71,
+          "width": 36,
+          "height": 31
+        },
+        {
+          "text": "us",
+          "conf": 95.0,
+          "left": 391,
+          "top": 82,
+          "width": 35,
+          "height": 19
+        },
+        {
+          "text": "at",
+          "conf": 96.0,
+          "left": 438,
+          "top": 77,
+          "width": 28,
+          "height": 24
+        },
+        {
+          "text": "school",
+          "conf": 93.0,
+          "left": 477,
+          "top": 72,
+          "width": 106,
+          "height": 30
+        },
+        {
+          "text": ":)",
+          "conf": 93.0,
+          "left": 596,
+          "top": 72,
+          "width": 18,
+          "height": 36
+        },
+        {
+          "text": "We",
+          "conf": 96.0,
+          "left": 627,
+          "top": 74,
+          "width": 53,
+          "height": 28
+        },
+        {
+          "text": "all",
+          "conf": 96.0,
+          "left": 692,
+          "top": 71,
+          "width": 37,
+          "height": 30
+        },
+        {
+          "text": "have",
+          "conf": 96.0,
+          "left": 740,
+          "top": 72,
+          "width": 75,
+          "height": 30
+        },
+        {
+          "text": "our",
+          "conf": 96.0,
+          "left": 827,
+          "top": 82,
+          "width": 57,
+          "height": 20
+        },
+        {
+          "text": "rabies",
+          "conf": 96.0,
+          "left": 894,
+          "top": 72,
+          "width": 96,
+          "height": 30
+        },
+        {
+          "text": "shot",
+          "conf": 96.0,
+          "left": 25,
+          "top": 121,
+          "width": 68,
+          "height": 31
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 105,
+          "top": 121,
+          "width": 60,
+          "height": 30
+        },
+        {
+          "text": "WILL",
+          "conf": 96.0,
+          "left": 176,
+          "top": 124,
+          "width": 98,
+          "height": 27
+        },
+        {
+          "text": "NOT",
+          "conf": 96.0,
+          "left": 285,
+          "top": 123,
+          "width": 85,
+          "height": 29
+        },
+        {
+          "text": "BITE",
+          "conf": 96.0,
+          "left": 382,
+          "top": 123,
+          "width": 86,
+          "height": 28
+        },
+        {
+          "text": "YOU.",
+          "conf": 94.0,
+          "left": 479,
+          "top": 123,
+          "width": 89,
+          "height": 29
+        },
+        {
+          "text": "I",
+          "conf": 94.0,
+          "left": 582,
+          "top": 124,
+          "width": 11,
+          "height": 27
+        },
+        {
+          "text": "promise",
+          "conf": 96.0,
+          "left": 604,
+          "top": 124,
+          "width": 134,
+          "height": 37
+        },
+        {
+          "text": "guys.",
+          "conf": 96.0,
+          "left": 750,
+          "top": 132,
+          "width": 81,
+          "height": 30
+        },
+        {
+          "text": "I'd",
+          "conf": 79.0,
+          "left": 845,
+          "top": 121,
+          "width": 37,
+          "height": 30
+        },
+        {
+          "text": "never",
+          "conf": 96.0,
+          "left": 893,
+          "top": 132,
+          "width": 91,
+          "height": 19
+        },
+        {
+          "text": "lie",
+          "conf": 96.0,
+          "left": 995,
+          "top": 121,
+          "width": 38,
+          "height": 31
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 24,
+          "top": 177,
+          "width": 31,
+          "height": 25
+        },
+        {
+          "text": "you.",
+          "conf": 96.0,
+          "left": 66,
+          "top": 182,
+          "width": 69,
+          "height": 30
+        },
+        {
+          "text": "We're",
+          "conf": 44.0,
+          "left": 147,
+          "top": 171,
+          "width": 90,
+          "height": 31
+        },
+        {
+          "text": "friends.",
+          "conf": 96.0,
+          "left": 248,
+          "top": 171,
+          "width": 124,
+          "height": 31
+        },
+        {
+          "text": "Swan",
+          "conf": 96.0,
+          "left": 25,
+          "top": 223,
+          "width": 85,
+          "height": 29
+        },
+        {
+          "text": "Photo:",
+          "conf": 95.0,
+          "left": 122,
+          "top": 221,
+          "width": 106,
+          "height": 31
+        },
+        {
+          "text": "Dylan",
+          "conf": 96.0,
+          "left": 241,
+          "top": 221,
+          "width": 99,
+          "height": 41
+        },
+        {
+          "text": "Zanotti",
+          "conf": 96.0,
+          "left": 352,
+          "top": 223,
+          "width": 122,
+          "height": 29
+        },
+        {
+          "text": "‘28",
+          "conf": 94.0,
+          "left": 486,
+          "top": 221,
+          "width": 46,
+          "height": 30
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r018",
+      "region_id": "r018",
+      "page_id": "issue_test_p008",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "",
+      "clean_text": "",
+      "mean_confidence": null,
+      "word_boxes": [],
+      "warnings": [
+        "ocr_skipped_for_label"
+      ]
+    }
+  ],
+  "review_artifacts": {
+    "overlay_path": "data/output_poc/run_20260611_181207/overlays/page_008_overlay.png",
+    "text_report_path": "data/output_poc/run_20260611_181207/reports/page_008_ocr_report.txt",
+    "contact_sheet_path": "data/output_poc/run_20260611_181207/reports/page_008_crop_contact_sheet.png"
+  },
+  "warnings": [],
+  "errors": []
+}

@@ -1,0 +1,380 @@
+Page 2 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_181207/rendered_pages/page_002.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: headline | Raw label: title
+Confidence: 0.252
+Box: [129, 161, 842, 255]
+Crop: data/output_poc/run_20260611_181207/crops/page_002/page_002_r001_headline_conf_0p25.png
+Should OCR: True
+OCR confidence: 96.0
+
+GRADUATION ISSUE
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: unknown | Raw label: table
+Confidence: 0.524
+Box: [711, 334, 2636, 4120]
+Crop: data/output_poc/run_20260611_181207/crops/page_002/page_002_r002_unknown_conf_0p52.png
+Should OCR: True
+OCR confidence: 94.13
+
+ws
+April 19th. The movement
+emphasizes nonviolence, in-
+clusivity, and a commitment to
+resolving conflicts in states and
+organizations through discus-
+sion and collaboration.
+At the Birmingham protest on
+April 19th, a decently sized
+crowd gathered to listen to local
+activists before engaging in a
+walk around the park. Chants
+during this march rallied against
+fascism, cheered for the first
+amendment rights that the
+protest represented, and called
+for the removal of President
+Trump from office. Following
+the march, the organizers ral-
+lied the crowd with several call
+and response chants (calling for
+similar changes as the march’s
+chants) and informed attendees
+of the protests of what upcom-
+ing events to look out for.
+As previously stated, 5050 1 is
+a grassroots move ment, which
+means that it has no strong cen-
+tral organization to promote it-
+self, but resources to learn more
+are available. Information can be
+found on Instagram on the page
+(@5050 | movement, and local
+information can be found on
+@50501_bham. Off of social
+media, individuals can join their
+mailing list by submitting their
+email on the movement’s main
+website fiftyfifty.one.
+90501 represents the many
+Americans discontent with the
+Trump administration’s choices,
+and the numbers at their demon-
+strations only continue to grow.
+An Open Letter to Governor Kay Ivey
+CHARLOTTE VARS “29
+Dear Governor Ivey,
+Throughout your time in office, you have signed many bills. Some
+notable ones include the most recent bill to ban gun conversion de-
+vices in Alabama, which, I’m sure, will leave a positive impact on this
+state for a long time. However, there are other laws regarding gun
+violence that also have the potential to save many lives.
+An estimated 1 in 3 gun homicide perpetrators drank heavily before
+murdering their victims, and a quarter of gun suicide victims drank
+/|| heavily before they died in a suicide. A law in Alabama making tt ille-
+gal to transfer a firearm to an intoxicated person would be extremely
+beneficial to help prevent deaths across the board. Laws similar to
+this one are already in effect in 26 states, including Mississippi and
+Texas.
+In Alabama, and many other states, it is a crime to tattoo an intox-
+icated person (AL Code § 22-17A-2), so the fact that it isn’t illegal
+to transfer a firearm to an intoxicated person is deeply concerning.
+Bartenders can also be sued for selling alcohol to an intoxicated
+person, so why shouldn’t a gun dealer be able to?
+The devastating case of Deborah Kitchen is one of many examples
+proving that we need this law. Kitchen’s ex-boyfriend consumed 24
+beers and 25 shots of whiskey. A store clerk had to fill out the federal
+firearm registration form for him because he was so intoxicated. He
+purchased the rifle just halfan hour before he shot Kitchen and left
+her paralyzed from the neck down.
+Kathryn Laumer, an Alabama citizen’s story is yet another key
+instance proving why this law is necessary. Laumer was present at
+the Saint Stephen’s Episcopal Church shooting on June 16, 2022,
+and she had severe PTSD from it. After 15 years of sobriety, drinking
+to cope was her last resort. While intoxicated, Laumer purchased
+agun in an attempt to kill herself three different times. Similar to
+Kitchen’s ex-boyfriend, Laumer needed assistance with loading
+and filling out the forms for the gun, assistance that was given to her
+without hesitation by the gun dealer.
+These devastating stories are a few of the many. Alabama is in dire
+need of this bill. Luckily for you, it already exists. Bill HB-150 is
+a bill that | have been working on since the summer of 2024, and
+it has been introduced in the House of Representatives. This bill
+states that it is a Class A Misdemeanor to intentionally, knowingly,
+or recklessly transfer a firearm, ammunition, or other deadly weapon
+to any person who is intoxicated. Unfortunately, the next steps have
+not been taken in order for you to sign this bill into a law.
+All of this to say, please urge the Public Safety Committee to take
+up this bill. [ hope that you will take this into consideration and that
+you understand the dire need for protecting the citizens of Alabama
+from firearms in the hands of the wrong people.
+Sincerely,
+Charlotte Vars
+Photo: Dylan Zanotti, ‘28
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: article_text | Raw label: plain text
+Confidence: 0.375
+Box: [766, 848, 1359, 3975]
+Crop: data/output_poc/run_20260611_181207/crops/page_002/page_002_r003_article_text_conf_0p37.png
+Should OCR: True
+OCR confidence: 92.69
+
+April 19th. The movement
+emphasizes nonviolence, in-
+clusivity, and a commitment to
+resolving conflicts in states and
+organizations through discus-
+sion and collaboration.
+At the Birmingham protest on
+April 19th, a decently sized
+crowd gathered to listen to local
+activists before engaging in a
+walk around the park. Chants
+during this march rallied against
+fascism, cheered for the first
+amendment rights that the
+protest represented, and called
+for the removal of President
+Trump from office. Following
+the march, the organizers ral-
+lied the crowd with several call
+and response chants (calling for
+similar changes as the march’s
+chants) and informed attendees
+of the protests of what upcom-
+ing events to look out for.
+As previously stated, 5050 1 is
+a grassroots move ment, which
+means that it has no strong cen-
+tral organization to promote it-
+self, but resources to learn more
+are available. Information can be
+found on Instagram on the page
+(@5050 | movement, and local
+information can be found on
+@50501_bham. Off of social
+media, individuals can join their
+mailing list by submitting their
+email on the movement’s main
+website fiftyfifty.one.
+90501 represents the many
+Americans discontent with the
+Trump administration’s choices,
+and the numbers at their demon-
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: article_text | Raw label: plain text
+Confidence: 0.291
+Box: [1385, 1020, 2614, 1426]
+Crop: data/output_poc/run_20260611_181207/crops/page_002/page_002_r004_article_text_conf_0p29.png
+Should OCR: True
+OCR confidence: 94.93
+
+An estimated 1 in 3 gun homicide perpetrators drank heavily before
+murdering their victims, and a quarter of gun suicide victims drank
+heavily before they died in a suicide. A law in Alabama making it ille-
+gal to transfer a firearm to an intoxicated person would be extremely
+beneficial to help prevent deaths across the board. Laws similar to
+this one are already in effect in 26 states, including Mississippi and
+Texas.
+
+--------------------------------------------------------------------------------
+Region: r005
+Label: article_text | Raw label: plain text
+Confidence: 0.312
+Box: [1386, 1490, 2592, 1778]
+Crop: data/output_poc/run_20260611_181207/crops/page_002/page_002_r005_article_text_conf_0p31.png
+Should OCR: True
+OCR confidence: 95.34
+
+In Alabama, and many other states, it is a crime to tattoo an intox-
+icated person (AL Code § 22-17A-2), so the fact that it isn’t illegal
+to transfer a firearm to an intoxicated person is deeply concerning.
+Bartenders can also be sued for selling alcohol to an intoxicated
+person, so why shouldn’t a gun dealer be able to?
+
+--------------------------------------------------------------------------------
+Region: r006
+Label: article_text | Raw label: plain text
+Confidence: 0.547
+Box: [122, 1632, 724, 3987]
+Crop: data/output_poc/run_20260611_181207/crops/page_002/page_002_r006_article_text_conf_0p55.png
+Should OCR: True
+OCR confidence: 93.64
+
+IWELOUVUILICTIL.
+Duncan Hotpitcu ‘26
+n April 19th, 2025,
+America erupted in
+nonviolent protest.
+These protests, which fell on the
+anniversary of the beginning of
+The Revolutionary War, came
+as areaction to President Don-
+ald Trump’s repeated attempts
+to circumvent conventional
+processes of government for
+the purposes of advancing his
+political goals. The mantra of
+these protests was “no kings,”
+aresponse to the actions of
+the president which many have
+deemed unconstitutional and,
+in some cases, borderline au-
+thoritarian. The events of April
+19th were by far some of the
+most powerful demonstrations
+America has seen against the
+Trump Administration so far,
+so the question must be asked:
+who (or what) was behind these
+protests?
+50501, agrassroots move-
+ment, found its start in the
+t/50501 subreddit, where
+users shared the common goal
+of having 50 protests in 50
+states with 1 unified movement
+(hence the name). Its first major
+organization was on February
+oth, 2025, where the decentral-
+ized group ended up organizing
+80 peaceful protests in all 50
+states. Since then, members of
+the movement have organized
+
+--------------------------------------------------------------------------------
+Region: r007
+Label: article_text | Raw label: plain text
+Confidence: 0.529
+Box: [1386, 1837, 2619, 2187]
+Crop: data/output_poc/run_20260611_181207/crops/page_002/page_002_r007_article_text_conf_0p53.png
+Should OCR: True
+OCR confidence: 94.91
+
+The devastating case of Deborah Kitchen is one of many examples
+proving that we need this law. Kitchen’s ex-boyfriend consumed 24
+beers and 25 shots of whiskey. A store clerk had to fill out the federal
+firearm registration form for him because he was so intoxicated. He
+purchased the rifle just halfan hour before he shot Kitchen and left
+her paralyzed from the neck down.
+
+--------------------------------------------------------------------------------
+Region: r008
+Label: article_text | Raw label: plain text
+Confidence: 0.830
+Box: [1385, 2247, 2625, 2772]
+Crop: data/output_poc/run_20260611_181207/crops/page_002/page_002_r008_article_text_conf_0p83.png
+Should OCR: True
+OCR confidence: 94.47
+
+Kathryn Laumer, an Alabama citizen’s story is yet another key
+instance proving why this law is necessary. Laumer was present at
+the Saint Stephen’s Episcopal Church shooting on June 16, 2022,
+and she had severe PTSD from it. After 15 years of sobriety, drinking
+to cope was her last resort. While intoxicated, Laumer purchased
+agun in an attempt to kill herself three different times. Similar to
+Kitchen’s ex-boyfriend, Laumer needed assistance with loading
+and filling out the forms for the gun, assistance that was given to her
+without hesitation by the gun dealer.
+
+--------------------------------------------------------------------------------
+Region: r009
+Label: article_text | Raw label: plain text
+Confidence: 0.755
+Box: [1385, 2830, 2619, 3298]
+Crop: data/output_poc/run_20260611_181207/crops/page_002/page_002_r009_article_text_conf_0p75.png
+Should OCR: True
+OCR confidence: 95.18
+
+These devastating stories are a few of the many. Alabama is in dire
+need of this bill. Luckily for you, it already exists. Bill HB-150 is
+a bill that | have been working on since the summer of 2024, and
+it has been introduced in the House of Representatives. This bill
+states that it is a Class A Misdemeanor to intentionally, knowingly,
+or recklessly transfer a firearm, ammunition, or other deadly weapon
+to any person who is intoxicated. Unfortunately, the next steps have
+not been taken in order for you to sign this bill into a law.
+
+--------------------------------------------------------------------------------
+Region: r010
+Label: article_text | Raw label: plain text
+Confidence: 0.425
+Box: [757, 2910, 1364, 3731]
+Crop: data/output_poc/run_20260611_181207/crops/page_002/page_002_r010_article_text_conf_0p42.png
+Should OCR: True
+OCR confidence: 89.35
+
+As previously stated, 5050 1 is
+a grassroots move ment, which
+means that it has no strong cen-
+tral organization to promote it-
+self, but resources to learn more
+are available. Information can be
+found on Instagram on the page
+(@5050 | movement, and local
+information can be found on
+(@50501_bham. Off of social
+media, individuals can join their
+mailing list by submitting their
+email on the movement’s main
+
+--------------------------------------------------------------------------------
+Region: r011
+Label: article_text | Raw label: plain text
+Confidence: 0.392
+Box: [1385, 3355, 2613, 3590]
+Crop: data/output_poc/run_20260611_181207/crops/page_002/page_002_r011_article_text_conf_0p39.png
+Should OCR: True
+OCR confidence: 93.49
+
+All of this to say, please urge the Public Safety Committee to take
+up this bill. [ hope that you will take this into consideration and that
+you understand the dire need for protecting the citizens of Alabama
+from firearms in the hands of the wrong people.
+
+--------------------------------------------------------------------------------
+Region: r012
+Label: article_text | Raw label: plain text
+Confidence: 0.442
+Box: [1382, 3646, 1662, 3760]
+Crop: data/output_poc/run_20260611_181207/crops/page_002/page_002_r012_article_text_conf_0p44.png
+Should OCR: True
+OCR confidence: 93.67
+
+Sincerely,
+Charlotte Vars
+
+--------------------------------------------------------------------------------
+Region: r013
+Label: article_text | Raw label: plain text
+Confidence: 0.387
+Box: [761, 3738, 1364, 4033]
+Crop: data/output_poc/run_20260611_181207/crops/page_002/page_002_r013_article_text_conf_0p39.png
+Should OCR: True
+OCR confidence: 93.27
+
+90501 represents the many
+Americans discontent with the
+Trump administration’s choices,
+and the numbers at their demon-
+strations only continue to grow.
+
+--------------------------------------------------------------------------------
+Region: r014
+Label: article_text | Raw label: plain text
+Confidence: 0.203
+Box: [1386, 3879, 1856, 3937]
+Crop: data/output_poc/run_20260611_181207/crops/page_002/page_002_r014_article_text_conf_0p20.png
+Should OCR: True
+OCR confidence: 91.0
+
+Photo: Dylan Zanotti, ‘28

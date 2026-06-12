@@ -1,0 +1,5425 @@
+{
+  "page": {
+    "page_id": "issue_test_p006",
+    "issue_id": "issue_test",
+    "page_number": 6,
+    "source_path": "data/input/sample.pdf",
+    "source_type": "pdf",
+    "rendered_image_path": "data/output_poc/run_20260611_180246/rendered_pages/page_006.png",
+    "rendered_width": 2500,
+    "rendered_height": 3250,
+    "render_dpi": 250,
+    "rotation": 0,
+    "warnings": []
+  },
+  "detector_config": {
+    "detector_name": "doclayout_yolo",
+    "use_mock_detector": false,
+    "allow_mock_fallback": false,
+    "doclayout_model_path": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+    "doclayout_hf_repo": "juliozhao/DocLayout-YOLO-DocStructBench",
+    "device": "cpu",
+    "img_size": 1024,
+    "confidence_threshold": 0.2,
+    "min_box_area_px": 200,
+    "nms_iou_threshold": 0.85
+  },
+  "ocr_config": {
+    "ocr_enabled": true,
+    "ocr_engine": "tesseract",
+    "ocr_lang": "eng",
+    "ocr_skip_labels": [
+      "image",
+      "separator"
+    ],
+    "ocr_on_unknown": true
+  },
+  "regions": [
+    {
+      "region_id": "r001",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "abandon",
+      "mapped_label": "unknown",
+      "confidence": 0.9003598093986511,
+      "bbox_xyxy_pixels": [
+        230,
+        266,
+        361,
+        299
+      ],
+      "bbox_xyxy_normalized": [
+        0.092,
+        0.081846,
+        0.1444,
+        0.092
+      ],
+      "reading_order": 1,
+      "warnings": []
+    },
+    {
+      "region_id": "r002",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "abandon",
+      "mapped_label": "unknown",
+      "confidence": 0.902208149433136,
+      "bbox_xyxy_pixels": [
+        1108,
+        265,
+        1349,
+        303
+      ],
+      "bbox_xyxy_normalized": [
+        0.4432,
+        0.081538,
+        0.5396,
+        0.093231
+      ],
+      "reading_order": 2,
+      "warnings": []
+    },
+    {
+      "region_id": "r003",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "abandon",
+      "mapped_label": "unknown",
+      "confidence": 0.8830806016921997,
+      "bbox_xyxy_pixels": [
+        2010,
+        272,
+        2304,
+        306
+      ],
+      "bbox_xyxy_normalized": [
+        0.804,
+        0.083692,
+        0.9216,
+        0.094154
+      ],
+      "reading_order": 3,
+      "warnings": []
+    },
+    {
+      "region_id": "r004",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.5101547241210938,
+      "bbox_xyxy_pixels": [
+        201,
+        334,
+        991,
+        380
+      ],
+      "bbox_xyxy_normalized": [
+        0.0804,
+        0.102769,
+        0.3964,
+        0.116923
+      ],
+      "reading_order": 4,
+      "warnings": []
+    },
+    {
+      "region_id": "r005",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.8927600383758545,
+      "bbox_xyxy_pixels": [
+        1295,
+        352,
+        2315,
+        479
+      ],
+      "bbox_xyxy_normalized": [
+        0.518,
+        0.108308,
+        0.926,
+        0.147385
+      ],
+      "reading_order": 5,
+      "warnings": []
+    },
+    {
+      "region_id": "r006",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9490000605583191,
+      "bbox_xyxy_pixels": [
+        205,
+        393,
+        1221,
+        519
+      ],
+      "bbox_xyxy_normalized": [
+        0.082,
+        0.120923,
+        0.4884,
+        0.159692
+      ],
+      "reading_order": 6,
+      "warnings": []
+    },
+    {
+      "region_id": "r007",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9701162576675415,
+      "bbox_xyxy_pixels": [
+        200,
+        521,
+        1220,
+        814
+      ],
+      "bbox_xyxy_normalized": [
+        0.08,
+        0.160308,
+        0.488,
+        0.250462
+      ],
+      "reading_order": 7,
+      "warnings": []
+    },
+    {
+      "region_id": "r008",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9486572742462158,
+      "bbox_xyxy_pixels": [
+        1296,
+        480,
+        2318,
+        813
+      ],
+      "bbox_xyxy_normalized": [
+        0.5184,
+        0.147692,
+        0.9272,
+        0.250154
+      ],
+      "reading_order": 8,
+      "warnings": []
+    },
+    {
+      "region_id": "r009",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9532100558280945,
+      "bbox_xyxy_pixels": [
+        201,
+        817,
+        1219,
+        983
+      ],
+      "bbox_xyxy_normalized": [
+        0.0804,
+        0.251385,
+        0.4876,
+        0.302462
+      ],
+      "reading_order": 9,
+      "warnings": []
+    },
+    {
+      "region_id": "r010",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9469624161720276,
+      "bbox_xyxy_pixels": [
+        1297,
+        818,
+        2316,
+        945
+      ],
+      "bbox_xyxy_normalized": [
+        0.5188,
+        0.251692,
+        0.9264,
+        0.290769
+      ],
+      "reading_order": 10,
+      "warnings": []
+    },
+    {
+      "region_id": "r011",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.8601225018501282,
+      "bbox_xyxy_pixels": [
+        304,
+        982,
+        544,
+        1022
+      ],
+      "bbox_xyxy_normalized": [
+        0.1216,
+        0.302154,
+        0.2176,
+        0.314462
+      ],
+      "reading_order": 11,
+      "warnings": []
+    },
+    {
+      "region_id": "r012",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "title",
+      "mapped_label": "headline",
+      "confidence": 0.21793164312839508,
+      "bbox_xyxy_pixels": [
+        1550,
+        1059,
+        2061,
+        1190
+      ],
+      "bbox_xyxy_normalized": [
+        0.62,
+        0.325846,
+        0.8244,
+        0.366154
+      ],
+      "reading_order": 12,
+      "warnings": []
+    },
+    {
+      "region_id": "r013",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.96927410364151,
+      "bbox_xyxy_pixels": [
+        200,
+        1106,
+        1222,
+        1360
+      ],
+      "bbox_xyxy_normalized": [
+        0.08,
+        0.340308,
+        0.4888,
+        0.418462
+      ],
+      "reading_order": 13,
+      "warnings": []
+    },
+    {
+      "region_id": "r014",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.2051539272069931,
+      "bbox_xyxy_pixels": [
+        1548,
+        1147,
+        2063,
+        1189
+      ],
+      "bbox_xyxy_normalized": [
+        0.6192,
+        0.352923,
+        0.8252,
+        0.365846
+      ],
+      "reading_order": 14,
+      "warnings": []
+    },
+    {
+      "region_id": "r015",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.6781913042068481,
+      "bbox_xyxy_pixels": [
+        1483,
+        1229,
+        2124,
+        1274
+      ],
+      "bbox_xyxy_normalized": [
+        0.5932,
+        0.378154,
+        0.8496,
+        0.392
+      ],
+      "reading_order": 15,
+      "warnings": []
+    },
+    {
+      "region_id": "r016",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.83722984790802,
+      "bbox_xyxy_pixels": [
+        1295,
+        1315,
+        2320,
+        1400
+      ],
+      "bbox_xyxy_normalized": [
+        0.518,
+        0.404615,
+        0.928,
+        0.430769
+      ],
+      "reading_order": 16,
+      "warnings": []
+    },
+    {
+      "region_id": "r017",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.9714974164962769,
+      "bbox_xyxy_pixels": [
+        199,
+        1437,
+        1222,
+        1861
+      ],
+      "bbox_xyxy_normalized": [
+        0.0796,
+        0.442154,
+        0.4888,
+        0.572615
+      ],
+      "reading_order": 17,
+      "warnings": []
+    },
+    {
+      "region_id": "r018",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.24172838032245636,
+      "bbox_xyxy_pixels": [
+        431,
+        1396,
+        460,
+        1425
+      ],
+      "bbox_xyxy_normalized": [
+        0.1724,
+        0.429538,
+        0.184,
+        0.438462
+      ],
+      "reading_order": 18,
+      "warnings": []
+    },
+    {
+      "region_id": "r019",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.8504092693328857,
+      "bbox_xyxy_pixels": [
+        1295,
+        1439,
+        2319,
+        1569
+      ],
+      "bbox_xyxy_normalized": [
+        0.518,
+        0.442769,
+        0.9276,
+        0.482769
+      ],
+      "reading_order": 19,
+      "warnings": []
+    },
+    {
+      "region_id": "r020",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.877715528011322,
+      "bbox_xyxy_pixels": [
+        1295,
+        1608,
+        2317,
+        1695
+      ],
+      "bbox_xyxy_normalized": [
+        0.518,
+        0.494769,
+        0.9268,
+        0.521538
+      ],
+      "reading_order": 20,
+      "warnings": []
+    },
+    {
+      "region_id": "r021",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.822238564491272,
+      "bbox_xyxy_pixels": [
+        1860,
+        1734,
+        2316,
+        1779
+      ],
+      "bbox_xyxy_normalized": [
+        0.744,
+        0.533538,
+        0.9264,
+        0.547385
+      ],
+      "reading_order": 21,
+      "warnings": []
+    },
+    {
+      "region_id": "r022",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "plain text",
+      "mapped_label": "article_text",
+      "confidence": 0.7461768388748169,
+      "bbox_xyxy_pixels": [
+        1943,
+        1818,
+        2277,
+        1861
+      ],
+      "bbox_xyxy_normalized": [
+        0.7772,
+        0.559385,
+        0.9108,
+        0.572615
+      ],
+      "reading_order": 22,
+      "warnings": []
+    },
+    {
+      "region_id": "r023",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "figure",
+      "mapped_label": "image",
+      "confidence": 0.4167320728302002,
+      "bbox_xyxy_pixels": [
+        191,
+        1897,
+        2331,
+        3104
+      ],
+      "bbox_xyxy_normalized": [
+        0.0764,
+        0.583692,
+        0.9324,
+        0.955077
+      ],
+      "reading_order": 23,
+      "warnings": []
+    },
+    {
+      "region_id": "r024",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "table",
+      "mapped_label": "unknown",
+      "confidence": 0.3183509409427643,
+      "bbox_xyxy_pixels": [
+        191,
+        1897,
+        2331,
+        3104
+      ],
+      "bbox_xyxy_normalized": [
+        0.0764,
+        0.583692,
+        0.9324,
+        0.955077
+      ],
+      "reading_order": 24,
+      "warnings": []
+    },
+    {
+      "region_id": "r025",
+      "page_id": "issue_test_p006",
+      "detector_name": "doclayout_yolo",
+      "detector_version": "/Users/fashen/.cache/huggingface/hub/models--juliozhao--DocLayout-YOLO-DocStructBench/snapshots/8c3299a30b8ff29a1503c4431b035b93220f7b11/doclayout_yolo_docstructbench_imgsz1024.pt",
+      "raw_label": "title",
+      "mapped_label": "headline",
+      "confidence": 0.25727367401123047,
+      "bbox_xyxy_pixels": [
+        519,
+        1959,
+        978,
+        2127
+      ],
+      "bbox_xyxy_normalized": [
+        0.2076,
+        0.602769,
+        0.3912,
+        0.654462
+      ],
+      "reading_order": 25,
+      "warnings": []
+    }
+  ],
+  "crops": [
+    {
+      "crop_id": "c_r001",
+      "region_id": "r001",
+      "page_id": "issue_test_p006",
+      "mapped_label": "unknown",
+      "original_bbox_xyxy_pixels": [
+        230,
+        266,
+        361,
+        299
+      ],
+      "padded_bbox_xyxy_pixels": [
+        218,
+        254,
+        373,
+        311
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        218,
+        254,
+        373,
+        311
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r001_unknown_conf_0p90.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r002",
+      "region_id": "r002",
+      "page_id": "issue_test_p006",
+      "mapped_label": "unknown",
+      "original_bbox_xyxy_pixels": [
+        1108,
+        265,
+        1349,
+        303
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1096,
+        253,
+        1361,
+        315
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1096,
+        253,
+        1361,
+        315
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r002_unknown_conf_0p90.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r003",
+      "region_id": "r003",
+      "page_id": "issue_test_p006",
+      "mapped_label": "unknown",
+      "original_bbox_xyxy_pixels": [
+        2010,
+        272,
+        2304,
+        306
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1998,
+        260,
+        2316,
+        318
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1998,
+        260,
+        2316,
+        318
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r003_unknown_conf_0p88.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r004",
+      "region_id": "r004",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        201,
+        334,
+        991,
+        380
+      ],
+      "padded_bbox_xyxy_pixels": [
+        187,
+        320,
+        1005,
+        394
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        187,
+        320,
+        1005,
+        394
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r004_article_text_conf_0p51.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r005",
+      "region_id": "r005",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1295,
+        352,
+        2315,
+        479
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1281,
+        338,
+        2329,
+        493
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1281,
+        338,
+        2329,
+        493
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r005_article_text_conf_0p89.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r006",
+      "region_id": "r006",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        205,
+        393,
+        1221,
+        519
+      ],
+      "padded_bbox_xyxy_pixels": [
+        191,
+        379,
+        1235,
+        533
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        191,
+        379,
+        1235,
+        533
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r006_article_text_conf_0p95.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r007",
+      "region_id": "r007",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        200,
+        521,
+        1220,
+        814
+      ],
+      "padded_bbox_xyxy_pixels": [
+        186,
+        507,
+        1234,
+        828
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        186,
+        507,
+        1234,
+        828
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r007_article_text_conf_0p97.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r008",
+      "region_id": "r008",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1296,
+        480,
+        2318,
+        813
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1282,
+        466,
+        2332,
+        827
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1282,
+        466,
+        2332,
+        827
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r008_article_text_conf_0p95.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r009",
+      "region_id": "r009",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        201,
+        817,
+        1219,
+        983
+      ],
+      "padded_bbox_xyxy_pixels": [
+        187,
+        803,
+        1233,
+        997
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        187,
+        803,
+        1233,
+        997
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r009_article_text_conf_0p95.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r010",
+      "region_id": "r010",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1297,
+        818,
+        2316,
+        945
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1283,
+        804,
+        2330,
+        959
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1283,
+        804,
+        2330,
+        959
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r010_article_text_conf_0p95.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r011",
+      "region_id": "r011",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        304,
+        982,
+        544,
+        1022
+      ],
+      "padded_bbox_xyxy_pixels": [
+        290,
+        968,
+        558,
+        1036
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        290,
+        968,
+        558,
+        1036
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r011_article_text_conf_0p86.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r012",
+      "region_id": "r012",
+      "page_id": "issue_test_p006",
+      "mapped_label": "headline",
+      "original_bbox_xyxy_pixels": [
+        1550,
+        1059,
+        2061,
+        1190
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1540,
+        1049,
+        2071,
+        1200
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1540,
+        1049,
+        2071,
+        1200
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r012_headline_conf_0p22.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r013",
+      "region_id": "r013",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        200,
+        1106,
+        1222,
+        1360
+      ],
+      "padded_bbox_xyxy_pixels": [
+        186,
+        1092,
+        1236,
+        1374
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        186,
+        1092,
+        1236,
+        1374
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r013_article_text_conf_0p97.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r014",
+      "region_id": "r014",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1548,
+        1147,
+        2063,
+        1189
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1534,
+        1133,
+        2077,
+        1203
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1534,
+        1133,
+        2077,
+        1203
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r014_article_text_conf_0p21.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r015",
+      "region_id": "r015",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1483,
+        1229,
+        2124,
+        1274
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1469,
+        1215,
+        2138,
+        1288
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1469,
+        1215,
+        2138,
+        1288
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r015_article_text_conf_0p68.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r016",
+      "region_id": "r016",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1295,
+        1315,
+        2320,
+        1400
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1281,
+        1301,
+        2334,
+        1414
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1281,
+        1301,
+        2334,
+        1414
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r016_article_text_conf_0p84.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r017",
+      "region_id": "r017",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        199,
+        1437,
+        1222,
+        1861
+      ],
+      "padded_bbox_xyxy_pixels": [
+        185,
+        1423,
+        1236,
+        1875
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        185,
+        1423,
+        1236,
+        1875
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r017_article_text_conf_0p97.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r018",
+      "region_id": "r018",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        431,
+        1396,
+        460,
+        1425
+      ],
+      "padded_bbox_xyxy_pixels": [
+        417,
+        1382,
+        474,
+        1439
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        417,
+        1382,
+        474,
+        1439
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r018_article_text_conf_0p24.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r019",
+      "region_id": "r019",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1295,
+        1439,
+        2319,
+        1569
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1281,
+        1425,
+        2333,
+        1583
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1281,
+        1425,
+        2333,
+        1583
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r019_article_text_conf_0p85.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r020",
+      "region_id": "r020",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1295,
+        1608,
+        2317,
+        1695
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1281,
+        1594,
+        2331,
+        1709
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1281,
+        1594,
+        2331,
+        1709
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r020_article_text_conf_0p88.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r021",
+      "region_id": "r021",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1860,
+        1734,
+        2316,
+        1779
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1846,
+        1720,
+        2330,
+        1793
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1846,
+        1720,
+        2330,
+        1793
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r021_article_text_conf_0p82.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r022",
+      "region_id": "r022",
+      "page_id": "issue_test_p006",
+      "mapped_label": "article_text",
+      "original_bbox_xyxy_pixels": [
+        1943,
+        1818,
+        2277,
+        1861
+      ],
+      "padded_bbox_xyxy_pixels": [
+        1929,
+        1804,
+        2291,
+        1875
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        1929,
+        1804,
+        2291,
+        1875
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r022_article_text_conf_0p75.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r023",
+      "region_id": "r023",
+      "page_id": "issue_test_p006",
+      "mapped_label": "image",
+      "original_bbox_xyxy_pixels": [
+        191,
+        1897,
+        2331,
+        3104
+      ],
+      "padded_bbox_xyxy_pixels": [
+        173,
+        1879,
+        2349,
+        3122
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        173,
+        1879,
+        2349,
+        3122
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r023_image_conf_0p42.png",
+      "should_ocr": false,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r024",
+      "region_id": "r024",
+      "page_id": "issue_test_p006",
+      "mapped_label": "unknown",
+      "original_bbox_xyxy_pixels": [
+        191,
+        1897,
+        2331,
+        3104
+      ],
+      "padded_bbox_xyxy_pixels": [
+        179,
+        1885,
+        2343,
+        3116
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        179,
+        1885,
+        2343,
+        3116
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r024_unknown_conf_0p32.png",
+      "should_ocr": true,
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r025",
+      "region_id": "r025",
+      "page_id": "issue_test_p006",
+      "mapped_label": "headline",
+      "original_bbox_xyxy_pixels": [
+        519,
+        1959,
+        978,
+        2127
+      ],
+      "padded_bbox_xyxy_pixels": [
+        509,
+        1949,
+        988,
+        2137
+      ],
+      "clipped_bbox_xyxy_pixels": [
+        509,
+        1949,
+        988,
+        2137
+      ],
+      "crop_image_path": "data/output_poc/run_20260611_180246/crops/page_006/page_006_r025_headline_conf_0p26.png",
+      "should_ocr": true,
+      "warnings": []
+    }
+  ],
+  "ocr_results": [
+    {
+      "crop_id": "c_r001",
+      "region_id": "r001",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Page 6\n",
+      "clean_text": "Page 6",
+      "mean_confidence": 94.0,
+      "word_boxes": [
+        {
+          "text": "Page",
+          "conf": 94.0,
+          "left": 16,
+          "top": 15,
+          "width": 79,
+          "height": 36
+        },
+        {
+          "text": "6",
+          "conf": 94.0,
+          "left": 120,
+          "top": 18,
+          "width": 17,
+          "height": 24
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r002",
+      "region_id": "r002",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "The JSSINEO\n",
+      "clean_text": "The JSSINEO",
+      "mean_confidence": 57.0,
+      "word_boxes": [
+        {
+          "text": "The",
+          "conf": 69.0,
+          "left": 16,
+          "top": 19,
+          "width": 59,
+          "height": 25
+        },
+        {
+          "text": "JSSINEO",
+          "conf": 45.0,
+          "left": 107,
+          "top": 19,
+          "width": 139,
+          "height": 32
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r003",
+      "region_id": "r003",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "December 1958\n",
+      "clean_text": "December 1958",
+      "mean_confidence": 54.0,
+      "word_boxes": [
+        {
+          "text": "December",
+          "conf": 54.0,
+          "left": 18,
+          "top": 15,
+          "width": 166,
+          "height": 26
+        },
+        {
+          "text": "1958",
+          "conf": 54.0,
+          "left": 216,
+          "top": 16,
+          "width": 74,
+          "height": 35
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r004",
+      "region_id": "r004",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "SMOKE SIGNALS = Continued from page 3\n",
+      "clean_text": "SMOKE SIGNALS = Continued from page 3",
+      "mean_confidence": 88.29,
+      "word_boxes": [
+        {
+          "text": "SMOKE",
+          "conf": 94.0,
+          "left": 24,
+          "top": 22,
+          "width": 101,
+          "height": 25
+        },
+        {
+          "text": "SIGNALS",
+          "conf": 94.0,
+          "left": 150,
+          "top": 22,
+          "width": 142,
+          "height": 25
+        },
+        {
+          "text": "=",
+          "conf": 47.0,
+          "left": 317,
+          "top": 36,
+          "width": 18,
+          "height": 5
+        },
+        {
+          "text": "Continued",
+          "conf": 96.0,
+          "left": 359,
+          "top": 23,
+          "width": 185,
+          "height": 26
+        },
+        {
+          "text": "from",
+          "conf": 95.0,
+          "left": 574,
+          "top": 24,
+          "width": 77,
+          "height": 24
+        },
+        {
+          "text": "page",
+          "conf": 96.0,
+          "left": 676,
+          "top": 31,
+          "width": 79,
+          "height": 26
+        },
+        {
+          "text": "3",
+          "conf": 96.0,
+          "left": 781,
+          "top": 25,
+          "width": 16,
+          "height": 25
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r005",
+      "region_id": "r005",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "The present Comhissioner of Recreation,\nMM. BD. Smith IV, has received acclaim from many\nquarters for his unique, well—carried-out dances,\n\nnd i\n",
+      "clean_text": "The present Comhissioner of Recreation,\nMM. BD. Smith IV, has received acclaim from many\nquarters for his unique, well—carried-out dances,\nnd i",
+      "mean_confidence": 74.55,
+      "word_boxes": [
+        {
+          "text": "The",
+          "conf": 94.0,
+          "left": 126,
+          "top": 20,
+          "width": 61,
+          "height": 26
+        },
+        {
+          "text": "present",
+          "conf": 91.0,
+          "left": 232,
+          "top": 21,
+          "width": 141,
+          "height": 34
+        },
+        {
+          "text": "Comhissioner",
+          "conf": 62.0,
+          "left": 419,
+          "top": 20,
+          "width": 250,
+          "height": 28
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 715,
+          "top": 24,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "Recreation,",
+          "conf": 96.0,
+          "left": 797,
+          "top": 24,
+          "width": 227,
+          "height": 33
+        },
+        {
+          "text": "MM.",
+          "conf": 9.0,
+          "left": 18,
+          "top": 64,
+          "width": 37,
+          "height": 24
+        },
+        {
+          "text": "BD.",
+          "conf": 51.0,
+          "left": 81,
+          "top": 63,
+          "width": 38,
+          "height": 26
+        },
+        {
+          "text": "Smith",
+          "conf": 95.0,
+          "left": 146,
+          "top": 62,
+          "width": 101,
+          "height": 26
+        },
+        {
+          "text": "IV,",
+          "conf": 55.0,
+          "left": 279,
+          "top": 64,
+          "width": 50,
+          "height": 32
+        },
+        {
+          "text": "has",
+          "conf": 93.0,
+          "left": 379,
+          "top": 64,
+          "width": 59,
+          "height": 25
+        },
+        {
+          "text": "received",
+          "conf": 96.0,
+          "left": 464,
+          "top": 63,
+          "width": 162,
+          "height": 26
+        },
+        {
+          "text": "acclaim",
+          "conf": 83.0,
+          "left": 654,
+          "top": 64,
+          "width": 143,
+          "height": 26
+        },
+        {
+          "text": "from",
+          "conf": 83.0,
+          "left": 846,
+          "top": 67,
+          "width": 78,
+          "height": 24
+        },
+        {
+          "text": "many",
+          "conf": 96.0,
+          "left": 946,
+          "top": 73,
+          "width": 81,
+          "height": 28
+        },
+        {
+          "text": "quarters",
+          "conf": 94.0,
+          "left": 22,
+          "top": 106,
+          "width": 163,
+          "height": 49
+        },
+        {
+          "text": "for",
+          "conf": 96.0,
+          "left": 215,
+          "top": 106,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "his",
+          "conf": 96.0,
+          "left": 285,
+          "top": 83,
+          "width": 53,
+          "height": 72
+        },
+        {
+          "text": "unique,",
+          "conf": 96.0,
+          "left": 357,
+          "top": 104,
+          "width": 141,
+          "height": 51
+        },
+        {
+          "text": "well—carried-out",
+          "conf": 19.0,
+          "left": 525,
+          "top": 105,
+          "width": 332,
+          "height": 50
+        },
+        {
+          "text": "dances,",
+          "conf": 74.0,
+          "left": 876,
+          "top": 109,
+          "width": 147,
+          "height": 46
+        },
+        {
+          "text": "nd",
+          "conf": 37.0,
+          "left": 189,
+          "top": 148,
+          "width": 15,
+          "height": 7
+        },
+        {
+          "text": "i",
+          "conf": 29.0,
+          "left": 380,
+          "top": 148,
+          "width": 37,
+          "height": 7
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r006",
+      "region_id": "r006",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Quite a distinction has been awarded the\nJunior class! For the first time, the |!Ith grade\nhas extended lights-out!\n",
+      "clean_text": "Quite a distinction has been awarded the\nJunior class! For the first time, the |!Ith grade\nhas extended lights-out!",
+      "mean_confidence": 88.21,
+      "word_boxes": [
+        {
+          "text": "Quite",
+          "conf": 96.0,
+          "left": 122,
+          "top": 20,
+          "width": 103,
+          "height": 32
+        },
+        {
+          "text": "a",
+          "conf": 96.0,
+          "left": 251,
+          "top": 29,
+          "width": 15,
+          "height": 17
+        },
+        {
+          "text": "distinction",
+          "conf": 95.0,
+          "left": 292,
+          "top": 20,
+          "width": 226,
+          "height": 26
+        },
+        {
+          "text": "has",
+          "conf": 95.0,
+          "left": 566,
+          "top": 23,
+          "width": 58,
+          "height": 25
+        },
+        {
+          "text": "been",
+          "conf": 93.0,
+          "left": 672,
+          "top": 23,
+          "width": 76,
+          "height": 24
+        },
+        {
+          "text": "awarded",
+          "conf": 93.0,
+          "left": 798,
+          "top": 23,
+          "width": 140,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 95.0,
+          "left": 967,
+          "top": 23,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "Junior",
+          "conf": 96.0,
+          "left": 21,
+          "top": 61,
+          "width": 119,
+          "height": 25
+        },
+        {
+          "text": "class!",
+          "conf": 92.0,
+          "left": 166,
+          "top": 62,
+          "width": 117,
+          "height": 26
+        },
+        {
+          "text": "For",
+          "conf": 95.0,
+          "left": 332,
+          "top": 62,
+          "width": 60,
+          "height": 26
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 421,
+          "top": 63,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "first",
+          "conf": 96.0,
+          "left": 506,
+          "top": 63,
+          "width": 95,
+          "height": 26
+        },
+        {
+          "text": "time,",
+          "conf": 96.0,
+          "left": 631,
+          "top": 63,
+          "width": 90,
+          "height": 32
+        },
+        {
+          "text": "the",
+          "conf": 93.0,
+          "left": 747,
+          "top": 64,
+          "width": 52,
+          "height": 25
+        },
+        {
+          "text": "|!Ith",
+          "conf": 46.0,
+          "left": 824,
+          "top": 63,
+          "width": 72,
+          "height": 26
+        },
+        {
+          "text": "grade",
+          "conf": 96.0,
+          "left": 924,
+          "top": 65,
+          "width": 100,
+          "height": 33
+        },
+        {
+          "text": "has",
+          "conf": 95.0,
+          "left": 19,
+          "top": 104,
+          "width": 58,
+          "height": 26
+        },
+        {
+          "text": "extended",
+          "conf": 92.0,
+          "left": 103,
+          "top": 104,
+          "width": 163,
+          "height": 26
+        },
+        {
+          "text": "lights-out!",
+          "conf": 20.0,
+          "left": 298,
+          "top": 103,
+          "width": 215,
+          "height": 35
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r007",
+      "region_id": "r007",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "With extra-curricular activities taking so\nmuch afternoon and evening free time, the Juniors\nfelt that an occasional lights-out extension\nwould benefit their scholastic achievement.\nThey also felt that having a choice of working\nlate or going to bed would help them develop\nmore responsible study habits.\n\nan\n",
+      "clean_text": "With extra-curricular activities taking so\nmuch afternoon and evening free time, the Juniors\nfelt that an occasional lights-out extension\nwould benefit their scholastic achievement.\nThey also felt that having a choice of working\nlate or going to bed would help them develop\nmore responsible study habits.\nan",
+      "mean_confidence": 87.53,
+      "word_boxes": [
+        {
+          "text": "With",
+          "conf": 96.0,
+          "left": 127,
+          "top": 18,
+          "width": 80,
+          "height": 25
+        },
+        {
+          "text": "extra-curricular",
+          "conf": 92.0,
+          "left": 235,
+          "top": 19,
+          "width": 330,
+          "height": 27
+        },
+        {
+          "text": "activities",
+          "conf": 93.0,
+          "left": 592,
+          "top": 19,
+          "width": 205,
+          "height": 27
+        },
+        {
+          "text": "taking",
+          "conf": 94.0,
+          "left": 847,
+          "top": 20,
+          "width": 118,
+          "height": 35
+        },
+        {
+          "text": "so",
+          "conf": 96.0,
+          "left": 991,
+          "top": 29,
+          "width": 37,
+          "height": 18
+        },
+        {
+          "text": "much",
+          "conf": 96.0,
+          "left": 20,
+          "top": 62,
+          "width": 80,
+          "height": 24
+        },
+        {
+          "text": "afternoon",
+          "conf": 95.0,
+          "left": 129,
+          "top": 61,
+          "width": 183,
+          "height": 25
+        },
+        {
+          "text": "and",
+          "conf": 95.0,
+          "left": 340,
+          "top": 64,
+          "width": 56,
+          "height": 23
+        },
+        {
+          "text": "evening",
+          "conf": 96.0,
+          "left": 424,
+          "top": 61,
+          "width": 142,
+          "height": 35
+        },
+        {
+          "text": "free",
+          "conf": 0.0,
+          "left": 595,
+          "top": 63,
+          "width": 74,
+          "height": 25
+        },
+        {
+          "text": "time,",
+          "conf": 0.0,
+          "left": 689,
+          "top": 62,
+          "width": 83,
+          "height": 33
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 803,
+          "top": 63,
+          "width": 56,
+          "height": 26
+        },
+        {
+          "text": "Juniors",
+          "conf": 96.0,
+          "left": 887,
+          "top": 63,
+          "width": 140,
+          "height": 27
+        },
+        {
+          "text": "felt",
+          "conf": 73.0,
+          "left": 26,
+          "top": 102,
+          "width": 73,
+          "height": 25
+        },
+        {
+          "text": "that",
+          "conf": 73.0,
+          "left": 151,
+          "top": 103,
+          "width": 75,
+          "height": 26
+        },
+        {
+          "text": "an",
+          "conf": 90.0,
+          "left": 276,
+          "top": 110,
+          "width": 35,
+          "height": 19
+        },
+        {
+          "text": "occasional",
+          "conf": 86.0,
+          "left": 337,
+          "top": 104,
+          "width": 201,
+          "height": 26
+        },
+        {
+          "text": "lights-out",
+          "conf": 82.0,
+          "left": 597,
+          "top": 104,
+          "width": 197,
+          "height": 34
+        },
+        {
+          "text": "extension",
+          "conf": 96.0,
+          "left": 843,
+          "top": 105,
+          "width": 183,
+          "height": 27
+        },
+        {
+          "text": "would",
+          "conf": 92.0,
+          "left": 21,
+          "top": 145,
+          "width": 100,
+          "height": 25
+        },
+        {
+          "text": "benefit",
+          "conf": 92.0,
+          "left": 172,
+          "top": 144,
+          "width": 139,
+          "height": 27
+        },
+        {
+          "text": "their",
+          "conf": 88.0,
+          "left": 362,
+          "top": 145,
+          "width": 98,
+          "height": 27
+        },
+        {
+          "text": "scholastic",
+          "conf": 77.0,
+          "left": 529,
+          "top": 146,
+          "width": 205,
+          "height": 27
+        },
+        {
+          "text": "achievement.",
+          "conf": 91.0,
+          "left": 781,
+          "top": 147,
+          "width": 242,
+          "height": 28
+        },
+        {
+          "text": "They",
+          "conf": 96.0,
+          "left": 21,
+          "top": 187,
+          "width": 81,
+          "height": 33
+        },
+        {
+          "text": "also",
+          "conf": 96.0,
+          "left": 130,
+          "top": 187,
+          "width": 78,
+          "height": 26
+        },
+        {
+          "text": "felt",
+          "conf": 96.0,
+          "left": 237,
+          "top": 188,
+          "width": 74,
+          "height": 25
+        },
+        {
+          "text": "that",
+          "conf": 95.0,
+          "left": 341,
+          "top": 188,
+          "width": 75,
+          "height": 26
+        },
+        {
+          "text": "having",
+          "conf": 95.0,
+          "left": 465,
+          "top": 188,
+          "width": 121,
+          "height": 34
+        },
+        {
+          "text": "a",
+          "conf": 96.0,
+          "left": 613,
+          "top": 198,
+          "width": 15,
+          "height": 17
+        },
+        {
+          "text": "choice",
+          "conf": 94.0,
+          "left": 654,
+          "top": 189,
+          "width": 123,
+          "height": 26
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 822,
+          "top": 190,
+          "width": 36,
+          "height": 25
+        },
+        {
+          "text": "working",
+          "conf": 96.0,
+          "left": 885,
+          "top": 190,
+          "width": 142,
+          "height": 34
+        },
+        {
+          "text": "late",
+          "conf": 88.0,
+          "left": 29,
+          "top": 228,
+          "width": 73,
+          "height": 27
+        },
+        {
+          "text": "or",
+          "conf": 88.0,
+          "left": 148,
+          "top": 236,
+          "width": 39,
+          "height": 19
+        },
+        {
+          "text": "going",
+          "conf": 96.0,
+          "left": 214,
+          "top": 229,
+          "width": 98,
+          "height": 34
+        },
+        {
+          "text": "to",
+          "conf": 96.0,
+          "left": 341,
+          "top": 231,
+          "width": 34,
+          "height": 24
+        },
+        {
+          "text": "bed",
+          "conf": 95.0,
+          "left": 403,
+          "top": 231,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "would",
+          "conf": 96.0,
+          "left": 505,
+          "top": 231,
+          "width": 101,
+          "height": 25
+        },
+        {
+          "text": "help",
+          "conf": 82.0,
+          "left": 633,
+          "top": 231,
+          "width": 79,
+          "height": 34
+        },
+        {
+          "text": "them",
+          "conf": 93.0,
+          "left": 761,
+          "top": 232,
+          "width": 80,
+          "height": 25
+        },
+        {
+          "text": "develop",
+          "conf": 96.0,
+          "left": 886,
+          "top": 232,
+          "width": 141,
+          "height": 34
+        },
+        {
+          "text": "more",
+          "conf": 96.0,
+          "left": 20,
+          "top": 278,
+          "width": 82,
+          "height": 18
+        },
+        {
+          "text": "responsible",
+          "conf": 95.0,
+          "left": 129,
+          "top": 271,
+          "width": 226,
+          "height": 34
+        },
+        {
+          "text": "study",
+          "conf": 96.0,
+          "left": 382,
+          "top": 273,
+          "width": 98,
+          "height": 33
+        },
+        {
+          "text": "habits.",
+          "conf": 96.0,
+          "left": 507,
+          "top": 272,
+          "width": 138,
+          "height": 28
+        },
+        {
+          "text": "an",
+          "conf": 57.0,
+          "left": 177,
+          "top": 313,
+          "width": 28,
+          "height": 8
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r008",
+      "region_id": "r008",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "(On \"November 22, there. was a record dance in\nthe library with the theme of modern art. Dec\norations consisted of a large mobile hanging\nfrom the ceiling, and various paintings on the\nwalls, all of which characterized the theme. At\nthe end of the dance, 150 balloons cascaded down\nto the floor from above, surprising the merry—\nmakers with new color and noise.\n",
+      "clean_text": "(On \"November 22, there. was a record dance in\nthe library with the theme of modern art. Dec\norations consisted of a large mobile hanging\nfrom the ceiling, and various paintings on the\nwalls, all of which characterized the theme. At\nthe end of the dance, 150 balloons cascaded down\nto the floor from above, surprising the merry—\nmakers with new color and noise.",
+      "mean_confidence": 89.45,
+      "word_boxes": [
+        {
+          "text": "(On",
+          "conf": 49.0,
+          "left": 110,
+          "top": 0,
+          "width": 52,
+          "height": 45
+        },
+        {
+          "text": "\"November",
+          "conf": 32.0,
+          "left": 169,
+          "top": 0,
+          "width": 183,
+          "height": 58
+        },
+        {
+          "text": "22,",
+          "conf": 96.0,
+          "left": 377,
+          "top": 20,
+          "width": 56,
+          "height": 33
+        },
+        {
+          "text": "there.",
+          "conf": 57.0,
+          "left": 465,
+          "top": 0,
+          "width": 114,
+          "height": 46
+        },
+        {
+          "text": "was",
+          "conf": 96.0,
+          "left": 588,
+          "top": 27,
+          "width": 60,
+          "height": 20
+        },
+        {
+          "text": "a",
+          "conf": 95.0,
+          "left": 674,
+          "top": 29,
+          "width": 16,
+          "height": 18
+        },
+        {
+          "text": "record",
+          "conf": 93.0,
+          "left": 716,
+          "top": 23,
+          "width": 120,
+          "height": 24
+        },
+        {
+          "text": "dance",
+          "conf": 94.0,
+          "left": 863,
+          "top": 23,
+          "width": 101,
+          "height": 25
+        },
+        {
+          "text": "in",
+          "conf": 94.0,
+          "left": 994,
+          "top": 22,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 23,
+          "top": 63,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "library",
+          "conf": 92.0,
+          "left": 110,
+          "top": 62,
+          "width": 137,
+          "height": 34
+        },
+        {
+          "text": "with",
+          "conf": 92.0,
+          "left": 293,
+          "top": 62,
+          "width": 79,
+          "height": 26
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 401,
+          "top": 64,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "theme",
+          "conf": 96.0,
+          "left": 487,
+          "top": 63,
+          "width": 98,
+          "height": 25
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 610,
+          "top": 64,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "modern",
+          "conf": 96.0,
+          "left": 672,
+          "top": 65,
+          "width": 122,
+          "height": 23
+        },
+        {
+          "text": "art.",
+          "conf": 93.0,
+          "left": 822,
+          "top": 64,
+          "width": 75,
+          "height": 27
+        },
+        {
+          "text": "Dec",
+          "conf": 6.0,
+          "left": 946,
+          "top": 66,
+          "width": 81,
+          "height": 24
+        },
+        {
+          "text": "orations",
+          "conf": 91.0,
+          "left": 19,
+          "top": 103,
+          "width": 166,
+          "height": 27
+        },
+        {
+          "text": "consisted",
+          "conf": 95.0,
+          "left": 231,
+          "top": 103,
+          "width": 184,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 462,
+          "top": 105,
+          "width": 36,
+          "height": 25
+        },
+        {
+          "text": "a",
+          "conf": 76.0,
+          "left": 527,
+          "top": 112,
+          "width": 15,
+          "height": 19
+        },
+        {
+          "text": "large",
+          "conf": 76.0,
+          "left": 596,
+          "top": 105,
+          "width": 95,
+          "height": 34
+        },
+        {
+          "text": "mobile",
+          "conf": 95.0,
+          "left": 736,
+          "top": 104,
+          "width": 124,
+          "height": 27
+        },
+        {
+          "text": "hanging",
+          "conf": 96.0,
+          "left": 886,
+          "top": 105,
+          "width": 141,
+          "height": 35
+        },
+        {
+          "text": "from",
+          "conf": 96.0,
+          "left": 24,
+          "top": 148,
+          "width": 78,
+          "height": 24
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 128,
+          "top": 147,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "ceiling,",
+          "conf": 96.0,
+          "left": 210,
+          "top": 146,
+          "width": 161,
+          "height": 34
+        },
+        {
+          "text": "and",
+          "conf": 93.0,
+          "left": 400,
+          "top": 148,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "various",
+          "conf": 93.0,
+          "left": 506,
+          "top": 146,
+          "width": 143,
+          "height": 27
+        },
+        {
+          "text": "paintings",
+          "conf": 91.0,
+          "left": 675,
+          "top": 146,
+          "width": 185,
+          "height": 34
+        },
+        {
+          "text": "on",
+          "conf": 91.0,
+          "left": 905,
+          "top": 155,
+          "width": 37,
+          "height": 17
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 972,
+          "top": 149,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "walls,",
+          "conf": 95.0,
+          "left": 19,
+          "top": 188,
+          "width": 120,
+          "height": 33
+        },
+        {
+          "text": "all",
+          "conf": 96.0,
+          "left": 169,
+          "top": 189,
+          "width": 51,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 251,
+          "top": 189,
+          "width": 36,
+          "height": 25
+        },
+        {
+          "text": "which",
+          "conf": 96.0,
+          "left": 314,
+          "top": 188,
+          "width": 101,
+          "height": 27
+        },
+        {
+          "text": "characterized",
+          "conf": 95.0,
+          "left": 442,
+          "top": 189,
+          "width": 269,
+          "height": 27
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 741,
+          "top": 190,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "theme.",
+          "conf": 85.0,
+          "left": 825,
+          "top": 190,
+          "width": 115,
+          "height": 26
+        },
+        {
+          "text": "At",
+          "conf": 95.0,
+          "left": 990,
+          "top": 191,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "the",
+          "conf": 94.0,
+          "left": 24,
+          "top": 231,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "end",
+          "conf": 95.0,
+          "left": 106,
+          "top": 232,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 189,
+          "top": 232,
+          "width": 35,
+          "height": 24
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 255,
+          "top": 232,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "dance,",
+          "conf": 96.0,
+          "left": 337,
+          "top": 233,
+          "width": 118,
+          "height": 30
+        },
+        {
+          "text": "150",
+          "conf": 94.0,
+          "left": 490,
+          "top": 231,
+          "width": 55,
+          "height": 27
+        },
+        {
+          "text": "balloons",
+          "conf": 95.0,
+          "left": 571,
+          "top": 231,
+          "width": 163,
+          "height": 27
+        },
+        {
+          "text": "cascaded",
+          "conf": 96.0,
+          "left": 759,
+          "top": 233,
+          "width": 163,
+          "height": 25
+        },
+        {
+          "text": "down",
+          "conf": 96.0,
+          "left": 949,
+          "top": 233,
+          "width": 78,
+          "height": 24
+        },
+        {
+          "text": "to",
+          "conf": 95.0,
+          "left": 24,
+          "top": 274,
+          "width": 34,
+          "height": 24
+        },
+        {
+          "text": "the",
+          "conf": 95.0,
+          "left": 86,
+          "top": 274,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "floor",
+          "conf": 79.0,
+          "left": 171,
+          "top": 273,
+          "width": 98,
+          "height": 26
+        },
+        {
+          "text": "from",
+          "conf": 79.0,
+          "left": 320,
+          "top": 274,
+          "width": 76,
+          "height": 25
+        },
+        {
+          "text": "above,",
+          "conf": 95.0,
+          "left": 422,
+          "top": 275,
+          "width": 118,
+          "height": 31
+        },
+        {
+          "text": "surprising",
+          "conf": 94.0,
+          "left": 591,
+          "top": 273,
+          "width": 205,
+          "height": 34
+        },
+        {
+          "text": "the",
+          "conf": 93.0,
+          "left": 825,
+          "top": 274,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "merry—",
+          "conf": 65.0,
+          "left": 905,
+          "top": 280,
+          "width": 125,
+          "height": 27
+        },
+        {
+          "text": "makers",
+          "conf": 96.0,
+          "left": 19,
+          "top": 316,
+          "width": 123,
+          "height": 25
+        },
+        {
+          "text": "with",
+          "conf": 96.0,
+          "left": 167,
+          "top": 315,
+          "width": 80,
+          "height": 26
+        },
+        {
+          "text": "new",
+          "conf": 95.0,
+          "left": 273,
+          "top": 322,
+          "width": 62,
+          "height": 19
+        },
+        {
+          "text": "color",
+          "conf": 95.0,
+          "left": 358,
+          "top": 315,
+          "width": 100,
+          "height": 26
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 484,
+          "top": 317,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "noise.",
+          "conf": 95.0,
+          "left": 569,
+          "top": 315,
+          "width": 117,
+          "height": 27
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r009",
+      "region_id": "r009",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Self-enforced regulations are the same for\nJuniors as for Seniors. The faculty may inspect\nthe situation at any time and misconduct would\nresult in losing these privileges permanently.\n\nVT ee\n",
+      "clean_text": "Self-enforced regulations are the same for\nJuniors as for Seniors. The faculty may inspect\nthe situation at any time and misconduct would\nresult in losing these privileges permanently.\nVT ee",
+      "mean_confidence": 89.53,
+      "word_boxes": [
+        {
+          "text": "Self-enforced",
+          "conf": 88.0,
+          "left": 126,
+          "top": 17,
+          "width": 267,
+          "height": 27
+        },
+        {
+          "text": "regulations",
+          "conf": 93.0,
+          "left": 421,
+          "top": 19,
+          "width": 227,
+          "height": 34
+        },
+        {
+          "text": "are",
+          "conf": 93.0,
+          "left": 696,
+          "top": 26,
+          "width": 57,
+          "height": 20
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 782,
+          "top": 21,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "same",
+          "conf": 96.0,
+          "left": 865,
+          "top": 27,
+          "width": 78,
+          "height": 20
+        },
+        {
+          "text": "for",
+          "conf": 95.0,
+          "left": 972,
+          "top": 21,
+          "width": 54,
+          "height": 25
+        },
+        {
+          "text": "Juniors",
+          "conf": 96.0,
+          "left": 22,
+          "top": 60,
+          "width": 142,
+          "height": 26
+        },
+        {
+          "text": "as",
+          "conf": 96.0,
+          "left": 191,
+          "top": 68,
+          "width": 36,
+          "height": 18
+        },
+        {
+          "text": "for",
+          "conf": 96.0,
+          "left": 256,
+          "top": 62,
+          "width": 54,
+          "height": 24
+        },
+        {
+          "text": "Seniors.",
+          "conf": 91.0,
+          "left": 335,
+          "top": 61,
+          "width": 162,
+          "height": 28
+        },
+        {
+          "text": "The",
+          "conf": 96.0,
+          "left": 546,
+          "top": 61,
+          "width": 60,
+          "height": 26
+        },
+        {
+          "text": "faculty",
+          "conf": 96.0,
+          "left": 635,
+          "top": 63,
+          "width": 139,
+          "height": 32
+        },
+        {
+          "text": "may",
+          "conf": 96.0,
+          "left": 799,
+          "top": 70,
+          "width": 60,
+          "height": 26
+        },
+        {
+          "text": "inspect",
+          "conf": 95.0,
+          "left": 889,
+          "top": 63,
+          "width": 135,
+          "height": 33
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 24,
+          "top": 102,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "situation",
+          "conf": 91.0,
+          "left": 106,
+          "top": 101,
+          "width": 182,
+          "height": 27
+        },
+        {
+          "text": "at",
+          "conf": 91.0,
+          "left": 337,
+          "top": 103,
+          "width": 35,
+          "height": 26
+        },
+        {
+          "text": "any",
+          "conf": 95.0,
+          "left": 400,
+          "top": 110,
+          "width": 58,
+          "height": 26
+        },
+        {
+          "text": "time",
+          "conf": 93.0,
+          "left": 487,
+          "top": 103,
+          "width": 78,
+          "height": 26
+        },
+        {
+          "text": "and",
+          "conf": 94.0,
+          "left": 612,
+          "top": 106,
+          "width": 56,
+          "height": 23
+        },
+        {
+          "text": "misconduct",
+          "conf": 96.0,
+          "left": 693,
+          "top": 104,
+          "width": 206,
+          "height": 26
+        },
+        {
+          "text": "would",
+          "conf": 96.0,
+          "left": 925,
+          "top": 104,
+          "width": 100,
+          "height": 26
+        },
+        {
+          "text": "result",
+          "conf": 94.0,
+          "left": 21,
+          "top": 143,
+          "width": 119,
+          "height": 25
+        },
+        {
+          "text": "in",
+          "conf": 94.0,
+          "left": 174,
+          "top": 142,
+          "width": 31,
+          "height": 26
+        },
+        {
+          "text": "losing",
+          "conf": 96.0,
+          "left": 238,
+          "top": 143,
+          "width": 114,
+          "height": 51
+        },
+        {
+          "text": "these",
+          "conf": 96.0,
+          "left": 381,
+          "top": 145,
+          "width": 98,
+          "height": 24
+        },
+        {
+          "text": "privileges",
+          "conf": 96.0,
+          "left": 506,
+          "top": 144,
+          "width": 205,
+          "height": 33
+        },
+        {
+          "text": "permanently.",
+          "conf": 93.0,
+          "left": 737,
+          "top": 145,
+          "width": 244,
+          "height": 34
+        },
+        {
+          "text": "VT",
+          "conf": 25.0,
+          "left": 124,
+          "top": 184,
+          "width": 21,
+          "height": 10
+        },
+        {
+          "text": "ee",
+          "conf": 17.0,
+          "left": 167,
+          "top": 175,
+          "width": 26,
+          "height": 19
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r010",
+      "region_id": "r010",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "The Christmas Dance, possibly the biggest of\nthe year, will be December 13 in the gymnasium,\nThe band will be Paul Moley's. Don't miss it!\n\n",
+      "clean_text": "The Christmas Dance, possibly the biggest of\nthe year, will be December 13 in the gymnasium,\nThe band will be Paul Moley's. Don't miss it!",
+      "mean_confidence": 92.56,
+      "word_boxes": [
+        {
+          "text": "The",
+          "conf": 96.0,
+          "left": 124,
+          "top": 20,
+          "width": 59,
+          "height": 25
+        },
+        {
+          "text": "Christmas",
+          "conf": 96.0,
+          "left": 208,
+          "top": 19,
+          "width": 186,
+          "height": 27
+        },
+        {
+          "text": "Dance,",
+          "conf": 95.0,
+          "left": 417,
+          "top": 20,
+          "width": 114,
+          "height": 32
+        },
+        {
+          "text": "possibly",
+          "conf": 96.0,
+          "left": 547,
+          "top": 19,
+          "width": 163,
+          "height": 35
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 739,
+          "top": 21,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "biggest",
+          "conf": 96.0,
+          "left": 822,
+          "top": 20,
+          "width": 140,
+          "height": 34
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 989,
+          "top": 21,
+          "width": 37,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 94.0,
+          "left": 21,
+          "top": 63,
+          "width": 57,
+          "height": 24
+        },
+        {
+          "text": "year,",
+          "conf": 96.0,
+          "left": 104,
+          "top": 69,
+          "width": 97,
+          "height": 26
+        },
+        {
+          "text": "will",
+          "conf": 94.0,
+          "left": 229,
+          "top": 62,
+          "width": 75,
+          "height": 25
+        },
+        {
+          "text": "be",
+          "conf": 96.0,
+          "left": 338,
+          "top": 64,
+          "width": 35,
+          "height": 24
+        },
+        {
+          "text": "December",
+          "conf": 96.0,
+          "left": 395,
+          "top": 63,
+          "width": 167,
+          "height": 24
+        },
+        {
+          "text": "13",
+          "conf": 69.0,
+          "left": 595,
+          "top": 62,
+          "width": 31,
+          "height": 27
+        },
+        {
+          "text": "in",
+          "conf": 69.0,
+          "left": 678,
+          "top": 62,
+          "width": 30,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 739,
+          "top": 63,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "gymnasium,",
+          "conf": 95.0,
+          "left": 821,
+          "top": 62,
+          "width": 202,
+          "height": 33
+        },
+        {
+          "text": "The",
+          "conf": 96.0,
+          "left": 18,
+          "top": 103,
+          "width": 60,
+          "height": 25
+        },
+        {
+          "text": "band",
+          "conf": 96.0,
+          "left": 105,
+          "top": 104,
+          "width": 76,
+          "height": 26
+        },
+        {
+          "text": "will",
+          "conf": 96.0,
+          "left": 207,
+          "top": 102,
+          "width": 76,
+          "height": 27
+        },
+        {
+          "text": "be",
+          "conf": 96.0,
+          "left": 316,
+          "top": 105,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "Paul",
+          "conf": 88.0,
+          "left": 376,
+          "top": 103,
+          "width": 75,
+          "height": 27
+        },
+        {
+          "text": "Moley's.",
+          "conf": 79.0,
+          "left": 479,
+          "top": 103,
+          "width": 165,
+          "height": 34
+        },
+        {
+          "text": "Don't",
+          "conf": 96.0,
+          "left": 690,
+          "top": 103,
+          "width": 102,
+          "height": 26
+        },
+        {
+          "text": "miss",
+          "conf": 96.0,
+          "left": 818,
+          "top": 103,
+          "width": 83,
+          "height": 27
+        },
+        {
+          "text": "it!",
+          "conf": 95.0,
+          "left": 931,
+          "top": 103,
+          "width": 48,
+          "height": 27
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r011",
+      "region_id": "r011",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Who's next?\n",
+      "clean_text": "Who's next?",
+      "mean_confidence": 96.0,
+      "word_boxes": [
+        {
+          "text": "Who's",
+          "conf": 96.0,
+          "left": 21,
+          "top": 19,
+          "width": 103,
+          "height": 26
+        },
+        {
+          "text": "next?",
+          "conf": 96.0,
+          "left": 149,
+          "top": 20,
+          "width": 99,
+          "height": 26
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r012",
+      "region_id": "r012",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "OFFICIAL DOCUMENTS\nof the\nCommission on Protection\n",
+      "clean_text": "OFFICIAL DOCUMENTS\nof the\nCommission on Protection",
+      "mean_confidence": 88.57,
+      "word_boxes": [
+        {
+          "text": "OFFICIAL",
+          "conf": 56.0,
+          "left": 77,
+          "top": 21,
+          "width": 163,
+          "height": 26
+        },
+        {
+          "text": "DOCUMENTS",
+          "conf": 85.0,
+          "left": 264,
+          "top": 21,
+          "width": 188,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 204,
+          "top": 64,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 270,
+          "top": 63,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "Commission",
+          "conf": 96.0,
+          "left": 13,
+          "top": 104,
+          "width": 207,
+          "height": 27
+        },
+        {
+          "text": "on",
+          "conf": 95.0,
+          "left": 245,
+          "top": 112,
+          "width": 38,
+          "height": 18
+        },
+        {
+          "text": "Protection",
+          "conf": 96.0,
+          "left": 310,
+          "top": 104,
+          "width": 206,
+          "height": 26
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r013",
+      "region_id": "r013",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "A special course in Music Theory was begun\non November 20 for boys who were especially in-\nterested in music theory and who may plan to ma=\njor in music in college. Eight boys are pre-\nsently in the class which meets regularly on\nThursday evenings.\n",
+      "clean_text": "A special course in Music Theory was begun\non November 20 for boys who were especially in-\nterested in music theory and who may plan to ma=\njor in music in college. Eight boys are pre-\nsently in the class which meets regularly on\nThursday evenings.",
+      "mean_confidence": 90.7,
+      "word_boxes": [
+        {
+          "text": "A",
+          "conf": 93.0,
+          "left": 123,
+          "top": 21,
+          "width": 19,
+          "height": 23
+        },
+        {
+          "text": "special",
+          "conf": 93.0,
+          "left": 168,
+          "top": 20,
+          "width": 137,
+          "height": 33
+        },
+        {
+          "text": "course",
+          "conf": 88.0,
+          "left": 336,
+          "top": 28,
+          "width": 122,
+          "height": 19
+        },
+        {
+          "text": "in",
+          "conf": 88.0,
+          "left": 510,
+          "top": 21,
+          "width": 31,
+          "height": 26
+        },
+        {
+          "text": "Music",
+          "conf": 96.0,
+          "left": 565,
+          "top": 22,
+          "width": 105,
+          "height": 26
+        },
+        {
+          "text": "Theory",
+          "conf": 96.0,
+          "left": 693,
+          "top": 22,
+          "width": 123,
+          "height": 34
+        },
+        {
+          "text": "was",
+          "conf": 96.0,
+          "left": 841,
+          "top": 29,
+          "width": 60,
+          "height": 20
+        },
+        {
+          "text": "begun",
+          "conf": 96.0,
+          "left": 928,
+          "top": 25,
+          "width": 98,
+          "height": 31
+        },
+        {
+          "text": "on",
+          "conf": 96.0,
+          "left": 19,
+          "top": 68,
+          "width": 37,
+          "height": 18
+        },
+        {
+          "text": "November",
+          "conf": 95.0,
+          "left": 83,
+          "top": 62,
+          "width": 164,
+          "height": 25
+        },
+        {
+          "text": "20",
+          "conf": 85.0,
+          "left": 274,
+          "top": 63,
+          "width": 39,
+          "height": 25
+        },
+        {
+          "text": "for",
+          "conf": 85.0,
+          "left": 361,
+          "top": 64,
+          "width": 55,
+          "height": 25
+        },
+        {
+          "text": "boys",
+          "conf": 96.0,
+          "left": 443,
+          "top": 64,
+          "width": 79,
+          "height": 33
+        },
+        {
+          "text": "who",
+          "conf": 96.0,
+          "left": 546,
+          "top": 65,
+          "width": 60,
+          "height": 24
+        },
+        {
+          "text": "were",
+          "conf": 96.0,
+          "left": 630,
+          "top": 71,
+          "width": 81,
+          "height": 18
+        },
+        {
+          "text": "especially",
+          "conf": 93.0,
+          "left": 737,
+          "top": 64,
+          "width": 206,
+          "height": 35
+        },
+        {
+          "text": "in-",
+          "conf": 70.0,
+          "left": 974,
+          "top": 65,
+          "width": 54,
+          "height": 25
+        },
+        {
+          "text": "terested",
+          "conf": 95.0,
+          "left": 23,
+          "top": 104,
+          "width": 159,
+          "height": 25
+        },
+        {
+          "text": "in",
+          "conf": 95.0,
+          "left": 215,
+          "top": 103,
+          "width": 31,
+          "height": 26
+        },
+        {
+          "text": "music",
+          "conf": 96.0,
+          "left": 272,
+          "top": 105,
+          "width": 102,
+          "height": 26
+        },
+        {
+          "text": "theory",
+          "conf": 95.0,
+          "left": 402,
+          "top": 105,
+          "width": 119,
+          "height": 35
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 548,
+          "top": 107,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "who",
+          "conf": 96.0,
+          "left": 631,
+          "top": 107,
+          "width": 59,
+          "height": 25
+        },
+        {
+          "text": "may",
+          "conf": 95.0,
+          "left": 714,
+          "top": 113,
+          "width": 59,
+          "height": 27
+        },
+        {
+          "text": "plan",
+          "conf": 95.0,
+          "left": 800,
+          "top": 106,
+          "width": 78,
+          "height": 33
+        },
+        {
+          "text": "to",
+          "conf": 93.0,
+          "left": 908,
+          "top": 108,
+          "width": 35,
+          "height": 24
+        },
+        {
+          "text": "ma=",
+          "conf": 85.0,
+          "left": 966,
+          "top": 114,
+          "width": 62,
+          "height": 19
+        },
+        {
+          "text": "jor",
+          "conf": 95.0,
+          "left": 20,
+          "top": 145,
+          "width": 58,
+          "height": 34
+        },
+        {
+          "text": "in",
+          "conf": 95.0,
+          "left": 109,
+          "top": 145,
+          "width": 31,
+          "height": 25
+        },
+        {
+          "text": "music",
+          "conf": 64.0,
+          "left": 165,
+          "top": 145,
+          "width": 104,
+          "height": 26
+        },
+        {
+          "text": "in",
+          "conf": 89.0,
+          "left": 321,
+          "top": 146,
+          "width": 30,
+          "height": 25
+        },
+        {
+          "text": "college.",
+          "conf": 77.0,
+          "left": 378,
+          "top": 146,
+          "width": 160,
+          "height": 34
+        },
+        {
+          "text": "Eight",
+          "conf": 95.0,
+          "left": 610,
+          "top": 147,
+          "width": 99,
+          "height": 33
+        },
+        {
+          "text": "boys",
+          "conf": 71.0,
+          "left": 738,
+          "top": 149,
+          "width": 78,
+          "height": 32
+        },
+        {
+          "text": "are",
+          "conf": 83.0,
+          "left": 864,
+          "top": 155,
+          "width": 58,
+          "height": 19
+        },
+        {
+          "text": "pre-",
+          "conf": 89.0,
+          "left": 948,
+          "top": 155,
+          "width": 79,
+          "height": 27
+        },
+        {
+          "text": "sently",
+          "conf": 91.0,
+          "left": 22,
+          "top": 187,
+          "width": 119,
+          "height": 33
+        },
+        {
+          "text": "in",
+          "conf": 95.0,
+          "left": 194,
+          "top": 186,
+          "width": 31,
+          "height": 26
+        },
+        {
+          "text": "the",
+          "conf": 95.0,
+          "left": 255,
+          "top": 188,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "class",
+          "conf": 95.0,
+          "left": 336,
+          "top": 188,
+          "width": 101,
+          "height": 26
+        },
+        {
+          "text": "which",
+          "conf": 95.0,
+          "left": 483,
+          "top": 188,
+          "width": 100,
+          "height": 26
+        },
+        {
+          "text": "meets",
+          "conf": 72.0,
+          "left": 630,
+          "top": 190,
+          "width": 102,
+          "height": 25
+        },
+        {
+          "text": "regularly",
+          "conf": 86.0,
+          "left": 779,
+          "top": 189,
+          "width": 185,
+          "height": 34
+        },
+        {
+          "text": "on",
+          "conf": 95.0,
+          "left": 989,
+          "top": 197,
+          "width": 36,
+          "height": 18
+        },
+        {
+          "text": "Thursday",
+          "conf": 96.0,
+          "left": 19,
+          "top": 229,
+          "width": 164,
+          "height": 33
+        },
+        {
+          "text": "evenings.",
+          "conf": 95.0,
+          "left": 210,
+          "top": 229,
+          "width": 181,
+          "height": 34
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r014",
+      "region_id": "r014",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Commission on Protection\n",
+      "clean_text": "Commission on Protection",
+      "mean_confidence": 95.67,
+      "word_boxes": [
+        {
+          "text": "Commission",
+          "conf": 96.0,
+          "left": 19,
+          "top": 20,
+          "width": 207,
+          "height": 27
+        },
+        {
+          "text": "on",
+          "conf": 95.0,
+          "left": 251,
+          "top": 28,
+          "width": 38,
+          "height": 18
+        },
+        {
+          "text": "Protection",
+          "conf": 96.0,
+          "left": 316,
+          "top": 20,
+          "width": 206,
+          "height": 26
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r015",
+      "region_id": "r015",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "—-David H. Rinald, Commissioner\n",
+      "clean_text": "—-David H. Rinald, Commissioner",
+      "mean_confidence": 78.0,
+      "word_boxes": [
+        {
+          "text": "—-David",
+          "conf": 37.0,
+          "left": 19,
+          "top": 22,
+          "width": 124,
+          "height": 26
+        },
+        {
+          "text": "H.",
+          "conf": 88.0,
+          "left": 170,
+          "top": 24,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "Rinald,",
+          "conf": 91.0,
+          "left": 232,
+          "top": 22,
+          "width": 140,
+          "height": 33
+        },
+        {
+          "text": "Commissioner",
+          "conf": 96.0,
+          "left": 399,
+          "top": 22,
+          "width": 250,
+          "height": 27
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r016",
+      "region_id": "r016",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Article | - A smal! bonfire was started on the\ndirt road between the horse-barn and the shop.\n",
+      "clean_text": "Article | - A smal! bonfire was started on the\ndirt road between the horse-barn and the shop.",
+      "mean_confidence": 89.22,
+      "word_boxes": [
+        {
+          "text": "Article",
+          "conf": 96.0,
+          "left": 20,
+          "top": 20,
+          "width": 144,
+          "height": 26
+        },
+        {
+          "text": "|",
+          "conf": 87.0,
+          "left": 196,
+          "top": 21,
+          "width": 6,
+          "height": 25
+        },
+        {
+          "text": "-",
+          "conf": 56.0,
+          "left": 231,
+          "top": 34,
+          "width": 19,
+          "height": 5
+        },
+        {
+          "text": "A",
+          "conf": 95.0,
+          "left": 273,
+          "top": 22,
+          "width": 19,
+          "height": 23
+        },
+        {
+          "text": "smal!",
+          "conf": 86.0,
+          "left": 318,
+          "top": 21,
+          "width": 94,
+          "height": 26
+        },
+        {
+          "text": "bonfire",
+          "conf": 95.0,
+          "left": 445,
+          "top": 21,
+          "width": 141,
+          "height": 25
+        },
+        {
+          "text": "was",
+          "conf": 95.0,
+          "left": 632,
+          "top": 28,
+          "width": 60,
+          "height": 19
+        },
+        {
+          "text": "started",
+          "conf": 96.0,
+          "left": 719,
+          "top": 22,
+          "width": 141,
+          "height": 25
+        },
+        {
+          "text": "on",
+          "conf": 94.0,
+          "left": 907,
+          "top": 29,
+          "width": 37,
+          "height": 17
+        },
+        {
+          "text": "the",
+          "conf": 95.0,
+          "left": 974,
+          "top": 23,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "dirt",
+          "conf": 96.0,
+          "left": 22,
+          "top": 62,
+          "width": 77,
+          "height": 26
+        },
+        {
+          "text": "road",
+          "conf": 96.0,
+          "left": 127,
+          "top": 64,
+          "width": 78,
+          "height": 24
+        },
+        {
+          "text": "between",
+          "conf": 96.0,
+          "left": 234,
+          "top": 63,
+          "width": 140,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 93.0,
+          "left": 404,
+          "top": 63,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "horse-barn",
+          "conf": 45.0,
+          "left": 486,
+          "top": 64,
+          "width": 205,
+          "height": 25
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 718,
+          "top": 65,
+          "width": 57,
+          "height": 24
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 805,
+          "top": 64,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "shop.",
+          "conf": 93.0,
+          "left": 888,
+          "top": 65,
+          "width": 95,
+          "height": 32
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r017",
+      "region_id": "r017",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "The class of '62 (Freshmen) recently re-\nelected class officers because of their belief\nthat earlier elections were based on \"just im\npressions.\" The new officers are virtually the\nsame as previous ones, however: Pt asident Frank\nPoynor, Vice=President of Education Madoc Thomas,\nVice-President of Services Robert Hoggard, Vice—\nPresident of Protection Ed Williams, Vice—Presi-\ndent of Development Lem Coley, Vice-President of\nRecreation Howard Cruse.\n",
+      "clean_text": "The class of '62 (Freshmen) recently re-\nelected class officers because of their belief\nthat earlier elections were based on \"just im\npressions.\" The new officers are virtually the\nsame as previous ones, however: Pt asident Frank\nPoynor, Vice=President of Education Madoc Thomas,\nVice-President of Services Robert Hoggard, Vice—\nPresident of Protection Ed Williams, Vice—Presi-\ndent of Development Lem Coley, Vice-President of\nRecreation Howard Cruse.",
+      "mean_confidence": 89.62,
+      "word_boxes": [
+        {
+          "text": "The",
+          "conf": 96.0,
+          "left": 125,
+          "top": 24,
+          "width": 59,
+          "height": 25
+        },
+        {
+          "text": "class",
+          "conf": 95.0,
+          "left": 210,
+          "top": 24,
+          "width": 102,
+          "height": 26
+        },
+        {
+          "text": "of",
+          "conf": 92.0,
+          "left": 336,
+          "top": 25,
+          "width": 37,
+          "height": 25
+        },
+        {
+          "text": "'62",
+          "conf": 91.0,
+          "left": 406,
+          "top": 25,
+          "width": 53,
+          "height": 25
+        },
+        {
+          "text": "(Freshmen)",
+          "conf": 45.0,
+          "left": 509,
+          "top": 24,
+          "width": 201,
+          "height": 27
+        },
+        {
+          "text": "recently",
+          "conf": 88.0,
+          "left": 759,
+          "top": 25,
+          "width": 164,
+          "height": 35
+        },
+        {
+          "text": "re-",
+          "conf": 76.0,
+          "left": 969,
+          "top": 32,
+          "width": 60,
+          "height": 19
+        },
+        {
+          "text": "elected",
+          "conf": 95.0,
+          "left": 21,
+          "top": 65,
+          "width": 141,
+          "height": 26
+        },
+        {
+          "text": "class",
+          "conf": 96.0,
+          "left": 189,
+          "top": 65,
+          "width": 102,
+          "height": 27
+        },
+        {
+          "text": "officers",
+          "conf": 91.0,
+          "left": 316,
+          "top": 66,
+          "width": 163,
+          "height": 26
+        },
+        {
+          "text": "because",
+          "conf": 91.0,
+          "left": 528,
+          "top": 68,
+          "width": 142,
+          "height": 24
+        },
+        {
+          "text": "of",
+          "conf": 93.0,
+          "left": 695,
+          "top": 67,
+          "width": 36,
+          "height": 26
+        },
+        {
+          "text": "their",
+          "conf": 95.0,
+          "left": 782,
+          "top": 66,
+          "width": 98,
+          "height": 27
+        },
+        {
+          "text": "belief",
+          "conf": 96.0,
+          "left": 907,
+          "top": 67,
+          "width": 119,
+          "height": 26
+        },
+        {
+          "text": "that",
+          "conf": 95.0,
+          "left": 23,
+          "top": 108,
+          "width": 76,
+          "height": 25
+        },
+        {
+          "text": "earlier",
+          "conf": 95.0,
+          "left": 126,
+          "top": 107,
+          "width": 142,
+          "height": 26
+        },
+        {
+          "text": "elections",
+          "conf": 96.0,
+          "left": 296,
+          "top": 108,
+          "width": 183,
+          "height": 26
+        },
+        {
+          "text": "were",
+          "conf": 95.0,
+          "left": 525,
+          "top": 115,
+          "width": 82,
+          "height": 19
+        },
+        {
+          "text": "based",
+          "conf": 95.0,
+          "left": 656,
+          "top": 110,
+          "width": 97,
+          "height": 25
+        },
+        {
+          "text": "on",
+          "conf": 95.0,
+          "left": 778,
+          "top": 116,
+          "width": 38,
+          "height": 18
+        },
+        {
+          "text": "\"just",
+          "conf": 87.0,
+          "left": 844,
+          "top": 109,
+          "width": 98,
+          "height": 35
+        },
+        {
+          "text": "im",
+          "conf": 94.0,
+          "left": 974,
+          "top": 109,
+          "width": 55,
+          "height": 26
+        },
+        {
+          "text": "pressions.\"",
+          "conf": 89.0,
+          "left": 21,
+          "top": 150,
+          "width": 227,
+          "height": 34
+        },
+        {
+          "text": "The",
+          "conf": 88.0,
+          "left": 314,
+          "top": 150,
+          "width": 61,
+          "height": 26
+        },
+        {
+          "text": "new",
+          "conf": 95.0,
+          "left": 401,
+          "top": 157,
+          "width": 59,
+          "height": 19
+        },
+        {
+          "text": "officers",
+          "conf": 96.0,
+          "left": 483,
+          "top": 151,
+          "width": 166,
+          "height": 25
+        },
+        {
+          "text": "are",
+          "conf": 96.0,
+          "left": 676,
+          "top": 159,
+          "width": 54,
+          "height": 17
+        },
+        {
+          "text": "virtually",
+          "conf": 96.0,
+          "left": 759,
+          "top": 151,
+          "width": 184,
+          "height": 34
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 972,
+          "top": 153,
+          "width": 56,
+          "height": 24
+        },
+        {
+          "text": "same",
+          "conf": 96.0,
+          "left": 22,
+          "top": 199,
+          "width": 79,
+          "height": 19
+        },
+        {
+          "text": "as",
+          "conf": 80.0,
+          "left": 127,
+          "top": 199,
+          "width": 37,
+          "height": 20
+        },
+        {
+          "text": "previous",
+          "conf": 96.0,
+          "left": 191,
+          "top": 192,
+          "width": 164,
+          "height": 34
+        },
+        {
+          "text": "ones,",
+          "conf": 96.0,
+          "left": 379,
+          "top": 200,
+          "width": 98,
+          "height": 25
+        },
+        {
+          "text": "however:",
+          "conf": 83.0,
+          "left": 507,
+          "top": 194,
+          "width": 159,
+          "height": 25
+        },
+        {
+          "text": "Pt",
+          "conf": 78.0,
+          "left": 696,
+          "top": 194,
+          "width": 27,
+          "height": 25
+        },
+        {
+          "text": "asident",
+          "conf": 78.0,
+          "left": 742,
+          "top": 193,
+          "width": 136,
+          "height": 27
+        },
+        {
+          "text": "Frank",
+          "conf": 93.0,
+          "left": 925,
+          "top": 194,
+          "width": 102,
+          "height": 27
+        },
+        {
+          "text": "Poynor,",
+          "conf": 92.0,
+          "left": 20,
+          "top": 235,
+          "width": 141,
+          "height": 34
+        },
+        {
+          "text": "Vice=President",
+          "conf": 52.0,
+          "left": 187,
+          "top": 234,
+          "width": 340,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 496,
+          "top": 230,
+          "width": 37,
+          "height": 44
+        },
+        {
+          "text": "Education",
+          "conf": 96.0,
+          "left": 547,
+          "top": 235,
+          "width": 185,
+          "height": 27
+        },
+        {
+          "text": "Madoc",
+          "conf": 96.0,
+          "left": 756,
+          "top": 236,
+          "width": 102,
+          "height": 27
+        },
+        {
+          "text": "Thomas,",
+          "conf": 96.0,
+          "left": 882,
+          "top": 236,
+          "width": 142,
+          "height": 34
+        },
+        {
+          "text": "Vice-President",
+          "conf": 85.0,
+          "left": 19,
+          "top": 276,
+          "width": 291,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 337,
+          "top": 278,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "Services",
+          "conf": 96.0,
+          "left": 401,
+          "top": 278,
+          "width": 163,
+          "height": 25
+        },
+        {
+          "text": "Robert",
+          "conf": 96.0,
+          "left": 589,
+          "top": 278,
+          "width": 121,
+          "height": 25
+        },
+        {
+          "text": "Hoggard,",
+          "conf": 93.0,
+          "left": 738,
+          "top": 278,
+          "width": 159,
+          "height": 33
+        },
+        {
+          "text": "Vice—",
+          "conf": 65.0,
+          "left": 926,
+          "top": 278,
+          "width": 102,
+          "height": 26
+        },
+        {
+          "text": "President",
+          "conf": 96.0,
+          "left": 21,
+          "top": 318,
+          "width": 183,
+          "height": 26
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 231,
+          "top": 318,
+          "width": 36,
+          "height": 26
+        },
+        {
+          "text": "Protection",
+          "conf": 96.0,
+          "left": 296,
+          "top": 318,
+          "width": 203,
+          "height": 26
+        },
+        {
+          "text": "Ed",
+          "conf": 96.0,
+          "left": 527,
+          "top": 319,
+          "width": 37,
+          "height": 25
+        },
+        {
+          "text": "Williams,",
+          "conf": 93.0,
+          "left": 588,
+          "top": 319,
+          "width": 184,
+          "height": 32
+        },
+        {
+          "text": "Vice—Presi-",
+          "conf": 22.0,
+          "left": 800,
+          "top": 319,
+          "width": 227,
+          "height": 26
+        },
+        {
+          "text": "dent",
+          "conf": 96.0,
+          "left": 21,
+          "top": 361,
+          "width": 77,
+          "height": 24
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 125,
+          "top": 361,
+          "width": 37,
+          "height": 24
+        },
+        {
+          "text": "Development",
+          "conf": 95.0,
+          "left": 187,
+          "top": 360,
+          "width": 228,
+          "height": 33
+        },
+        {
+          "text": "Lem",
+          "conf": 95.0,
+          "left": 443,
+          "top": 360,
+          "width": 59,
+          "height": 25
+        },
+        {
+          "text": "Coley,",
+          "conf": 95.0,
+          "left": 526,
+          "top": 360,
+          "width": 120,
+          "height": 34
+        },
+        {
+          "text": "Vice-President",
+          "conf": 73.0,
+          "left": 674,
+          "top": 360,
+          "width": 288,
+          "height": 27
+        },
+        {
+          "text": "of",
+          "conf": 96.0,
+          "left": 988,
+          "top": 362,
+          "width": 36,
+          "height": 24
+        },
+        {
+          "text": "Recreation",
+          "conf": 96.0,
+          "left": 19,
+          "top": 401,
+          "width": 207,
+          "height": 27
+        },
+        {
+          "text": "Howard",
+          "conf": 96.0,
+          "left": 253,
+          "top": 403,
+          "width": 120,
+          "height": 25
+        },
+        {
+          "text": "Cruse.",
+          "conf": 82.0,
+          "left": 399,
+          "top": 402,
+          "width": 118,
+          "height": 27
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r018",
+      "region_id": "r018",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "",
+      "clean_text": "",
+      "mean_confidence": null,
+      "word_boxes": [],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r019",
+      "region_id": "r019",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Article Il - At the sound of the siren, Chief\nBatson & company rallied and put out the holo\ncaust In precisely six and one-half minutes,\n",
+      "clean_text": "Article Il - At the sound of the siren, Chief\nBatson & company rallied and put out the holo\ncaust In precisely six and one-half minutes,",
+      "mean_confidence": 87.62,
+      "word_boxes": [
+        {
+          "text": "Article",
+          "conf": 96.0,
+          "left": 20,
+          "top": 22,
+          "width": 144,
+          "height": 26
+        },
+        {
+          "text": "Il",
+          "conf": 77.0,
+          "left": 195,
+          "top": 23,
+          "width": 27,
+          "height": 25
+        },
+        {
+          "text": "-",
+          "conf": 75.0,
+          "left": 251,
+          "top": 36,
+          "width": 19,
+          "height": 5
+        },
+        {
+          "text": "At",
+          "conf": 90.0,
+          "left": 294,
+          "top": 22,
+          "width": 37,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 90.0,
+          "left": 382,
+          "top": 23,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "sound",
+          "conf": 96.0,
+          "left": 464,
+          "top": 24,
+          "width": 98,
+          "height": 24
+        },
+        {
+          "text": "of",
+          "conf": 95.0,
+          "left": 589,
+          "top": 23,
+          "width": 37,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 677,
+          "top": 23,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "siren,",
+          "conf": 95.0,
+          "left": 760,
+          "top": 22,
+          "width": 118,
+          "height": 33
+        },
+        {
+          "text": "Chief",
+          "conf": 96.0,
+          "left": 927,
+          "top": 23,
+          "width": 100,
+          "height": 26
+        },
+        {
+          "text": "Batson",
+          "conf": 90.0,
+          "left": 21,
+          "top": 65,
+          "width": 120,
+          "height": 25
+        },
+        {
+          "text": "&",
+          "conf": 90.0,
+          "left": 167,
+          "top": 65,
+          "width": 16,
+          "height": 25
+        },
+        {
+          "text": "company",
+          "conf": 88.0,
+          "left": 210,
+          "top": 71,
+          "width": 143,
+          "height": 27
+        },
+        {
+          "text": "rallied",
+          "conf": 88.0,
+          "left": 401,
+          "top": 64,
+          "width": 141,
+          "height": 27
+        },
+        {
+          "text": "and",
+          "conf": 95.0,
+          "left": 591,
+          "top": 66,
+          "width": 57,
+          "height": 24
+        },
+        {
+          "text": "put",
+          "conf": 95.0,
+          "left": 675,
+          "top": 65,
+          "width": 57,
+          "height": 33
+        },
+        {
+          "text": "out",
+          "conf": 69.0,
+          "left": 758,
+          "top": 66,
+          "width": 58,
+          "height": 25
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 846,
+          "top": 66,
+          "width": 57,
+          "height": 25
+        },
+        {
+          "text": "holo",
+          "conf": 27.0,
+          "left": 929,
+          "top": 66,
+          "width": 103,
+          "height": 25
+        },
+        {
+          "text": "caust",
+          "conf": 91.0,
+          "left": 21,
+          "top": 107,
+          "width": 99,
+          "height": 26
+        },
+        {
+          "text": "In",
+          "conf": 94.0,
+          "left": 152,
+          "top": 106,
+          "width": 31,
+          "height": 26
+        },
+        {
+          "text": "precisely",
+          "conf": 96.0,
+          "left": 210,
+          "top": 106,
+          "width": 185,
+          "height": 35
+        },
+        {
+          "text": "six",
+          "conf": 95.0,
+          "left": 422,
+          "top": 106,
+          "width": 57,
+          "height": 27
+        },
+        {
+          "text": "and",
+          "conf": 95.0,
+          "left": 506,
+          "top": 109,
+          "width": 56,
+          "height": 25
+        },
+        {
+          "text": "one-half",
+          "conf": 76.0,
+          "left": 589,
+          "top": 108,
+          "width": 163,
+          "height": 25
+        },
+        {
+          "text": "minutes,",
+          "conf": 87.0,
+          "left": 778,
+          "top": 107,
+          "width": 162,
+          "height": 27
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r020",
+      "region_id": "r020",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Article II! - Commissioner Rinald was \"very\npleased\" with the time recorded.\n",
+      "clean_text": "Article II! - Commissioner Rinald was \"very\npleased\" with the time recorded.",
+      "mean_confidence": 79.5,
+      "word_boxes": [
+        {
+          "text": "Article",
+          "conf": 96.0,
+          "left": 19,
+          "top": 22,
+          "width": 143,
+          "height": 26
+        },
+        {
+          "text": "II!",
+          "conf": 51.0,
+          "left": 193,
+          "top": 23,
+          "width": 49,
+          "height": 25
+        },
+        {
+          "text": "-",
+          "conf": 48.0,
+          "left": 270,
+          "top": 36,
+          "width": 20,
+          "height": 6
+        },
+        {
+          "text": "Commissioner",
+          "conf": 80.0,
+          "left": 314,
+          "top": 22,
+          "width": 248,
+          "height": 27
+        },
+        {
+          "text": "Rinald",
+          "conf": 91.0,
+          "left": 609,
+          "top": 22,
+          "width": 122,
+          "height": 27
+        },
+        {
+          "text": "was",
+          "conf": 67.0,
+          "left": 798,
+          "top": 30,
+          "width": 61,
+          "height": 20
+        },
+        {
+          "text": "\"very",
+          "conf": 67.0,
+          "left": 929,
+          "top": 23,
+          "width": 100,
+          "height": 36
+        },
+        {
+          "text": "pleased\"",
+          "conf": 76.0,
+          "left": 22,
+          "top": 64,
+          "width": 162,
+          "height": 34
+        },
+        {
+          "text": "with",
+          "conf": 95.0,
+          "left": 230,
+          "top": 64,
+          "width": 80,
+          "height": 26
+        },
+        {
+          "text": "the",
+          "conf": 96.0,
+          "left": 339,
+          "top": 66,
+          "width": 57,
+          "height": 24
+        },
+        {
+          "text": "time",
+          "conf": 96.0,
+          "left": 424,
+          "top": 64,
+          "width": 77,
+          "height": 27
+        },
+        {
+          "text": "recorded.",
+          "conf": 91.0,
+          "left": 527,
+          "top": 67,
+          "width": 180,
+          "height": 25
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r021",
+      "region_id": "r021",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "Filed and Affirmed by\n",
+      "clean_text": "Filed and Affirmed by",
+      "mean_confidence": 95.75,
+      "word_boxes": [
+        {
+          "text": "Filed",
+          "conf": 95.0,
+          "left": 22,
+          "top": 22,
+          "width": 101,
+          "height": 26
+        },
+        {
+          "text": "and",
+          "conf": 96.0,
+          "left": 151,
+          "top": 25,
+          "width": 57,
+          "height": 24
+        },
+        {
+          "text": "Affirmed",
+          "conf": 96.0,
+          "left": 234,
+          "top": 22,
+          "width": 165,
+          "height": 26
+        },
+        {
+          "text": "by",
+          "conf": 96.0,
+          "left": 427,
+          "top": 25,
+          "width": 36,
+          "height": 33
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r022",
+      "region_id": "r022",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "David H. Rinald\n",
+      "clean_text": "David H. Rinald",
+      "mean_confidence": 91.0,
+      "word_boxes": [
+        {
+          "text": "David",
+          "conf": 93.0,
+          "left": 24,
+          "top": 22,
+          "width": 102,
+          "height": 26
+        },
+        {
+          "text": "H.",
+          "conf": 88.0,
+          "left": 153,
+          "top": 24,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "Rinald",
+          "conf": 92.0,
+          "left": 215,
+          "top": 22,
+          "width": 123,
+          "height": 27
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r023",
+      "region_id": "r023",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "",
+      "clean_text": "",
+      "mean_confidence": null,
+      "word_boxes": [],
+      "warnings": [
+        "ocr_skipped_for_label"
+      ]
+    },
+    {
+      "crop_id": "c_r024",
+      "region_id": "r024",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "THE\nISSINFO\nSTAFF\n\nIndian Springs School Helena, Alabama\n\nCo-Editors TO\nDavid Dillard Allan Cruse\n\nEditorial Staff\nR. Crosby J. Shearin F. King P, Lentz\n\nReporters\nColeman Winslow Brown Darby Hamner’ Huggin\n\nIllustration\nPhil Bryson Richard Kil lough Howard Cruse\n\nPrinting & Distribution\nRice Bauerlein Wuescher Harrison Garrett\nMaulitz Raines Oldham Coffey Hoggard Tartt\n\nFaculty Advisors\n\nLeverette R, W. Johns !\n\nWm, Bob Moore:\n\n",
+      "clean_text": "THE\nISSINFO\nSTAFF\nIndian Springs School Helena, Alabama\nCo-Editors TO\nDavid Dillard Allan Cruse\nEditorial Staff\nR. Crosby J. Shearin F. King P, Lentz\nReporters\nColeman Winslow Brown Darby Hamner’ Huggin\nIllustration\nPhil Bryson Richard Kil lough Howard Cruse\nPrinting & Distribution\nRice Bauerlein Wuescher Harrison Garrett\nMaulitz Raines Oldham Coffey Hoggard Tartt\nFaculty Advisors\nLeverette R, W. Johns !\nWm, Bob Moore:",
+      "mean_confidence": 85.71,
+      "word_boxes": [
+        {
+          "text": "THE",
+          "conf": 96.0,
+          "left": 342,
+          "top": 81,
+          "width": 98,
+          "height": 40
+        },
+        {
+          "text": "ISSINFO",
+          "conf": 54.0,
+          "left": 402,
+          "top": 124,
+          "width": 335,
+          "height": 65
+        },
+        {
+          "text": "STAFF",
+          "conf": 96.0,
+          "left": 637,
+          "top": 193,
+          "width": 157,
+          "height": 41
+        },
+        {
+          "text": "Indian",
+          "conf": 96.0,
+          "left": 120,
+          "top": 279,
+          "width": 114,
+          "height": 27
+        },
+        {
+          "text": "Springs",
+          "conf": 95.0,
+          "left": 259,
+          "top": 279,
+          "width": 144,
+          "height": 35
+        },
+        {
+          "text": "School",
+          "conf": 96.0,
+          "left": 427,
+          "top": 280,
+          "width": 117,
+          "height": 26
+        },
+        {
+          "text": "Helena,",
+          "conf": 95.0,
+          "left": 682,
+          "top": 279,
+          "width": 141,
+          "height": 33
+        },
+        {
+          "text": "Alabama",
+          "conf": 96.0,
+          "left": 849,
+          "top": 279,
+          "width": 143,
+          "height": 27
+        },
+        {
+          "text": "Co-Editors",
+          "conf": 75.0,
+          "left": 449,
+          "top": 448,
+          "width": 208,
+          "height": 28
+        },
+        {
+          "text": "TO",
+          "conf": 94.0,
+          "left": 1180,
+          "top": 448,
+          "width": 65,
+          "height": 38
+        },
+        {
+          "text": "David",
+          "conf": 96.0,
+          "left": 177,
+          "top": 493,
+          "width": 101,
+          "height": 27
+        },
+        {
+          "text": "Dillard",
+          "conf": 95.0,
+          "left": 303,
+          "top": 492,
+          "width": 142,
+          "height": 27
+        },
+        {
+          "text": "Allan",
+          "conf": 94.0,
+          "left": 702,
+          "top": 491,
+          "width": 101,
+          "height": 27
+        },
+        {
+          "text": "Cruse",
+          "conf": 95.0,
+          "left": 828,
+          "top": 491,
+          "width": 102,
+          "height": 27
+        },
+        {
+          "text": "Editorial",
+          "conf": 94.0,
+          "left": 409,
+          "top": 576,
+          "width": 179,
+          "height": 27
+        },
+        {
+          "text": "Staff",
+          "conf": 96.0,
+          "left": 619,
+          "top": 577,
+          "width": 99,
+          "height": 26
+        },
+        {
+          "text": "R.",
+          "conf": 75.0,
+          "left": 71,
+          "top": 622,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "Crosby",
+          "conf": 96.0,
+          "left": 135,
+          "top": 621,
+          "width": 123,
+          "height": 33
+        },
+        {
+          "text": "J.",
+          "conf": 90.0,
+          "left": 350,
+          "top": 620,
+          "width": 32,
+          "height": 25
+        },
+        {
+          "text": "Shearin",
+          "conf": 90.0,
+          "left": 409,
+          "top": 618,
+          "width": 141,
+          "height": 27
+        },
+        {
+          "text": "F.",
+          "conf": 79.0,
+          "left": 638,
+          "top": 618,
+          "width": 37,
+          "height": 26
+        },
+        {
+          "text": "King",
+          "conf": 94.0,
+          "left": 703,
+          "top": 617,
+          "width": 80,
+          "height": 34
+        },
+        {
+          "text": "P,",
+          "conf": 59.0,
+          "left": 872,
+          "top": 618,
+          "width": 35,
+          "height": 26
+        },
+        {
+          "text": "Lentz",
+          "conf": 95.0,
+          "left": 934,
+          "top": 618,
+          "width": 100,
+          "height": 26
+        },
+        {
+          "text": "Reporters",
+          "conf": 96.0,
+          "left": 493,
+          "top": 703,
+          "width": 184,
+          "height": 33
+        },
+        {
+          "text": "Coleman",
+          "conf": 91.0,
+          "left": 49,
+          "top": 747,
+          "width": 145,
+          "height": 26
+        },
+        {
+          "text": "Winslow",
+          "conf": 91.0,
+          "left": 240,
+          "top": 745,
+          "width": 148,
+          "height": 27
+        },
+        {
+          "text": "Brown",
+          "conf": 95.0,
+          "left": 431,
+          "top": 746,
+          "width": 100,
+          "height": 25
+        },
+        {
+          "text": "Darby",
+          "conf": 91.0,
+          "left": 576,
+          "top": 746,
+          "width": 102,
+          "height": 32
+        },
+        {
+          "text": "Hamner’",
+          "conf": 33.0,
+          "left": 724,
+          "top": 745,
+          "width": 121,
+          "height": 25
+        },
+        {
+          "text": "Huggin",
+          "conf": 85.0,
+          "left": 893,
+          "top": 743,
+          "width": 120,
+          "height": 34
+        },
+        {
+          "text": "Illustration",
+          "conf": 57.0,
+          "left": 460,
+          "top": 828,
+          "width": 238,
+          "height": 27
+        },
+        {
+          "text": "Phil",
+          "conf": 96.0,
+          "left": 94,
+          "top": 873,
+          "width": 75,
+          "height": 26
+        },
+        {
+          "text": "Bryson",
+          "conf": 74.0,
+          "left": 200,
+          "top": 873,
+          "width": 122,
+          "height": 33
+        },
+        {
+          "text": "Richard",
+          "conf": 94.0,
+          "left": 389,
+          "top": 871,
+          "width": 143,
+          "height": 27
+        },
+        {
+          "text": "Kil",
+          "conf": 34.0,
+          "left": 559,
+          "top": 871,
+          "width": 52,
+          "height": 26
+        },
+        {
+          "text": "lough",
+          "conf": 34.0,
+          "left": 628,
+          "top": 871,
+          "width": 91,
+          "height": 33
+        },
+        {
+          "text": "Howard",
+          "conf": 95.0,
+          "left": 788,
+          "top": 870,
+          "width": 121,
+          "height": 26
+        },
+        {
+          "text": "Cruse",
+          "conf": 96.0,
+          "left": 934,
+          "top": 870,
+          "width": 102,
+          "height": 25
+        },
+        {
+          "text": "Printing",
+          "conf": 93.0,
+          "left": 328,
+          "top": 956,
+          "width": 163,
+          "height": 34
+        },
+        {
+          "text": "&",
+          "conf": 93.0,
+          "left": 517,
+          "top": 957,
+          "width": 17,
+          "height": 25
+        },
+        {
+          "text": "Distribution",
+          "conf": 96.0,
+          "left": 557,
+          "top": 955,
+          "width": 247,
+          "height": 27
+        },
+        {
+          "text": "Rice",
+          "conf": 68.0,
+          "left": 50,
+          "top": 1002,
+          "width": 82,
+          "height": 26
+        },
+        {
+          "text": "Bauerlein",
+          "conf": 68.0,
+          "left": 199,
+          "top": 1000,
+          "width": 185,
+          "height": 27
+        },
+        {
+          "text": "Wuescher",
+          "conf": 89.0,
+          "left": 452,
+          "top": 1000,
+          "width": 164,
+          "height": 25
+        },
+        {
+          "text": "Harrison",
+          "conf": 95.0,
+          "left": 684,
+          "top": 998,
+          "width": 161,
+          "height": 27
+        },
+        {
+          "text": "Garrett",
+          "conf": 95.0,
+          "left": 914,
+          "top": 998,
+          "width": 140,
+          "height": 26
+        },
+        {
+          "text": "Maulitz",
+          "conf": 90.0,
+          "left": 49,
+          "top": 1044,
+          "width": 145,
+          "height": 26
+        },
+        {
+          "text": "Raines",
+          "conf": 91.0,
+          "left": 241,
+          "top": 1042,
+          "width": 124,
+          "height": 27
+        },
+        {
+          "text": "Oldham",
+          "conf": 86.0,
+          "left": 411,
+          "top": 1042,
+          "width": 124,
+          "height": 25
+        },
+        {
+          "text": "Coffey",
+          "conf": 86.0,
+          "left": 600,
+          "top": 1042,
+          "width": 121,
+          "height": 32
+        },
+        {
+          "text": "Hoggard",
+          "conf": 91.0,
+          "left": 768,
+          "top": 1042,
+          "width": 141,
+          "height": 31
+        },
+        {
+          "text": "Tartt",
+          "conf": 90.0,
+          "left": 954,
+          "top": 1040,
+          "width": 100,
+          "height": 26
+        },
+        {
+          "text": "Faculty",
+          "conf": 96.0,
+          "left": 388,
+          "top": 1127,
+          "width": 144,
+          "height": 33
+        },
+        {
+          "text": "Advisors",
+          "conf": 96.0,
+          "left": 556,
+          "top": 1125,
+          "width": 164,
+          "height": 26
+        },
+        {
+          "text": "Leverette",
+          "conf": 89.0,
+          "left": 179,
+          "top": 1170,
+          "width": 185,
+          "height": 25
+        },
+        {
+          "text": "R,",
+          "conf": 69.0,
+          "left": 474,
+          "top": 1169,
+          "width": 35,
+          "height": 25
+        },
+        {
+          "text": "W.",
+          "conf": 84.0,
+          "left": 534,
+          "top": 1169,
+          "width": 38,
+          "height": 25
+        },
+        {
+          "text": "Johns",
+          "conf": 94.0,
+          "left": 602,
+          "top": 1169,
+          "width": 99,
+          "height": 24
+        },
+        {
+          "text": "!",
+          "conf": 69.0,
+          "left": 1003,
+          "top": 1151,
+          "width": 10,
+          "height": 27
+        },
+        {
+          "text": "Wm,",
+          "conf": 83.0,
+          "left": 92,
+          "top": 1171,
+          "width": 55,
+          "height": 26
+        },
+        {
+          "text": "Bob",
+          "conf": 96.0,
+          "left": 810,
+          "top": 1167,
+          "width": 59,
+          "height": 24
+        },
+        {
+          "text": "Moore:",
+          "conf": 90.0,
+          "left": 891,
+          "top": 1168,
+          "width": 114,
+          "height": 24
+        }
+      ],
+      "warnings": []
+    },
+    {
+      "crop_id": "c_r025",
+      "region_id": "r025",
+      "page_id": "issue_test_p006",
+      "ocr_engine": "tesseract",
+      "ocr_language": "eng",
+      "raw_text": "\"ISSINFO\n\nSTAFF\n",
+      "clean_text": "\"ISSINFO\nSTAFF",
+      "mean_confidence": 48.0,
+      "word_boxes": [
+        {
+          "text": "\"ISSINFO",
+          "conf": 0.0,
+          "left": 13,
+          "top": 17,
+          "width": 393,
+          "height": 108
+        },
+        {
+          "text": "STAFF",
+          "conf": 96.0,
+          "left": 307,
+          "top": 129,
+          "width": 157,
+          "height": 40
+        }
+      ],
+      "warnings": []
+    }
+  ],
+  "review_artifacts": {
+    "overlay_path": "data/output_poc/run_20260611_180246/overlays/page_006_overlay.png",
+    "text_report_path": "data/output_poc/run_20260611_180246/reports/page_006_ocr_report.txt",
+    "contact_sheet_path": "data/output_poc/run_20260611_180246/reports/page_006_crop_contact_sheet.png"
+  },
+  "warnings": [],
+  "errors": []
+}

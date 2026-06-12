@@ -1,0 +1,1245 @@
+Page 1 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_181350/rendered_pages/page_001.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: unknown | Raw label: abandon
+Confidence: 0.297
+Box: [0, 186, 132, 2448]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r001_unknown_conf_0p30.png
+Should OCR: True
+OCR confidence: None
+
+[no OCR text]
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: headline | Raw label: title
+Confidence: 0.755
+Box: [281, 231, 4937, 546]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r002_headline_conf_0p75.png
+Should OCR: True
+OCR confidence: 75.0
+
+SHATTLE DAILY POST-INTELLIGENCER.
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: headline | Raw label: title
+Confidence: 0.240
+Box: [256, 572, 1344, 657]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r003_headline_conf_0p24.png
+Should OCR: True
+OCR confidence: 52.5
+
+AiLY POST, Established in 1878. } mee. sho es
+DAILY POSTILIGENCER, In tave, (CONSOLIDATED IN 1881,
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: unknown | Raw label: table_caption
+Confidence: 0.425
+Box: [1831, 594, 3611, 672]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r004_unknown_conf_0p42.png
+Should OCR: True
+OCR confidence: 88.14
+
+‘SEATTLE, W.T., FRIDAY MORNING, APRIL 7, 1882.
+
+--------------------------------------------------------------------------------
+Region: r005
+Label: unknown | Raw label: table
+Confidence: 0.729
+Box: [2611, 597, 4999, 6893]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r005_unknown_conf_0p73.png
+Should OCR: True
+OCR confidence: 69.24
+
+AY MORNING, APRIL 7, 1882. fo. VOL. W-NO. | 3
+on
+NEW ADVERISEMENTS.
+Na eT en ee ee
+MISC ELLANEOUS.
+eee te en enw
+PaciFic [MUTUAL WALD_& CAMPBELL
+‘Hardware, Iron, Steel, &c.
+Life Insurance Co. of California.
+A. McKINNIE, Manager
+FOR OREGON, WASHINGTON AND IDAHO TERRITORIES.
+Office—102 First st., Portland, Oregon.
+PORTLAND BOARD.
+) References: } Referenecs: ; Md
+|| CHAS. HODGE, of Hodge. Davis & Co. |G. E. NOTTAGE, M.D., Examiner and { = EN.
+| JAMES STEEL, Cashier First Nacional | Physician
+Bank. iJ. ~ ge of J. K. Gill & Co., Station-
+J. A. STROWBRIDGE, Wholesale | }
+Leather and Findings. | M. $. "BU RRELL, of Knapp, Burrell & |
+iC. A. hed Six of Dolph, Bronaugk, ; Co.
+ry h & Simon iW. Ww. SPAULDING, Packer and Cattle
+sas HMCCRARES, of J. MoCraken | Dealer.
+| ANDREW ROBERTS, of Fishel &
+L. Cc. « (SNRICHSEN, of Henrichsen &! Roberts.
+Greenberg. C. M. WIBERG, Boots and Shoes. U Ee a e r a 240) n S
+SEATTLE BOARD.
+Ww
+GEORGE D. HILL. County Treasurer. | GEORGE W, STETSON, of Stetson tb The best Wagon on wheels. We have just received 1s car load, em
+“A — “was fe
+|
+|
+|
+JESSE W. GEORGE, Capitalist. t | ware on the Sound. ze, Call and inspect. We klso carry the largest stock of Hard-
+GEORGE W@HARRIS, Banker. W.A. JENNINGS, Wholesale & Retail! —
+C. P. STONE, Grocer. 1 Grocer. ‘6 Se ee ae
+Each of the above named persons has $10,000 inearanee in this Company. h e H a Vv
+C. H. HANFORD, Sec y and ARorney. rT a n a,’
+THE NEW WHOLESALE
+GAR AND TOBACCO HOUSE
+ROBERT KNIPE, —— ——- apl-tf |
+Grand Cut Down!
+Grand Cut Down!
+capes win ic Cigars and Tobaccos kept in stock.
+LOWER THAN THE LOWEST! =
+ee
+erschaum Goods,
+Playing Cards, co
+Tomato, 2} Ib tins, full sient per dozen, - + $125
+i Table —— —_ * -- Orders from neighboring towns and the
+6 Ibs. Costa Rica Coffee, unmixed clear, - - - 1£09/Country are solicited and will receive prompt
+7 Ibs. Costa Rica Coffee, clear plain, - : - 1 00/ attention.
+ane °|CUCC Kl 1 00) Our factory in San Francisco is at 408 and
+1) Ibs. Dry — Sugar, oo. ae . 00/410 Sacramento street.
+apan _ rom : oa . . 25 os. =
+(Anal te gta te eatin and take price and examine goods. ae Commercial street, Seattle, WwW. Te
+| L. REINIG, > Ca
+eran Corner Marion and Front sts. _| MOOR E, HUNT & © oO,
+The California Jesse Moore & Co,’s
+CIGAR AND TOBACCO STORE tae
+RECEIVED VIA CAPE HORN AND BY RAILROAD.
+KEEPS CONSTANTLY ON HAND | yy BA, hy { San Francisco, Cal.
+The Finest and Best Selected Stock of Imported and Domestic BLAN CHARD ARD & CO
+CIGARS, CIGARETTES, neta *’
+MEERSCHAUM PIPES, ALL OF THE ABOVE BRANDS,
+TOBACCOS and a Building. Mill areets —— ee
+AMBER GOODS.|crarTiE LUMBER AND COMMERCIAL COMPANY'S
+A FINE STOCK OF i
+CUTLERY, NOTIONS, PLAYING CARDS, ETC., Saw and Planing Mills,
+At Lowest Market Rates. ASH AN D DOOR F ‘ACTORY
+DAN. WERTHEIMER,
+Manufactures all kinds of
+mh30-tf Mill at., next door te Post seen Seattie "
+— sing ” Rough and Dressed Lumber, Doors, Sash,
+= E E ‘D SS. We always use the Prize Blinds, Frames, Shutters, &c., &c.
+Baking Powder. Orders from abroad will e3 Bay xtly attended to and satisfaction warranted,
+2 Orders for Spars, Piulcs and ber will be filled on short notice.
+WE, BANE JUST RECEIVED FROM Why ? Mill and office on Front —" Address +. pantie
+. *Kinson, * s P. J. s
+full supply of It is full weight. . ear
+. { L. H. TENNY.
+Garden and Field Seed. * it wat "a best article im) FW. Grouse, |irectom — | J. M. FRINK, ent
+These are the only seeds suited to this
+e fM 1g
+| lence ease wuarante an Ee core eigen WASHI NGTON IRON W ORKS
+they are ; give poor satisfaction. Build Engines and Machinery.
+FRESH AND RELIABLE. |” i pleaseth the family be-| FOUNDRY #ND MACHINE WORK IN IRON AND BRASS
+“or sale at catalogue prices; ’
+discount to the trade. cause it never faileth. DONE PROMPTLY TO ORDER.
+oo <1 & SNY Engines set up--Hcusework a Speciaity--Pattern shop in
+KELLOGG & SNYDER. | Ask for the Prize Baking| ~"® Pconnection with the Works. tarlad
+. > ’ » are
+See. vn Sogn om tekond ant Sucka nn arte Ralroed Depots At
+| Steamer Phantom, | TAKE no other, and
+CAPT. J. SCOLAND, MAKE your Grocer always Ww Al JSH &TD AULD
+4 ELIVER SUPPLIES TO LOG-
+ae e caape host the ees and do | Keep it Pi hand. Importers and Wholesale Dealers in
+a gene! towing jusiness. or terms ap-| _mh26-dawt :
+ply to the captai board. When 1 re
+aeethe ener will be Sound at Harring: . | wi N ES, LIQU 10 ae & A N D CIGARS.
+ton & Smith’ 8 wharf. mhigtt™ i 9) rt 4
+e eo we 7.
+For q Rew Days Only! | OUR STOCK EMBRACES EVERYTHING IN THE LINE OF THE TRADF
+EATILE LODGE NO. ¢ LO. G. T.. lling at prices that cannot be beat, and respectfully solicit the
+Saves Milla fit a poe ei noe ay
+OME GOOD BARGAINS IN LOTS | _ seas AK HNSON, W.C.T. Prompt and carefal attention will ke given to all orders with which the trade
+After ee saveneah the prices ot} W™. L. Lin INDSLLY, M. : fist or public may favor us,
+- | other dealers, call and compare them w ith |
+Commereial st., opposite Opera ——— ae
+property for sale by
+nl$+tf
+. r.scott, (Creal Cakes|~ ‘NOTICH, | SEATTLE
+_mhe S3-tf _ Next doer to P. 0. |
+;
+ROOMS TO LET. lee npr oa eps COUNTY COMMISSIONERS, oF , TOW N LOTS.
+Evory Day
+bids ED ee the indigent omy _
+i said nty with board, ne. clothing.
+em ge Rad oh ea ” i wa ashing. thedicinen aid all ne aod cary mi i Tue, CHOICEST PROPERSY 3 My Ad
+er the Free Methodist Church sate PIPER'S. a souinmnees aS Geet on offered for sale in this city is
+miztf G. W. GILLET1 | otf | From and after the 10:h day y of “tay. . “b. | Wy’ N ADDITION,
+) ean —ae a | ALL KINDS OF _ he - Beast olosesiielt hide pon wes a BIGELO
+‘oun
+PLASTERINC. REAL ESTATE Ss iii PRICK FROM
+ust be filed with the County
+Jpeg cee cures + Bonght, Sold and Rachanged |22e"sSartwrcuesaees| $4040 150 per Lot,
+public as a competent aa Be
+ent as one-
+|  PLASTHRER,| | ESHELMAN, STILLWELL 800. |"*Perorderot the Board. 4, | bey terns of Parmer ad ime
+Prepared to do any and ail work offering. | mhis-tt Room No. 2, Post Bu‘lding. pars. of Kitsap County, W. T. Bigelow's Addition is in the northers
+P| 0 } Port Mavisox, W. T., March i7, 1282. ‘= of the ce onelie
+} n; ils property be
+& aster maments | FU R N ITU RE, | mhis3wdaw to Paring wil €oeee es
+ept constantly on ha in variety to } | by applying to
+suit, for sale at O. C. Shorey's, on Front! ; us DEBILITY 3 BIGELOW,
+street. ay i ; N ERVO : ! fei7-tf At the Taina Surest Market.
+A ____ eae UPHOLSTERY, A Sure Cure Guaranteed... ———————————
+R, E.C. WEST'S NERVE axp BR. Die | NOTICE OF
+FOR SALE. BEDDING, pg meth Da
+iB ATA BARGAIN! |
+4
+i
+Meese Dorimeeear inveterate | ‘Dissolution of Copartnership.
+CAMP CHAIRS. CHAIRS torrhaa, ney olan
+QO 46 RES OF LAND Vi "ITHIN two! yeanae aa premature old age caused f oe |
+s AND SPRING CHAIRS, exertion, self-abuse or over-indulgence.
+at d only half & jeath, | {MH PARTNERSHIP HERETOFORE
+asthe Q ites of Pa Title perfect. y ALL STYLES. | Wwhich leads to misery, decay ena coat he "| HEE Gyros.
+One box will cure recent cases. ach box | existing between J. E.
+Apply to j — th’s treatment: one dollar | Daniel W ertheiner. doing business
+phi HENRY UBLFELDER. Co it fer? a. nar ae Wones lor Sve dollars; sent by er he firm name of Walton & Wertheimer,
+-| mbStt alerchant. Frout st. | CLARKE, AMDERSON & COS, | snail prepaid on rece:pt of price. We ear in Seattle, attheir plac eof business known
+: = og jal st sralal-tf wf {antee six boxes to cure any case. With) oa the “California Cigar and Tobscec
+; S | Commerch = = > each order received by us for six boxes, | House.” is this day dissolved a mutual
+ATA Fa G accompanied with five dollars, we will! consent ; Daniel Wertheimer } ise, Walton
+Lesexer th ruc Worl. | soak purchaser our written guarantee | ¢ ased nterest of
+os: patents. premiueme ¥ turn the money if the treatment does ; in said firm, and he A BS
+Dh (te New amt Bee a HEA DRAY! N pot effet acure. Guarantees issued only | prs of all the debts of. rm, Le
+ete poy eg < to do all xinds of WOUDAKD, CLARKE & CO., ebts due said
+at oy Have sso on hand |” Wholesale and ftetail Dra ax
+oa piano truck fer "fe ie cacti moving Orders by mail et regular prices, jy| Seatrim, March 25, miPatdadty
+
+--------------------------------------------------------------------------------
+Region: r006
+Label: article_text | Raw label: plain text
+Confidence: 0.596
+Box: [4455, 611, 4931, 686]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r006_article_text_conf_0p60.png
+Should OCR: True
+OCR confidence: 62.0
+
+VOL. I--NO. 3.
+
+--------------------------------------------------------------------------------
+Region: r007
+Label: article_text | Raw label: plain text
+Confidence: 0.273
+Box: [803, 698, 1398, 1174]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r007_article_text_conf_0p27.png
+Should OCR: True
+OCR confidence: 83.06
+
+ing on the 270) level will commence. D.
+| E. McCarthy. of the Evening Chronicle,
+| yesterday took out an attachment
+against the New York Mining Commpa-
+) | ny’s Property for $3136, for advertising
+| the delingnent list. Superintendent
+| Canavan has filed a bond guaranteeing
+| the amount to the Sheriff, provided judg-
+| ment be obtained against the compiny,
+thus preventing the attachment of the |
+| property, and the placing of an officer’
+| in the works. |
+The Weta tuctatacd ;
+
+--------------------------------------------------------------------------------
+Region: r008
+Label: unknown | Raw label: abandon
+Confidence: 0.302
+Box: [0, 879, 101, 7048]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r008_unknown_conf_0p30.png
+Should OCR: True
+OCR confidence: 63.31
+
+VG.
+Our
+ly to
+ODS
+ERY
+lety,
+lar.
+the
+risco
+ular
+nts.
+He
+
+--------------------------------------------------------------------------------
+Region: r009
+Label: article_text | Raw label: plain text
+Confidence: 0.351
+Box: [228, 1078, 788, 1263]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r009_article_text_conf_0p35.png
+Should OCR: True
+OCR confidence: 91.09
+
+Will not Stand the Expense.
+The Commissioner of Indian Affairs
+refases to farnish money for the appeal
+of Crow Dog's sentence for killing
+
+--------------------------------------------------------------------------------
+Region: r010
+Label: article_text | Raw label: plain text
+Confidence: 0.255
+Box: [800, 1180, 1397, 1913]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r010_article_text_conf_0p26.png
+Should OCR: True
+OCR confidence: 85.1
+
+The Veto sustained
+Wasuincrox, April 6.—The Senate
+vote on the question to refer the Chi-
+nese bill to the Committee on Foreign
+| Relations resulted in ayes 18 and noes’
+| 32, a party vote. On the question, shall |
+the bill pass notwithstanding the ob- |
+jections of the President, the vote was
+ayes 29 and nees 21;s0 the bill failed, |
+two-thirds not having voted in the af- |
+firmative. The vote in detail was, yeas.
+|| —Bayard, Beck, Call, Cameron of Wis- |
+| consin, Cockrell, Coke, Davis of Iowa, |
+Fair, Farley, Gorman, Grover, Hamp-
+ton, Harris, Hill of Colorado, John-
+ston, Jones of Nevada, James, Me-
+Pherson, Makey, Miller of California,
+Miller of New York, Morgan, Pendle
+ton, Pugh, Slater, Teller, Vest, Voorhees
+| and Walker—2).
+|
+|
+Yi}
+}
+
+--------------------------------------------------------------------------------
+Region: r011
+Label: article_text | Raw label: plain text
+Confidence: 0.668
+Box: [231, 1270, 778, 1416]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r011_article_text_conf_0p67.png
+Should OCR: True
+OCR confidence: 75.92
+
+The Presidential Count.
+The bill to regulate the Presidential
+count was restored to its place aa un-
+finished business.
+s @bden nse tf opsttiand
+
+--------------------------------------------------------------------------------
+Region: r012
+Label: article_text | Raw label: plain text
+Confidence: 0.572
+Box: [227, 1415, 780, 1565]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r012_article_text_conf_0p57.png
+Should OCR: True
+OCR confidence: 81.81
+
+A Proper Verdict.
+Crasuestos, (S. ©.) April §.—The
+Revenue officers on trial for the murder
+of Ladd are declared not guilty.
+
+--------------------------------------------------------------------------------
+Region: r013
+Label: article_text | Raw label: plain text
+Confidence: 0.467
+Box: [226, 1563, 779, 1850]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r013_article_text_conf_0p47.png
+Should OCR: True
+OCR confidence: 84.12
+
+eee in
+Democrats Carry Milwaukee.
+Muwavxer, ( Wis.) April 6.—The eng
+tire Republican municipal ticket, head-
+od by ex-Governor Ludington for May-
+or, isdefeated with the exception of City
+Treasarer. The day was rainy and bad,
+and the Democrats generally made
+gains.
+
+--------------------------------------------------------------------------------
+Region: r014
+Label: headline | Raw label: title
+Confidence: 0.518
+Box: [3028, 1684, 3356, 1723]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r014_headline_conf_0p52.png
+Should OCR: True
+OCR confidence: 94.0
+
+SEATTLE BOARD.
+
+--------------------------------------------------------------------------------
+Region: r015
+Label: article_text | Raw label: plain text
+Confidence: 0.255
+Box: [225, 1869, 774, 2121]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r015_article_text_conf_0p25.png
+Should OCR: True
+OCR confidence: 79.27
+
+—
+Charged with Murder.
+Gr. Joszru, (Mo.) April 6.—The two
+Ford brothers are in jail, charged with
+marder, under a warrant sworn oat by
+Mes. James. They will not be inter-
+viewod.and refuse admittance to «ll com-
+ors.
+a ee a
+
+--------------------------------------------------------------------------------
+Region: r016
+Label: article_text | Raw label: plain text
+Confidence: 0.340
+Box: [801, 1914, 1389, 2141]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r016_article_text_conf_0p34.png
+Should OCR: True
+OCR confidence: 85.92
+
+Nays—Aldrich, Anthony, Blair, Davis
+of Illinois, Dawes, Frye, Harrison,
+Hawley, Hoar, Ingalls, Kellogg, MeMil-
+lan, Mitchell, Morrill, Platt, Plumb,
+Roliins, Sawyer, Sewell, Sherman and
+Windom—?1.
+
+--------------------------------------------------------------------------------
+Region: r017
+Label: article_text | Raw label: plain text
+Confidence: 0.274
+Box: [2647, 1875, 3757, 1986]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r017_article_text_conf_0p27.png
+Should OCR: True
+OCR confidence: 86.25
+
+Each of the above named persons has $10,000 inearanee in this Company.
+C. H. HANFORD, Sec y and ARorney.
+ROBERT KNIPE, Local Agent. apl-tt
+
+--------------------------------------------------------------------------------
+Region: r018
+Label: article_text | Raw label: plain text
+Confidence: 0.796
+Box: [224, 2130, 778, 2614]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r018_article_text_conf_0p80.png
+Should OCR: True
+OCR confidence: 88.74
+
+More Democrtic Gains.
+Carcaco, April 6.—The elections to-
+day were decidedly fayorable to Demo-
+erate in this city. Eighteen Aldermen
+and town candidates were voted for.
+The North town went Democratic by
+four to five thousand majority; the
+South town is Republican by a small
+majority, and the West town is so close
+that perhaps the official figures will be
+required. The Democrats gain five and
+maybe six Aldermen, and will havea
+soajority of the Coancil.
+
+--------------------------------------------------------------------------------
+Region: r019
+Label: article_text | Raw label: plain text
+Confidence: 0.387
+Box: [799, 2367, 1395, 2675]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r019_article_text_conf_0p39.png
+Should OCR: True
+OCR confidence: 76.96
+
+Sasst Bree y SST SEL Se
+Cameron, of Pennsylvania, from the |
+Committee on Naval Affairs, reported
+without arnendments a bill forthe re-
+lief of the officers and crew of the
+U. 8. steamer Monitor, who participated
+inthe action with Sthe rebel ironclad
+Merrimac, in 1562. The bill appropri-
+ates $20,090.
+Pe ee ee
+
+--------------------------------------------------------------------------------
+Region: r020
+Label: article_text | Raw label: plain text
+Confidence: 0.816
+Box: [223, 2612, 775, 2828]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r020_article_text_conf_0p82.png
+Should OCR: True
+OCR confidence: 87.64
+
+a
+Vote of Approval.
+Newark, (N.J.) April 6.—The New-
+ark Methodist Episcopal Conference
+passed a resolution approving Presi-
+dent Arthur’s veto of the anti-Chinese
+vill.
+
+--------------------------------------------------------------------------------
+Region: r021
+Label: article_text | Raw label: plain text
+Confidence: 0.547
+Box: [795, 2691, 1389, 4201]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r021_article_text_conf_0p55.png
+Should OCR: True
+OCR confidence: 90.24
+
+Opinions on the Veto.
+Wasuinaton, April 6.—There will be
+no attempt to override the President's
+veto of the Chinese bill, and it is not at
+all probab!e that any modified bill will
+be passed. The Democrats are entirely
+satisfied to let the onus of the defeat of
+anti-Chinese legislation rest on the
+President, and there are not enough
+Republicans favorable to the ideas
+vetoed in the bill to bring a new bil! to
+avote. Gen. Rosecrans claims that the
+Democrats wili control the next House.
+Republicans will not, he thinks, even
+attempt to contest the Congressional
+elections in California, Oregon and Ne-
+vada, while the labor interest from one
+end of the country to the other will be
+arrayed against the President's party.
+Page expresses himself disappointed
+and disheartened. He had prepared
+himself for a qualified veto, but the
+document is scarcely that, it being pro-
+bably impossible to frame a bill which
+will be effective to exclude Chinese and
+not be open to the objections found by
+the President to the present bill. Pago
+does not expect to pass the bil! over |
+the veto, because Democrats
+will now refuse to help. M+ means, |
+however, to put them on record, if possi-
+ble. He is sure all Republicans in the
+House who voted for it originally will
+vote to pass it over the veto if they have
+achance. Senator Miller, of California, |
+thinks the President has made a grave
+political mistake, which will weaken
+the Administration all over the country |
+by arraying the labor interest *nguinst
+the Republican party.
+What BPariew and Page anv.
+
+--------------------------------------------------------------------------------
+Region: r022
+Label: article_text | Raw label: plain text
+Confidence: 0.685
+Box: [216, 2836, 778, 3938]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r022_article_text_conf_0p69.png
+Should OCR: True
+OCR confidence: 88.74
+
+Retirement of Military Officers.
+Wasnixaton, April 6.—The passage of
+thearmy appropriation bill with the
+compulsory retirement clause by so
+large a majority insures its passage by
+the Senate. The most important legis-
+lation for the army since the reorgani-
+zation in 1869 will be the forty-two offi-
+cers, nearly all aboye the rank of
+Major, retired at once. ‘Che larger part
+will be from the staff, | but
+every regiment in the lins affected more
+or leas. Next year compulsory retire-
+mect will be about 20, and the follow-
+ing year about the same. Sheridan
+does not favor exception, as he is only
+56 years old, and has therefore an ex-
+pectation of seven years in command.
+Gen. Hancock is 5%, and unless Sheri-
+dan dies he can have no expectation of
+~eommanding and being general-in-
+chief. Gen. Ingalls, just made Quarter-
+master General, will retire at once, as
+will Gen. Ekin of the same company.
+Petitions signed by over 1200 ofticers
+have been filed for presentation to the
+Senate, soon as the bill comes up, ask-|
+ing for the retention of the compulsory |
+retirement clause.. |
+
+--------------------------------------------------------------------------------
+Region: r023
+Label: headline | Raw label: title
+Confidence: 0.460
+Box: [3091, 3162, 3742, 3286]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r023_headline_conf_0p46.png
+Should OCR: True
+OCR confidence: 79.0
+
+££ REINIG,
+Corner Marion and Front sts.
+
+--------------------------------------------------------------------------------
+Region: r024
+Label: headline | Raw label: title
+Confidence: 0.636
+Box: [2615, 3311, 3779, 3534]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r024_headline_conf_0p64.png
+Should OCR: True
+OCR confidence: 76.0
+
+GIGAR AN AND TOBACCO. STORE
+
+--------------------------------------------------------------------------------
+Region: r025
+Label: article_text | Raw label: plain text
+Confidence: 0.354
+Box: [2920, 3547, 3467, 3592]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r025_article_text_conf_0p35.png
+Should OCR: True
+OCR confidence: 95.0
+
+KEEPS CONSTANTLY ON HAND
+
+--------------------------------------------------------------------------------
+Region: r026
+Label: article_text | Raw label: plain text
+Confidence: 0.469
+Box: [1412, 3861, 1988, 4240]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r026_article_text_conf_0p47.png
+Should OCR: True
+OCR confidence: 88.72
+
+tare tie icc inal a’
+New England Senators. while they
+are gratified that the measure was ve-
+toed, and that a new one must be made
+less objectionable than the one against
+which they struggled in vain, say that
+the veto message proves that the Presi-
+dent is with the Pacific Coast in princi-
+ple, and only disagrees with them over
+the length of time to which restriction
+shall be carried.
+
+--------------------------------------------------------------------------------
+Region: r027
+Label: article_text | Raw label: plain text
+Confidence: 0.793
+Box: [221, 3938, 781, 4235]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r027_article_text_conf_0p79.png
+Should OCR: True
+OCR confidence: 90.29
+
+Three Big Appointments.
+Wasuinaton, April 6.—The President
+nominated Henry U. Teller, of Colo-
+rado, Secretary of the Interior; Wm.
+E. Chandler, of New |Hampshire, Seore-
+tary of the Navy; Wm. H. Hunt, of
+Louisiana, Envoy Extraordiary and
+Minister Plenipotentiary to Russia.
+
+--------------------------------------------------------------------------------
+Region: r028
+Label: article_text | Raw label: plain text
+Confidence: 0.324
+Box: [217, 4244, 780, 5237]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r028_article_text_conf_0p32.png
+Should OCR: True
+OCR confidence: 87.54
+
+Heavy Failure.
+Bancor, (Me.) April 6.—It is announc-
+ed here that Wm. Plaisted & Son, pro-
+prietors of large tanneries at Lincoln
+and Princeton, have failed. Liabilities
+are estimated at $100,000; assets small.
+American Citizens in British Jalts.
+Wasaxoron, April 6.—In relation to
+the House resolutton concerning the im-
+prisonment of American citizens by
+authority of the British Government, the
+of State writes to inform the
+President that active negotiations, con-|
+ducted in s spirit of entire friendship:
+baye been for some time in prosecution. |
+Information has been received at the
+Department of State that all American
+Citizens held as prisoners in Ireland ex-
+Cept three have, been released, and
+that since further information has
+Teached the Secretary that O'Conner,
+Hart, Walsh, Dalton and White are
+how in prison. Negotiations are still
+being conducted with a view to the re-
+lease of the remaining prisoners, and he
+hopes the result will be satisfactory.
+Beavy Debts and Liabilities.
+
+--------------------------------------------------------------------------------
+Region: r029
+Label: article_text | Raw label: plain text
+Confidence: 0.722
+Box: [794, 4214, 1394, 4873]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r029_article_text_conf_0p72.png
+Should OCR: True
+OCR confidence: 88.67
+
+What fFaricy and Page say.
+Senator Farley, in conversation about
+the present outlook, says: Judging from
+the tone of the veto it will be very difi-
+cult to frame any new bill that will be
+acceptable tothe President, and another
+difficulty is also encountered in view of
+the adyanced stage of the session to get
+Jany bill through both Houses. Miller
+said he had learned on good authority
+that the message was writteu by the At-
+torney General. He intendsto try to
+frame a bill at once to give a ten years’
+suspension of immigration, with such
+machinery to carry it into operation as
+will be effective, aud not liable to any
+| decided objection specified in the Presi- )
+| dent’s message.
+oa a ae
+
+--------------------------------------------------------------------------------
+Region: r030
+Label: article_text | Raw label: plain text
+Confidence: 0.729
+Box: [1412, 4243, 1991, 4742]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r030_article_text_conf_0p73.png
+Should OCR: True
+OCR confidence: 95.03
+
+The one chief objection to the meas-
+ure was because of its violation of the
+principles of universal freedom, by
+which all men have the right to go
+where they please, and seek happiness
+and profit in their own chosen way.
+Pacific Coast people are of course dis-
+heartened and downcast. They de-
+clare that the veto means the loss to the
+Republican party of California, Oregon
+and Nevada, and some of them go so far
+as to say that the Republican party has
+elected its last President.
+
+--------------------------------------------------------------------------------
+Region: r031
+Label: headline | Raw label: title
+Confidence: 0.386
+Box: [2648, 4493, 3151, 4555]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r031_headline_conf_0p39.png
+Should OCR: True
+OCR confidence: 96.0
+
+Carden and Field Seed.
+
+--------------------------------------------------------------------------------
+Region: r032
+Label: article_text | Raw label: plain text
+Confidence: 0.258
+Box: [3862, 4480, 4882, 4565]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r032_article_text_conf_0p26.png
+Should OCR: True
+OCR confidence: 74.29
+
+L. H. TENNY.
+GE tp J. M. i
+J. W. GEORGE, | Directors tendent.
+J. M. FRINK,
+
+--------------------------------------------------------------------------------
+Region: r033
+Label: headline | Raw label: title
+Confidence: 0.576
+Box: [1550, 4765, 1839, 4814]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r033_headline_conf_0p58.png
+Should OCR: True
+OCR confidence: 81.0
+
+FORSIGN.
+
+--------------------------------------------------------------------------------
+Region: r034
+Label: article_text | Raw label: plain text
+Confidence: 0.714
+Box: [1413, 4840, 1999, 5063]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r034_article_text_conf_0p71.png
+Should OCR: True
+OCR confidence: 83.04
+
+}
+A Canard Denied.
+Pais, April 6.—DeLesseps donies that
+the Panama Canal Company intend to
+takeup the Nicaruaguan concession if
+the American grantees permit it to
+lapse.
+
+--------------------------------------------------------------------------------
+Region: r035
+Label: headline | Raw label: title
+Confidence: 0.284
+Box: [3828, 4950, 4970, 5037]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r035_headline_conf_0p28.png
+Should OCR: True
+OCR confidence: 90.33
+
+WALSH & AULD
+
+--------------------------------------------------------------------------------
+Region: r036
+Label: article_text | Raw label: plain text
+Confidence: 0.303
+Box: [1417, 5085, 1991, 5253]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r036_article_text_conf_0p30.png
+Should OCR: True
+OCR confidence: 81.93
+
+$5000 Reward.
+Dvsur, April 6.—A reward of one
+thousand pounds is offered for informa-
+tion leading to the conviction of the
+murderers of Arthur Herbert.
+es = CT |
+
+--------------------------------------------------------------------------------
+Region: r037
+Label: headline | Raw label: title
+Confidence: 0.338
+Box: [4029, 5046, 4760, 5093]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r037_headline_conf_0p34.png
+Should OCR: True
+OCR confidence: 95.4
+
+Importers and Wholesale Dealers in
+
+--------------------------------------------------------------------------------
+Region: r038
+Label: article_text | Raw label: plain text
+Confidence: 0.252
+Box: [2032, 5168, 2580, 5241]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r038_article_text_conf_0p25.png
+Should OCR: True
+OCR confidence: 82.5
+
+Inquire of
+PAUL GLASER,
+a2-lw Belltown.
+
+--------------------------------------------------------------------------------
+Region: r039
+Label: article_text | Raw label: plain text
+Confidence: 0.288
+Box: [3332, 5163, 3683, 5230]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r039_article_text_conf_0p29.png
+Should OCR: True
+OCR confidence: 65.5
+
+i. O. G. T.
+
+--------------------------------------------------------------------------------
+Region: r040
+Label: article_text | Raw label: plain text
+Confidence: 0.645
+Box: [224, 5226, 777, 5406]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r040_article_text_conf_0p64.png
+Should OCR: True
+OCR confidence: 78.67
+
+Meavy Debts and Liabilities.
+Ciyomwatt, April 5.—Archbishop Pur-
+@eli's debts aggregate $4,002,000, and
+the property is worth from $2,030,000 to
+$3,000,0C9.
+
+--------------------------------------------------------------------------------
+Region: r041
+Label: headline | Raw label: title
+Confidence: 0.782
+Box: [2125, 5265, 2491, 5332]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r041_headline_conf_0p78.png
+Should OCR: True
+OCR confidence: 96.0
+
+For Sale.
+
+--------------------------------------------------------------------------------
+Region: r042
+Label: headline | Raw label: title
+Confidence: 0.319
+Box: [2662, 5236, 3165, 5310]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r042_headline_conf_0p32.png
+Should OCR: True
+OCR confidence: 90.8
+
+For a Few Days Only!
+
+--------------------------------------------------------------------------------
+Region: r043
+Label: article_text | Raw label: plain text
+Confidence: 0.520
+Box: [2021, 5382, 2601, 5652]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r043_article_text_conf_0p52.png
+Should OCR: True
+OCR confidence: 91.0
+
+LODGING HOUSE OF THIRTEEN
+rooms, ten all furnished: also a stock
+of goods, Will sell the furniture without
+the stock. I will sell for the next thirty
+days all kinds of Fancy Goods at cost, as
+I wish to remove to California on account
+of failing health.
+MRS. LUFF,
+Corner Second and Cherry sts.
+Seattle, March 2ist, 1382. m22-tf
+
+--------------------------------------------------------------------------------
+Region: r044
+Label: article_text | Raw label: plain text
+Confidence: 0.409
+Box: [220, 5419, 784, 6088]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r044_article_text_conf_0p41.png
+Should OCR: True
+OCR confidence: 84.31
+
+Rungry Savages. |
+Cmtoaco, April 6.—The Times special
+aye that hungry Cheyennes and Arrap-
+Tepresenting all fractions of both
+gathered about Agent Miles ves-
+terday, and submitted their ultimatum:
+Qgent telegraphed to Major Ran-
+) at Reno, and waa advised that the
+trouble could be bridged over for a few
+days by borrowing cattle. ‘The rapid
+*xbaustion of the appropriation made
+by Congress, for only one-half the usual
+Smount of meat, is terrible to the
+and they have eaten their po-
+nies and killed their breeding animals.
+The only solution of the problem is a
+vote of money from the treasury
+Vaalt to feed the red panpers.
+
+--------------------------------------------------------------------------------
+Region: r045
+Label: article_text | Raw label: plain text
+Confidence: 0.493
+Box: [1420, 5439, 2004, 5620]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r045_article_text_conf_0p49.png
+Should OCR: True
+OCR confidence: 81.52
+
+Sara Married Again.
+Lonvon, April’6.—Sara Bernhardt and
+aGreek gentleman of position, named
+Dornalie, were married today. Sara
+continues her theatrical career.
+
+--------------------------------------------------------------------------------
+Region: r046
+Label: headline | Raw label: title
+Confidence: 0.448
+Box: [3226, 5432, 3795, 5538]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r046_headline_conf_0p45.png
+Should OCR: True
+OCR confidence: 96.0
+
+Cream Cakes
+
+--------------------------------------------------------------------------------
+Region: r047
+Label: headline | Raw label: title
+Confidence: 0.316
+Box: [2815, 5467, 3130, 5517]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r047_headline_conf_0p32.png
+Should OCR: True
+OCR confidence: 93.5
+
+R. SCOTT,
+
+--------------------------------------------------------------------------------
+Region: r048
+Label: headline | Raw label: title
+Confidence: 0.206
+Box: [3921, 5477, 4289, 5546]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r048_headline_conf_0p21.png
+Should OCR: True
+OCR confidence: 82.0
+
+NOTICE.
+
+--------------------------------------------------------------------------------
+Region: r049
+Label: headline | Raw label: title
+Confidence: 0.408
+Box: [1462, 5652, 1923, 5694]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r049_headline_conf_0p41.png
+Should OCR: True
+OCR confidence: 48.0
+
+SHIPPING INTELLIGENCE.
+
+--------------------------------------------------------------------------------
+Region: r050
+Label: headline | Raw label: title
+Confidence: 0.246
+Box: [1490, 5645, 1916, 5693]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r050_headline_conf_0p25.png
+Should OCR: True
+OCR confidence: 63.5
+
+SHIPPING INTELLIGENCE.
+
+--------------------------------------------------------------------------------
+Region: r051
+Label: article_text | Raw label: plain text
+Confidence: 0.229
+Box: [1416, 5705, 2005, 5976]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r051_article_text_conf_0p23.png
+Should OCR: True
+OCR confidence: 82.29
+
+Port Townsexp, April 5.—Arrived,
+barkentine C. L. Taylor, from Valparai-
+so; barkentine ‘Tam O'Shanter, from
+San Francisco.
+Port Maptsox, April 6.—Arrived, bark
+Vidette, from San nCisCo.
+Port Maprson, April 5.—Arrived, ship
+Coquimbo, from San Francisco.
+
+--------------------------------------------------------------------------------
+Region: r052
+Label: article_text | Raw label: plain text
+Confidence: 0.357
+Box: [1421, 5712, 1997, 5833]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r052_article_text_conf_0p36.png
+Should OCR: True
+OCR confidence: 61.39
+
+Port Townsrenp., April 5.—Arrived,
+barkentine C. L. Taylor, from Valparai-
+so; barkentine ‘Tam O'Shanter, from
+San Francisco.
+Pit f ate ae ia eel
+
+--------------------------------------------------------------------------------
+Region: r053
+Label: article_text | Raw label: plain text
+Confidence: 0.487
+Box: [1422, 5840, 1998, 5973]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r053_article_text_conf_0p49.png
+Should OCR: True
+OCR confidence: 74.39
+
+Port Maprsox, April 6.—Arrived, bark
+Vidette, from San ncisco.
+Port Maprsoy, April 5.—Arrived, ship
+Coquiimbo, from San Francisco.
+
+--------------------------------------------------------------------------------
+Region: r054
+Label: headline | Raw label: title
+Confidence: 0.410
+Box: [2647, 5868, 3190, 5931]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r054_headline_conf_0p41.png
+Should OCR: True
+OCR confidence: 91.0
+
+PLASTERINC.
+
+--------------------------------------------------------------------------------
+Region: r055
+Label: article_text | Raw label: plain text
+Confidence: 0.329
+Box: [2105, 5897, 2514, 5945]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r055_article_text_conf_0p33.png
+Should OCR: True
+OCR confidence: 93.5
+
+IN KEGS AND BOTTLES,
+
+--------------------------------------------------------------------------------
+Region: r056
+Label: article_text | Raw label: plain text
+Confidence: 0.287
+Box: [1417, 5995, 2016, 6820]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r056_article_text_conf_0p29.png
+Should OCR: True
+OCR confidence: 81.82
+
+i ena
+Hixts on Evrrxc 4 Praxo.—No home
+| is complete without a first-class piano
+‘init. A poor instrument never gives
+| en and is continually annoy-
+| ing you by getting out of order. ‘There-
+| fore, it is well to keep in mind the fact |
+| that a good article. even if it does cost |
+| you a Little more money, is the cheapest
+in theend. There is another point in
+feonnection with purchasing a piano
+that is worth considering, and it is this:
+Never buy a piano without having firet
+tested and thoroughly examined it.
+| Never examine one and purehase by
+| eatalogae, or you are liable to be de-/|
+ceived. Go where you can have 4;
+choice of instruments and meke your |
+‘| selection, and that place is the new
+music store of Messrs. W. A. Smith &
+j Cos. temporarily located in the store of
+Mr. Byran. on Front street. We also}
+desire to impress on your minds that
+‘1 Mr. Smith is a practical piano taner
+|} and repairer. *
+| HH. B. Litt. the reliabie manufacturer
+of ladies’ dresses and dolmans, will be
+'} here about the middle of April, with the
+
+--------------------------------------------------------------------------------
+Region: r057
+Label: article_text | Raw label: plain text
+Confidence: 0.293
+Box: [2628, 5978, 3209, 6124]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r057_article_text_conf_0p29.png
+Should OCR: True
+OCR confidence: 83.91
+
+RE UNDERSIGNED OFFERS HIM- |
+self to the public as a competent
+| PLASTHRER,
+Prepared | to do any and all work offering.
+
+--------------------------------------------------------------------------------
+Region: r058
+Label: article_text | Raw label: plain text
+Confidence: 0.791
+Box: [226, 6109, 794, 6471]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r058_article_text_conf_0p79.png
+Should OCR: True
+OCR confidence: 82.78
+
+“ail Sabsidies.
+Wasumerox, April 6.—The Senate |
+Committee on postoffices and. post roads |
+have authorized Miller to report with
+"ecommendation for passage a bill to
+Provide for ocean mail service by Amer-
+ican Steamers, which is identical with
+the amendment recently offered in be-
+half of this committes to the postottiee |
+*ppropriation bill.
+
+--------------------------------------------------------------------------------
+Region: r059
+Label: image | Raw label: figure
+Confidence: 0.234
+Box: [2049, 6164, 2587, 6242]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r059_image_conf_0p23.png
+Should OCR: False
+OCR confidence: None
+OCR warnings: ['ocr_skipped_for_label']
+
+[no OCR text]
+
+--------------------------------------------------------------------------------
+Region: r060
+Label: article_text | Raw label: plain text
+Confidence: 0.230
+Box: [2630, 6197, 3203, 6307]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r060_article_text_conf_0p23.png
+Should OCR: True
+OCR confidence: 72.9
+
+Kept constantly on hand, in varicty to
+suit, for sale at O. C. Shorey's, on Front
+street.
+mhOim _C. HW. HALL.
+
+--------------------------------------------------------------------------------
+Region: r061
+Label: article_text | Raw label: plain text
+Confidence: 0.385
+Box: [2038, 6270, 2605, 6330]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r061_article_text_conf_0p39.png
+Should OCR: True
+OCR confidence: 93.93
+
+Of a better quality than has ever before
+been offered north of San Fraacisco.
+
+--------------------------------------------------------------------------------
+Region: r062
+Label: headline | Raw label: title
+Confidence: 0.587
+Box: [2725, 6320, 3101, 6381]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r062_headline_conf_0p59.png
+Should OCR: True
+OCR confidence: 95.5
+
+FOR SALE.
+
+--------------------------------------------------------------------------------
+Region: r063
+Label: headline | Raw label: title
+Confidence: 0.331
+Box: [3547, 6339, 3811, 6406]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r063_headline_conf_0p33.png
+Should OCR: True
+OCR confidence: 95.0
+
+BEDDING,
+
+--------------------------------------------------------------------------------
+Region: r064
+Label: article_text | Raw label: plain text
+Confidence: 0.293
+Box: [221, 6474, 793, 6903]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r064_article_text_conf_0p29.png
+Should OCR: True
+OCR confidence: 81.83
+
+$ Mining News.
+Vimorwta Crrx, April 6.—In the last
+hours there has been no rise of water.
+At the Jacket shaft it stands at the
+level. Work in the southwest
+Slowacut on the “400 level of the Potosi
+is discontinued, and A west crosecut
+Marted 300 fect farther north. The wa-
+fer track on the west crosseut ia fast
+asing, and will soon ran ont. ‘The
+joint Union and Sierra Nevada winze
+Will be compjeted in a week. when drift-
+
+--------------------------------------------------------------------------------
+Region: r065
+Label: headline | Raw label: title
+Confidence: 0.241
+Box: [2125, 6639, 2505, 6703]
+Crop: data/output_poc/run_20260611_181350/crops/page_001/page_001_r065_headline_conf_0p24.png
+Should OCR: True
+OCR confidence: 96.0
+
+FOR SALE.

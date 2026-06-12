@@ -1,0 +1,654 @@
+Page 5 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_181207/rendered_pages/page_005.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: headline | Raw label: title
+Confidence: 0.441
+Box: [125, 183, 842, 270]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r001_headline_conf_0p44.png
+Should OCR: True
+OCR confidence: 96.0
+
+GRADUATION ISSUE
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: unknown | Raw label: abandon
+Confidence: 0.590
+Box: [2344, 188, 2601, 267]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r002_unknown_conf_0p59.png
+Should OCR: True
+OCR confidence: 92.0
+
+PAGE 5
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: article_text | Raw label: plain text
+Confidence: 0.272
+Box: [2344, 188, 2601, 267]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r003_article_text_conf_0p27.png
+Should OCR: True
+OCR confidence: 92.0
+
+PAGE 5
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: unknown | Raw label: table
+Confidence: 0.447
+Box: [250, 621, 2603, 4131]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r004_unknown_conf_0p45.png
+Should OCR: True
+OCR confidence: 93.46
+
+Art of the Tariff: Inside
+np’s Tariff Formula
+HEnprIx “26
+called Liberation Day, April 2nd, 2025,
+Trump did what no president had done
+he slapped tariffs on every country on earth.
+) put a tariff on Heard and Mcdonald Island,
+; solely inhabited by penguins (America’s
+ightmare).To further clarify in case you did
+»gnize this place on Trump’s chart immedi-
+is an island with zero inhabitants and only
+1S.
+| do a deep dive, let me clarify what a tariffs.
+is a tax imposed on imported goods and has
+iced by presidents throughout U.S. history.
+the most notable was the Smoot-Hawley
+posed by Herbert Hoover in 1930, which
+) protect American farmers and manufactur-
+wever, this majorly backfired as retaliatory
+ere placed, which led to a decline in interna-
+ade and ultimately played a significant role
+ng the U.S. into the great depression.
+understand the impulse to balance global
+1 idea that it can be solved with a neat
+is laughable. tariffs are being imposed to
+balance the major trade deficit the US has
+‘countries—a total deficit of 12.2.7 billion
+in February. That deficit has ballooned in
+ears, thanks to the cheaper and younger
+road causing manufacturers to make fewer
+nthe U.S.. This isTrump’s main reason for
+ts being placed. He plans to bring back
+in manufacturing in order to make goods at
+id make America more self reliant.
+ump released a formula that he claims will
+e the exact tariff needed to balance this
+alloon sized deficit. The formula stated by
+is the change in tariffs (At) from any country
+nted as subscript “i” equals the value of
+(xi) subtracted by the value of exports (mi),
+‘lectric State Could’ve Been More.
+R PANG ‘26
+ectric State”: “I’m about to tear this thing
+isa from Temecula, SNL
+view contains minor spoilers.
+failed potential. Stalenhag’s book is
+a beautiful, bleak, contemplative tale
+ig Corporations use enticing products
+asters) to literally take over people’s lives,
+ing themes of collective consciousness and
+eality with the main character’s loneliness
+ichment from the rest of the world. The huge,
+»ss robots dotting the landscape are a literal
+ntation of the consequences of their society
+ngly neglecting itself when people become
+rossed in smaller, more immersive forms of
+nment. The movie attempts to expand on
+ect of the book with a racism allegory (that
+arently only be expressed with nonhuman
+rs) in which sentient robots have actually
+‘ced to live in the Exclusion Zone, and most
+ovie is the main character Michelle deciding
+hese robots stage an uprising to get her
+[i sucks about this movie to me is its
+then dividing it by the value of imports. This formula
+has two key flaws. First, Trump’s calculation for
+how to find trade debt percentages. The formula
+suggests you can subtract imports from exports,
+divide by imports, and suddenly get a meaningful
+number. Spoiler, this is not true and is not the cor-
+rect way to calculate deficit. The only justification of|
+how this is an official formula is if some intern used
+ChatGPT to pass high school economics, landed a
+job in the District of Columbia, and then got called
+on ina board meeting to explain the trade deficit
+percentage formula. The second flaw is found in the
+denominator once again with the elasticity of goods
+donated as @ and e. These values are stated to be,
+no matter the country, .25 and 4 respectively. Ifyou
+wonder what .25 x 4 equals? One. it equals exactly
+one. If that same intern was given a math test, he
+would put that in the “show your work” part so it
+looks like he didn’t just guess. In short, the Trump
+administration added unnecessary values to make
+the graph seem more complex since this issue is so
+complex. They even mention how this issue is so
+complex and multifaceted that it would be almost
+impossible to solve and much less with one formula.
+Ultimately, This formula is trying to simplify a
+complex issue into simple terms. This is not to
+say that tariffs are inherently bad and should never
+be placed. There are plenty of academic research
+articles that have explanations on how to impose
+tariffs effectively to protect domestic industries fro
+foreign competition. For instance, after the war of
+1812, then president James Monroe passed the Tar
+iff of 1816 to protect fledgling American industries
+from the much cheaper British imports. This in fact
+boosted the US economy and allowed America to
+become more self-sufficient.
+This is all to say that Trump should not have im-
+posed these tariffs because it is ineffective in its goal
+and risks real American lives. Mostly because these
+tariffs will increase prices, strain important supply
+chains, and worsen inflation, ultimately putting
+many Americans left financially in the red struggling
+to get by.
+Play ENA: DREAM BBQ Instead!
+brother back from the villainous Neurocaster compa-
+ny Sentre. However, this comes at the cost of leaving
+out the anti-consumerism plot for most of the movie
+(there is only one scene where the Neurocasters’
+negative effects are actually showcased), and even
+massively contradicts it when one of the main heroes
+is MR. PEANUT???? THEY COLLABED WITH
+movie attempts to blend the two messages at the end,
+when Michelle records a PSA after the Neurocaster
+network is shut down to tell people to go outside and
+come in contact with other human beings. It’s a good
+cliché message, but then she decides to leave human
+society and live with...robots.
+At the end of the day, it’s a robot action film whose
+creation would’ve been justified if it wasn’t an adap-
+tation of a book with a completely different atmo-
+sphere and much deeper story.
+2/10
+Photo: Dylan Zanotti, ‘28
+To: The Girls In My Classes Who | Injured
+Mr. ALLEN
+Dear Youthful Image of God....
+Dear Queen Mother
+Dear Venus of Victories
+Sometimes covered in silence
+Most times covered in shame
+T admit.
+I soared along on shelves of male privilege for as
+long as I could Remember
+But you bore the brunt of the burden.
+I tell myself that I’m different.....Because I have a
+wife.
+She is:
+Not my possession.
+Neither is she somehow unhappy because | didn’t
+do something.
+All of this can be true,
+And simultaneously, I can still be guilty of con-
+trolling the narrative.
+Ignoring your wise words sometimes came easy for
+me.
+For you were inclined to Deliver mysteries
+In w-h-i-s-p-e-r-s because
+HIS-tory was always so LOUD.
+Never did I approach our story as equal co-editors.
+Cinderella stood waiting on a prince to bring his
+prize back to an Ivory Palace.
+A space where she would not have to cook, clean,
+or care for kinders full-time.
+The other women were
+Maids
+Housekeepers
+Wives
+happy to serve.
+In Grimms’ patriarchal recollection, her sisters
+were transfigured into statues for the indiscre-
+tions. Cindy, for her obedient submission, was
+upgraded to status symbol.
+In class, I learned these lessons naturally from a
+male teacher who never bothered to question the
+unbelievable amounts of super-human patriarchy
+prevalent in historical periodicals.
+I hope this letter finds room in your ballot boxes.
+Vote-polish, perfume, parenthood, or poles.
+
+--------------------------------------------------------------------------------
+Region: r005
+Label: headline | Raw label: title
+Confidence: 0.892
+Box: [124, 863, 844, 1026]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r005_headline_conf_0p89.png
+Should OCR: True
+OCR confidence: 95.11
+
+The Art of the Tariff: Inside
+Trump’s Tariff Formula
+
+--------------------------------------------------------------------------------
+Region: r006
+Label: article_text | Raw label: plain text
+Confidence: 0.636
+Box: [904, 857, 1650, 1457]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r006_article_text_conf_0p64.png
+Should OCR: True
+OCR confidence: 94.62
+
+then dividing it by the value of imports. This formul
+has two key flaws. First, Trump’s calculation for
+how to find trade debt percentages. The formula
+suggests you can subtract imports from exports,
+divide by imports, and suddenly get a meaningful
+number. Spoiler, this is not true and is not the cor-
+rect way to calculate deficit. The only justification of
+how this is an official formula is if some intern used
+ChatGPT to pass high school economics, landed a
+job in the District of Columbia, and then got called
+on ina board meeting to explain the trade deficit
+percentage formula. The second flaw is found in the
+denominator once again with the elasticity of goods
+
+--------------------------------------------------------------------------------
+Region: r007
+Label: article_text | Raw label: plain text
+Confidence: 0.371
+Box: [1674, 884, 2562, 946]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r007_article_text_conf_0p37.png
+Should OCR: True
+OCR confidence: 91.44
+
+To: The Girls In My Classes Who | Injured
+
+--------------------------------------------------------------------------------
+Region: r008
+Label: headline | Raw label: title
+Confidence: 0.305
+Box: [1665, 1005, 1881, 1053]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r008_headline_conf_0p30.png
+Should OCR: True
+OCR confidence: 95.5
+
+Mr. ALLEN
+
+--------------------------------------------------------------------------------
+Region: r009
+Label: article_text | Raw label: plain text
+Confidence: 0.209
+Box: [1665, 1005, 1881, 1053]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r009_article_text_conf_0p21.png
+Should OCR: True
+OCR confidence: 95.5
+
+Mr. ALLEN
+
+--------------------------------------------------------------------------------
+Region: r010
+Label: headline | Raw label: title
+Confidence: 0.857
+Box: [124, 1071, 470, 1126]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r010_headline_conf_0p86.png
+Should OCR: True
+OCR confidence: 69.0
+
+Noau Henprix ‘26
+
+--------------------------------------------------------------------------------
+Region: r011
+Label: article_text | Raw label: plain text
+Confidence: 0.393
+Box: [1667, 1077, 2241, 1137]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r011_article_text_conf_0p39.png
+Should OCR: True
+OCR confidence: 93.6
+
+Dear Youthful Image of God....
+
+--------------------------------------------------------------------------------
+Region: r012
+Label: article_text | Raw label: plain text
+Confidence: 0.892
+Box: [121, 1152, 854, 1565]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r012_article_text_conf_0p89.png
+Should OCR: True
+OCR confidence: 94.07
+
+On so-called Liberation Day, April 2nd, 2025,
+Donald Trump did what no president had done
+before, he slapped tariffs on every country on earth.
+He even put a tariff on Heard and Mcdonald Island,
+which is solely inhabited by penguins (America’s
+worst nightmare).To further clarify in case you did
+not recognize this place on Trump’s chart immedi-
+ately, itis an island with zero inhabitants and only
+penguins.
+
+--------------------------------------------------------------------------------
+Region: r013
+Label: article_text | Raw label: plain text
+Confidence: 0.332
+Box: [1669, 1195, 2046, 1253]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r013_article_text_conf_0p33.png
+Should OCR: True
+OCR confidence: 95.33
+
+Dear Queen Mother
+
+--------------------------------------------------------------------------------
+Region: r014
+Label: article_text | Raw label: plain text
+Confidence: 0.343
+Box: [1670, 1312, 2115, 1367]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r014_article_text_conf_0p34.png
+Should OCR: True
+OCR confidence: 95.75
+
+Dear Venus of Victories
+
+--------------------------------------------------------------------------------
+Region: r015
+Label: article_text | Raw label: plain text
+Confidence: 0.216
+Box: [1672, 1430, 2336, 1601]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r015_article_text_conf_0p22.png
+Should OCR: True
+OCR confidence: 92.91
+
+Sometimes covered in silence
+Most times covered in shame
+T admit.
+
+--------------------------------------------------------------------------------
+Region: r016
+Label: article_text | Raw label: plain text
+Confidence: 0.421
+Box: [904, 1469, 1647, 2528]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r016_article_text_conf_0p42.png
+Should OCR: True
+OCR confidence: 90.92
+
+donated as @ and e. These values are stated to be,
+no matter the country, .25 and 4 respectively. If you
+wonder what .25 x 4 equals? One. it equals exactly
+one. If that same intern was given a math test, he
+would put that in the “show your work” part so it
+looks like he didn’t just guess. In short, the Trump
+administration added unnecessary values to make
+the graph seem more complex since this issue is so
+complex. They even mention how this issue is so
+complex and multifaceted that it would be almost
+impossible to solve and much less with one formula.
+Ultimately, This formula is trying to simplify a
+complex issue into simple terms. This is not to
+say that tariffs are inherently bad and should never
+be placed. There are plenty of academic research
+articles that have explanations on how to impose
+tariffs effectively to protect domestic industries fro
+foreign competition. For instance, after the war of
+1812, then president James Monroe passed the Tar
+iff of 1816 to protect fledgling American industries
+from the much cheaper British imports. This in fact
+boosted the US economy and allowed America to
+become more self-sufficient.
+is a) en bs a s ss ch i
+
+--------------------------------------------------------------------------------
+Region: r017
+Label: article_text | Raw label: plain text
+Confidence: 0.234
+Box: [121, 1571, 866, 2023]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r017_article_text_conf_0p23.png
+Should OCR: True
+OCR confidence: 91.84
+
+“
+Before I do a deep dive, let me clarify what a tariff is.
+A tariffis a tax imposed on imported goods and has
+been placed by presidents throughout U.S. history.
+One of the most notable was the Smoot-Hawley
+tariff imposed by Herbert Hoover in 1930, which
+aimed to protect American farmers and manufactur-
+ers. However, this majorly backfired as retaliatory
+tariffs were placed, which led to a decline in interna-
+tional trade and ultimately played a significant role
+in sending the U.S. into the great depression.
+
+--------------------------------------------------------------------------------
+Region: r018
+Label: article_text | Raw label: plain text
+Confidence: 0.244
+Box: [1668, 2129, 2573, 2244]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r018_article_text_conf_0p24.png
+Should OCR: True
+OCR confidence: 94.6
+
+Neither is she somehow unhappy because | didn’t
+do something.
+
+--------------------------------------------------------------------------------
+Region: r019
+Label: article_text | Raw label: plain text
+Confidence: 0.207
+Box: [1667, 2304, 2593, 2770]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r019_article_text_conf_0p21.png
+Should OCR: True
+OCR confidence: 93.14
+
+All of this can be true,
+And simultaneously, I can still be guilty of con-
+trolling the narrative.
+Ignoring your wise words sometimes came easy for
+me.
+For you were inclined to Deliver mysteries
+In w-h-i-s-p-e-r-s because
+HIS-tory was always so LOUD.
+
+--------------------------------------------------------------------------------
+Region: r020
+Label: article_text | Raw label: plain text
+Confidence: 0.208
+Box: [123, 2576, 855, 2851]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r020_article_text_conf_0p21.png
+Should OCR: True
+OCR confidence: 94.78
+
+Now, Trump p released a formula that he claims will
+calculate the exact tariff needed to balance this
+hot air balloon sized deficit. The formula stated by
+Trump is the change in tariffs (At) from any country
+represented as subscript “i” equals the value of
+imports (xi) subtracted by the value of exports (mi),
+
+--------------------------------------------------------------------------------
+Region: r021
+Label: article_text | Raw label: plain text
+Confidence: 0.800
+Box: [905, 2522, 1647, 2846]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r021_article_text_conf_0p80.png
+Should OCR: True
+OCR confidence: 95.53
+
+This is all to say that Trump should not have im-
+posed these tariffs because it is ineffective in its goal
+and risks real American lives. Mostly because these
+tariffs will increase prices, strain important supply
+chains, and worsen inflation, ultimately putting
+many Americans left financially in the red struggling
+to get by.
+
+--------------------------------------------------------------------------------
+Region: r022
+Label: article_text | Raw label: plain text
+Confidence: 0.608
+Box: [128, 2878, 1577, 2940]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r022_article_text_conf_0p61.png
+Should OCR: True
+OCR confidence: 95.09
+
+The Electric State Could’ve Been More. Play ENA: DREAM BBQ Instead!
+
+--------------------------------------------------------------------------------
+Region: r023
+Label: headline | Raw label: title
+Confidence: 0.767
+Box: [131, 2981, 419, 3032]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r023_headline_conf_0p77.png
+Should OCR: True
+OCR confidence: 89.67
+
+OLIver Panc ‘26
+
+--------------------------------------------------------------------------------
+Region: r024
+Label: article_text | Raw label: plain text
+Confidence: 0.816
+Box: [122, 3059, 813, 3149]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r024_article_text_conf_0p82.png
+Should OCR: True
+OCR confidence: 91.53
+
+“The Electric State”: “Pm about to tear this thing
+up.” - Lisa from Temecula, SNL
+
+--------------------------------------------------------------------------------
+Region: r025
+Label: article_text | Raw label: plain text
+Confidence: 0.725
+Box: [894, 3061, 1637, 3726]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r025_article_text_conf_0p73.png
+Should OCR: True
+OCR confidence: 94.74
+
+brother back from the villainous Neurocaster compa-
+ny Sentre. However, this comes at the cost of leaving
+out the anti-consumerism plot for most of the movie
+(there is only one scene where the Neurocasters’
+negative effects are actually showcased), and even
+massively contradicts it when one of the main heroes
+is MR. PEANUT???? THEY COLLABED WITH
+PLANTERS PEANUTS????? AND ADVERTISED
+movie attempts to blend the two messages at the end,
+when Michelle records a PSA after the Neurocaster
+network is shut down to tell people to go outside and
+come in contact with other human beings. It’s a good
+cliché message, but then she decides to leave human
+society and live with...robots.
+
+--------------------------------------------------------------------------------
+Region: r026
+Label: article_text | Raw label: plain text
+Confidence: 0.795
+Box: [126, 3191, 648, 3236]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r026_article_text_conf_0p80.png
+Should OCR: True
+OCR confidence: 94.8
+
+*This review contains minor spoilers.
+
+--------------------------------------------------------------------------------
+Region: r027
+Label: article_text | Raw label: plain text
+Confidence: 0.474
+Box: [117, 3277, 857, 4125]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r027_article_text_conf_0p47.png
+Should OCR: True
+OCR confidence: 95.46
+
+at sucks about this movie to me is its
+failed potential. Stalenhag’s book is
+a beautiful, bleak, contemplative tale
+of how big corporations use enticing products
+(Neurocasters) to literally take over people’s lives,
+contrasting themes of collective consciousness and
+virtual reality with the main character’s loneliness
+and detachment from the rest of the world. The huge,
+masterless robots dotting the landscape are a literal
+representation of the consequences of their society
+increasingly neglecting itself when people become
+too engrossed in smaller, more immersive forms of
+entertainment. The movie attempts to expand on
+this aspect of the book with a racism allegory (that
+can apparently only be expressed with nonhuman
+characters) in which sentient robots have actually
+been forced to live in the Exclusion Zone, and most
+of the movie is the main character Michelle deciding
+to help these robots stage an uprising to get her
+
+--------------------------------------------------------------------------------
+Region: r028
+Label: article_text | Raw label: plain text
+Confidence: 0.449
+Box: [2040, 3359, 2319, 3409]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r028_article_text_conf_0p45.png
+Should OCR: True
+OCR confidence: 75.0
+
+; happy to serve.
+
+--------------------------------------------------------------------------------
+Region: r029
+Label: article_text | Raw label: plain text
+Confidence: 0.391
+Box: [1668, 3414, 2526, 3643]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r029_article_text_conf_0p39.png
+Should OCR: True
+OCR confidence: 92.36
+
+figd
+In Grimms’ patriarchal recollection, her sisters
+were transfigured into statues for the indiscre-
+tions. Cindy, for her obedient submission, was
+upgraded to status symbol.
+
+--------------------------------------------------------------------------------
+Region: r030
+Label: article_text | Raw label: plain text
+Confidence: 0.364
+Box: [1670, 3650, 2562, 3876]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r030_article_text_conf_0p36.png
+Should OCR: True
+OCR confidence: 93.31
+
+In class, I learned these lessons naturally from a
+male teacher who never bothered to question the
+unbelievable amounts of super-human patriarchy
+prevalent in historical periodicals.
+
+--------------------------------------------------------------------------------
+Region: r031
+Label: article_text | Raw label: plain text
+Confidence: 0.569
+Box: [896, 3772, 1620, 3952]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r031_article_text_conf_0p57.png
+Should OCR: True
+OCR confidence: 90.31
+
+At the end of the day, it’s a robot action film whose
+creation would’ve been justified if it wasn’t an adap-
+tation of a book with a completely different atmo-
+sphere and much deeper story.
+
+--------------------------------------------------------------------------------
+Region: r032
+Label: article_text | Raw label: plain text
+Confidence: 0.256
+Box: [899, 3994, 982, 4037]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r032_article_text_conf_0p26.png
+Should OCR: True
+OCR confidence: 96.0
+
+2/10
+
+--------------------------------------------------------------------------------
+Region: r033
+Label: article_text | Raw label: plain text
+Confidence: 0.217
+Box: [895, 4084, 1265, 4127]
+Crop: data/output_poc/run_20260611_181207/crops/page_005/page_005_r033_article_text_conf_0p22.png
+Should OCR: True
+OCR confidence: 95.75
+
+Photo: Dylan Zanotti, ‘28

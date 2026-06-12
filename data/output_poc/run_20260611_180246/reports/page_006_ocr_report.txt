@@ -1,0 +1,342 @@
+Page 6 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_180246/rendered_pages/page_006.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: unknown | Raw label: abandon
+Confidence: 0.900
+Box: [230, 266, 361, 299]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r001_unknown_conf_0p90.png
+Should OCR: True
+OCR confidence: 94.0
+
+Page 6
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: unknown | Raw label: abandon
+Confidence: 0.902
+Box: [1108, 265, 1349, 303]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r002_unknown_conf_0p90.png
+Should OCR: True
+OCR confidence: 57.0
+
+The JSSINEO
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: unknown | Raw label: abandon
+Confidence: 0.883
+Box: [2010, 272, 2304, 306]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r003_unknown_conf_0p88.png
+Should OCR: True
+OCR confidence: 54.0
+
+December 1958
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: article_text | Raw label: plain text
+Confidence: 0.510
+Box: [201, 334, 991, 380]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r004_article_text_conf_0p51.png
+Should OCR: True
+OCR confidence: 88.29
+
+SMOKE SIGNALS = Continued from page 3
+
+--------------------------------------------------------------------------------
+Region: r005
+Label: article_text | Raw label: plain text
+Confidence: 0.893
+Box: [1295, 352, 2315, 479]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r005_article_text_conf_0p89.png
+Should OCR: True
+OCR confidence: 74.55
+
+The present Comhissioner of Recreation,
+MM. BD. Smith IV, has received acclaim from many
+quarters for his unique, well—carried-out dances,
+nd i
+
+--------------------------------------------------------------------------------
+Region: r006
+Label: article_text | Raw label: plain text
+Confidence: 0.949
+Box: [205, 393, 1221, 519]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r006_article_text_conf_0p95.png
+Should OCR: True
+OCR confidence: 88.21
+
+Quite a distinction has been awarded the
+Junior class! For the first time, the |!Ith grade
+has extended lights-out!
+
+--------------------------------------------------------------------------------
+Region: r007
+Label: article_text | Raw label: plain text
+Confidence: 0.970
+Box: [200, 521, 1220, 814]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r007_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 87.53
+
+With extra-curricular activities taking so
+much afternoon and evening free time, the Juniors
+felt that an occasional lights-out extension
+would benefit their scholastic achievement.
+They also felt that having a choice of working
+late or going to bed would help them develop
+more responsible study habits.
+an
+
+--------------------------------------------------------------------------------
+Region: r008
+Label: article_text | Raw label: plain text
+Confidence: 0.949
+Box: [1296, 480, 2318, 813]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r008_article_text_conf_0p95.png
+Should OCR: True
+OCR confidence: 89.45
+
+(On "November 22, there. was a record dance in
+the library with the theme of modern art. Dec
+orations consisted of a large mobile hanging
+from the ceiling, and various paintings on the
+walls, all of which characterized the theme. At
+the end of the dance, 150 balloons cascaded down
+to the floor from above, surprising the merry—
+makers with new color and noise.
+
+--------------------------------------------------------------------------------
+Region: r009
+Label: article_text | Raw label: plain text
+Confidence: 0.953
+Box: [201, 817, 1219, 983]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r009_article_text_conf_0p95.png
+Should OCR: True
+OCR confidence: 89.53
+
+Self-enforced regulations are the same for
+Juniors as for Seniors. The faculty may inspect
+the situation at any time and misconduct would
+result in losing these privileges permanently.
+VT ee
+
+--------------------------------------------------------------------------------
+Region: r010
+Label: article_text | Raw label: plain text
+Confidence: 0.947
+Box: [1297, 818, 2316, 945]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r010_article_text_conf_0p95.png
+Should OCR: True
+OCR confidence: 92.56
+
+The Christmas Dance, possibly the biggest of
+the year, will be December 13 in the gymnasium,
+The band will be Paul Moley's. Don't miss it!
+
+--------------------------------------------------------------------------------
+Region: r011
+Label: article_text | Raw label: plain text
+Confidence: 0.860
+Box: [304, 982, 544, 1022]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r011_article_text_conf_0p86.png
+Should OCR: True
+OCR confidence: 96.0
+
+Who's next?
+
+--------------------------------------------------------------------------------
+Region: r012
+Label: headline | Raw label: title
+Confidence: 0.218
+Box: [1550, 1059, 2061, 1190]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r012_headline_conf_0p22.png
+Should OCR: True
+OCR confidence: 88.57
+
+OFFICIAL DOCUMENTS
+of the
+Commission on Protection
+
+--------------------------------------------------------------------------------
+Region: r013
+Label: article_text | Raw label: plain text
+Confidence: 0.969
+Box: [200, 1106, 1222, 1360]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r013_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 90.7
+
+A special course in Music Theory was begun
+on November 20 for boys who were especially in-
+terested in music theory and who may plan to ma=
+jor in music in college. Eight boys are pre-
+sently in the class which meets regularly on
+Thursday evenings.
+
+--------------------------------------------------------------------------------
+Region: r014
+Label: article_text | Raw label: plain text
+Confidence: 0.205
+Box: [1548, 1147, 2063, 1189]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r014_article_text_conf_0p21.png
+Should OCR: True
+OCR confidence: 95.67
+
+Commission on Protection
+
+--------------------------------------------------------------------------------
+Region: r015
+Label: article_text | Raw label: plain text
+Confidence: 0.678
+Box: [1483, 1229, 2124, 1274]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r015_article_text_conf_0p68.png
+Should OCR: True
+OCR confidence: 78.0
+
+—-David H. Rinald, Commissioner
+
+--------------------------------------------------------------------------------
+Region: r016
+Label: article_text | Raw label: plain text
+Confidence: 0.837
+Box: [1295, 1315, 2320, 1400]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r016_article_text_conf_0p84.png
+Should OCR: True
+OCR confidence: 89.22
+
+Article | - A smal! bonfire was started on the
+dirt road between the horse-barn and the shop.
+
+--------------------------------------------------------------------------------
+Region: r017
+Label: article_text | Raw label: plain text
+Confidence: 0.971
+Box: [199, 1437, 1222, 1861]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r017_article_text_conf_0p97.png
+Should OCR: True
+OCR confidence: 89.62
+
+The class of '62 (Freshmen) recently re-
+elected class officers because of their belief
+that earlier elections were based on "just im
+pressions." The new officers are virtually the
+same as previous ones, however: Pt asident Frank
+Poynor, Vice=President of Education Madoc Thomas,
+Vice-President of Services Robert Hoggard, Vice—
+President of Protection Ed Williams, Vice—Presi-
+dent of Development Lem Coley, Vice-President of
+Recreation Howard Cruse.
+
+--------------------------------------------------------------------------------
+Region: r018
+Label: article_text | Raw label: plain text
+Confidence: 0.242
+Box: [431, 1396, 460, 1425]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r018_article_text_conf_0p24.png
+Should OCR: True
+OCR confidence: None
+
+[no OCR text]
+
+--------------------------------------------------------------------------------
+Region: r019
+Label: article_text | Raw label: plain text
+Confidence: 0.850
+Box: [1295, 1439, 2319, 1569]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r019_article_text_conf_0p85.png
+Should OCR: True
+OCR confidence: 87.62
+
+Article Il - At the sound of the siren, Chief
+Batson & company rallied and put out the holo
+caust In precisely six and one-half minutes,
+
+--------------------------------------------------------------------------------
+Region: r020
+Label: article_text | Raw label: plain text
+Confidence: 0.878
+Box: [1295, 1608, 2317, 1695]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r020_article_text_conf_0p88.png
+Should OCR: True
+OCR confidence: 79.5
+
+Article II! - Commissioner Rinald was "very
+pleased" with the time recorded.
+
+--------------------------------------------------------------------------------
+Region: r021
+Label: article_text | Raw label: plain text
+Confidence: 0.822
+Box: [1860, 1734, 2316, 1779]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r021_article_text_conf_0p82.png
+Should OCR: True
+OCR confidence: 95.75
+
+Filed and Affirmed by
+
+--------------------------------------------------------------------------------
+Region: r022
+Label: article_text | Raw label: plain text
+Confidence: 0.746
+Box: [1943, 1818, 2277, 1861]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r022_article_text_conf_0p75.png
+Should OCR: True
+OCR confidence: 91.0
+
+David H. Rinald
+
+--------------------------------------------------------------------------------
+Region: r023
+Label: image | Raw label: figure
+Confidence: 0.417
+Box: [191, 1897, 2331, 3104]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r023_image_conf_0p42.png
+Should OCR: False
+OCR confidence: None
+OCR warnings: ['ocr_skipped_for_label']
+
+[no OCR text]
+
+--------------------------------------------------------------------------------
+Region: r024
+Label: unknown | Raw label: table
+Confidence: 0.318
+Box: [191, 1897, 2331, 3104]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r024_unknown_conf_0p32.png
+Should OCR: True
+OCR confidence: 85.71
+
+THE
+ISSINFO
+STAFF
+Indian Springs School Helena, Alabama
+Co-Editors TO
+David Dillard Allan Cruse
+Editorial Staff
+R. Crosby J. Shearin F. King P, Lentz
+Reporters
+Coleman Winslow Brown Darby Hamner’ Huggin
+Illustration
+Phil Bryson Richard Kil lough Howard Cruse
+Printing & Distribution
+Rice Bauerlein Wuescher Harrison Garrett
+Maulitz Raines Oldham Coffey Hoggard Tartt
+Faculty Advisors
+Leverette R, W. Johns !
+Wm, Bob Moore:
+
+--------------------------------------------------------------------------------
+Region: r025
+Label: headline | Raw label: title
+Confidence: 0.257
+Box: [519, 1959, 978, 2127]
+Crop: data/output_poc/run_20260611_180246/crops/page_006/page_006_r025_headline_conf_0p26.png
+Should OCR: True
+OCR confidence: 48.0
+
+"ISSINFO
+STAFF

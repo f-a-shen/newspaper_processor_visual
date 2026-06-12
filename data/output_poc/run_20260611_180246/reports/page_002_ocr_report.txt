@@ -1,0 +1,381 @@
+Page 2 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_180246/rendered_pages/page_002.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: unknown | Raw label: abandon
+Confidence: 0.871
+Box: [209, 293, 344, 331]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r001_unknown_conf_0p87.png
+Should OCR: True
+OCR confidence: 89.0
+
+Page 2
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: unknown | Raw label: abandon
+Confidence: 0.848
+Box: [1113, 295, 1352, 332]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r002_unknown_conf_0p85.png
+Should OCR: True
+OCR confidence: 60.5
+
+The ISSINFO
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: unknown | Raw label: abandon
+Confidence: 0.832
+Box: [1970, 298, 2257, 331]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r003_unknown_conf_0p83.png
+Should OCR: True
+OCR confidence: 91.0
+
+December 1958
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: headline | Raw label: title
+Confidence: 0.411
+Box: [1428, 393, 2145, 614]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r004_headline_conf_0p41.png
+Should OCR: True
+OCR confidence: 94.33
+
+THE COMMUNTY SPEAKS
+IN THE
+FORUM
+
+--------------------------------------------------------------------------------
+Region: r005
+Label: headline | Raw label: title
+Confidence: 0.714
+Box: [223, 420, 947, 473]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r005_headline_conf_0p71.png
+Should OCR: True
+OCR confidence: 93.75
+
+FROM THE EDITOR'S DESK...
+
+--------------------------------------------------------------------------------
+Region: r006
+Label: headline | Raw label: title
+Confidence: 0.921
+Box: [274, 531, 1110, 593]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r006_headline_conf_0p92.png
+Should OCR: True
+OCR confidence: 94.2
+
+—AN AREA OF FREEDOM WON
+
+--------------------------------------------------------------------------------
+Region: r007
+Label: article_text | Raw label: plain text
+Confidence: 0.980
+Box: [211, 653, 1227, 1154]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r007_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 90.62
+
+One year ago, the faculty made a concession
+of extra study time to members of the Senior
+class by extending the time of “Sights out."
+The study situation would be self-enforced and
+subject to being taken away if it was not used
+in.a responsible manner. The ‘faculty's decision
+was that each year this privilege could be earn=
+ed by the Senior class, yet there was no inten=
+tion of permitting other classes to have this
+privilege until they became Seniors. This de=
+cision was reversed two weeks ago when the fa=
+culty granted this same privilege to Juniors.
+
+--------------------------------------------------------------------------------
+Region: r008
+Label: headline | Raw label: title
+Confidence: 0.918
+Box: [1345, 651, 2233, 713]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r008_headline_conf_0p92.png
+Should OCR: True
+OCR confidence: 95.2
+
+ACTIONS AS BOLD AS WORDS
+
+--------------------------------------------------------------------------------
+Region: r009
+Label: article_text | Raw label: plain text
+Confidence: 0.979
+Box: [1305, 740, 2321, 989]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r009_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 89.87
+
+The ideal that government af Indian Springs
+shall be truly a partnership between adolescent
+and adult is a bold and imaginative concept, ac-—
+cepted wholeheartediy by all members of the com-
+munity. The effort to attain the ideal is not
+nearly as bold as the concept itself.
+
+--------------------------------------------------------------------------------
+Region: r010
+Label: article_text | Raw label: plain text
+Confidence: 0.978
+Box: [1304, 992, 2322, 1366]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r010_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 84.37
+
+oF I BE
+It is certainly true that our governmental
+system as it now exists is an outcome of exper-—
+jence in a continuing effort to widen’ the area
+of common agreement among us. It represents an
+attainment of checks and balances necessary for
+effective operation of democratic government.
+Yet there is evidence that if is making increas-
+ingly difficult cooperative endeavor of adoles=
+cent and adult citizens of the community.
+
+--------------------------------------------------------------------------------
+Region: r011
+Label: article_text | Raw label: plain text
+Confidence: 0.979
+Box: [213, 1156, 1228, 1408]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r011_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 83.82
+
+‘This "token, of trust” vested in the Juniors
+reflects an assurance of a living value set
+forth in our Constitution--namely, that the fa=
+culty's policy is to give the largest measure of
+freedom to students commensurate with the
+sponsibility which they show.
+oe
+re=-
+
+--------------------------------------------------------------------------------
+Region: r012
+Label: article_text | Raw label: plain text
+Confidence: 0.862
+Box: [1303, 1370, 2321, 1452]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r012_article_text_conf_0p86.png
+Should OCR: True
+OCR confidence: 94.18
+
+Is it possible that we need a new point of
+view for implementing our ideal of government?
+
+--------------------------------------------------------------------------------
+Region: r013
+Label: article_text | Raw label: plain text
+Confidence: 0.977
+Box: [213, 1410, 1228, 1661]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r013_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 91.25
+
+Whatever may be written on paper, or spoken
+in words, has little significance beside our ac-
+tions, for it is our actions which give meaning
+to our words. It is not its words, but the
+faith that a faculty places in its students
+which we hold and prize?
+
+--------------------------------------------------------------------------------
+Region: r014
+Label: article_text | Raw label: plain text
+Confidence: 0.975
+Box: [1300, 1451, 2323, 2249]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r014_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 85.46
+
+eee als Pee ee ve OI 2 ns
+"We have the habit of talking and apparently,
+of thinking in terms of "students" and “faculty”
+when approaching our problems of government. The
+emphasis appears to be more on our being a school
+than on our being a community. To be sure, if
+we were not a school we would not be a community.
+But if we think of ourselves primarily as a
+school, if seems likely that our government can
+be no more than a school government, an adjunct
+to the usual structure of school administration
+and direction, Problems of government stem more
+naturally from the fact that we are a community.
+And solution of the problems might come more
+easily and cooperatively if we considered our-
+selves first a community, envisioning our roles
+as student and feacher to be our principle "“In-
+dustry." After ail, there is a substantial
+element of our population whichis neither faculty
+nor student body.
+my - oo. pp... gg
+
+--------------------------------------------------------------------------------
+Region: r015
+Label: headline | Raw label: title
+Confidence: 0.917
+Box: [247, 1686, 1211, 1744]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r015_headline_conf_0p92.png
+Should OCR: True
+OCR confidence: 93.8
+
+—AN AREA OF FREEDOM ABUSED
+
+--------------------------------------------------------------------------------
+Region: r016
+Label: article_text | Raw label: plain text
+Confidence: 0.977
+Box: [213, 1786, 1228, 2079]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r016_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 89.15
+
+"If the library problem is not resolved by
+January, I'm going to take the problem to Dr,
+Armstrong and request faculty action!" Miss
+Baird stated. “Students are taking books from
+the library without checking them out, and | have
+many complaints every day about noise and other
+disturbances in the library," she explained.
+
+--------------------------------------------------------------------------------
+Region: r017
+Label: article_text | Raw label: plain text
+Confidence: 0.976
+Box: [214, 2081, 1229, 2415]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r017_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 86.13
+
+EE EE
+"Students do not feel that the library
+standards are their own," commented Mayor Allan
+Cruse. “When government deputies ask a boy to be
+quiet, they are laughed at: No one s- ems to feel
+guilty about abuse of library privileges-~and as
+long as students feel library regulations are un=
+important, your Counci! is helpless to solve the
+problem,"
+
+--------------------------------------------------------------------------------
+Region: r018
+Label: article_text | Raw label: plain text
+Confidence: 0.977
+Box: [1303, 2250, 2322, 2587]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r018_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 86.25
+
+Such a point of view in forming our govern
+mental bodies and establishing their roles in
+the effective operation of our community suggests
+a responsibility anda votce for alig adult,
+adolescent, teacher, student, and worker A
+true partnership might well be unavoidable,
+Would not such an approach be more in keeping
+with the boldness of our concept?
+
+--------------------------------------------------------------------------------
+Region: r019
+Label: article_text | Raw label: plain text
+Confidence: 0.978
+Box: [213, 2418, 1230, 2793]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r019_article_text_conf_0p98.png
+Should OCR: True
+OCR confidence: 89.72
+
+re
+These two statements reflect the proportion
+to which indifference toward our library respon=
+sibilities has grown, Unless we can come to
+realize and respect the freedoms of our library,
+and to take the initiative for upholding them, the
+faculty will be driven to buf one alternative-=
+--closing the library after school hours, and
+faculty supervision of those times when the li-
+brary is unlocked!
+
+--------------------------------------------------------------------------------
+Region: r020
+Label: article_text | Raw label: plain text
+Confidence: 0.890
+Box: [2041, 2628, 2322, 2670]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r020_article_text_conf_0p89.png
+Should OCR: True
+OCR confidence: 71.5
+
+-Frank Cantey
+
+--------------------------------------------------------------------------------
+Region: r021
+Label: headline | Raw label: title
+Confidence: 0.889
+Box: [1504, 2721, 2115, 2781]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r021_headline_conf_0p89.png
+Should OCR: True
+OCR confidence: 95.75
+
+VALUES OF OUR OWN
+
+--------------------------------------------------------------------------------
+Region: r022
+Label: article_text | Raw label: plain text
+Confidence: 0.935
+Box: [214, 2796, 1230, 2883]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r022_article_text_conf_0p93.png
+Should OCR: True
+OCR confidence: 69.38
+
+| ee
+Are the freedoms which ISS gives to students
+really creating responsible citizenship?
+a eEO7O
+
+--------------------------------------------------------------------------------
+Region: r023
+Label: article_text | Raw label: plain text
+Confidence: 0.926
+Box: [1304, 2796, 2322, 2965]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r023_article_text_conf_0p93.png
+Should OCR: True
+OCR confidence: 93.29
+
+We at Indian Springs take pridein a govern=
+ment that very closely approaches a democratic
+one, Our government is more than a figurehead,
+both in specific duties and in overall functions.
+
+--------------------------------------------------------------------------------
+Region: r024
+Label: article_text | Raw label: plain text
+Confidence: 0.944
+Box: [216, 2927, 1231, 3097]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r024_article_text_conf_0p94.png
+Should OCR: True
+OCR confidence: 81.69
+
+A clinic soccer game
+with St. Bernard's Schoo! was cheered with enthu-
+siasm by student and faculfy spectators. Scores:
+i-O, St. Bernard's: B-teams, 7=!, {1SS%
+iSS-~Nionday, Dec. 8.
+A-teams,
+
+--------------------------------------------------------------------------------
+Region: r025
+Label: article_text | Raw label: plain text
+Confidence: 0.860
+Box: [1305, 2968, 2322, 3092]
+Crop: data/output_poc/run_20260611_180246/crops/page_002/page_002_r025_article_text_conf_0p86.png
+Should OCR: True
+OCR confidence: 91.17
+
+"What habit has made easy and necessary to
+adulfs may become genuine restriction to those
+whose spontaneity is our only hope for discover-

@@ -1,0 +1,344 @@
+Page 3 OCR Report
+================================================================================
+Page image: data/output_poc/run_20260611_181207/rendered_pages/page_003.png
+
+--------------------------------------------------------------------------------
+Region: r001
+Label: headline | Raw label: title
+Confidence: 0.433
+Box: [130, 166, 837, 254]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r001_headline_conf_0p43.png
+Should OCR: True
+OCR confidence: 78.0
+
+GRADUATION ISSUE
+
+--------------------------------------------------------------------------------
+Region: r002
+Label: article_text | Raw label: plain text
+Confidence: 0.510
+Box: [2342, 172, 2597, 249]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r002_article_text_conf_0p51.png
+Should OCR: True
+OCR confidence: 96.0
+
+PAGE 3
+
+--------------------------------------------------------------------------------
+Region: r003
+Label: headline | Raw label: title
+Confidence: 0.623
+Box: [123, 307, 2396, 382]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r003_headline_conf_0p62.png
+Should OCR: True
+OCR confidence: 94.33
+
+Behind the Kitchen Counter: An Ode to the [rony of America’s Views on Undocumented Labor
+
+--------------------------------------------------------------------------------
+Region: r004
+Label: headline | Raw label: title
+Confidence: 0.694
+Box: [132, 429, 577, 488]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r004_headline_conf_0p69.png
+Should OCR: True
+OCR confidence: 84.67
+
+CATHERINE HINSON “25,
+
+--------------------------------------------------------------------------------
+Region: r005
+Label: article_text | Raw label: plain text
+Confidence: 0.949
+Box: [973, 426, 1760, 633]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r005_article_text_conf_0p95.png
+Should OCR: True
+OCR confidence: 94.98
+
+White communities- and soon, a widely accepted humanization of
+the African American community. And it was then, when African
+Americans were no longer viewed as less-than and could be valued
+for their humanity, that racial equality was more effectively recog-
+nized.
+
+--------------------------------------------------------------------------------
+Region: r006
+Label: article_text | Raw label: plain text
+Confidence: 0.632
+Box: [1814, 429, 2620, 1180]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r006_article_text_conf_0p63.png
+Should OCR: True
+OCR confidence: 90.75
+
+A few months into hosting at the restaurant, Roberto asked me
+if I ever wanted to try to work as a server (‘una mesera’). I told him
+that I would not, because in a few weeks I would be moving away to
+college. To that, he asked if I wanted to become ‘una doctora’, and I
+replied ‘no’, that I would instead become an ‘abogada’ (lawyer).
+The next day, after the last reservation had been seated, I walked up
+to the kitchen counter, stood on my tip toes, and leaned over the
+edge so I could converse with the chefs over the chatter of custom-
+ers and sizzling noises of the fryer. Roberto asked “;Podrias expli-
+carme la ley actual sobre inmigrantes, por favor?” Though I’m an
+aspiring lawyer, I’m also just an 18-year-old girl, and I couldn’t tell
+Roberto the exact specifics of immigration law. However, I could
+convey the idea that in today’s America, undocumented immigrants
+are at high risk of being deported- reaffirming a truth which I’m sure
+he already knew. Miguel then chimed in, “Well, then what are we
+supposed to do? Are all of us going to have to go back to Mexico?”
+It was unmistakable that his words were saturated with genuine fear-
+and tinged slightly of frustration.
+CoRT ag 7 . dg ge og 7 oT
+
+--------------------------------------------------------------------------------
+Region: r007
+Label: article_text | Raw label: plain text
+Confidence: 0.761
+Box: [131, 512, 880, 554]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r007_article_text_conf_0p76.png
+Should OCR: True
+OCR confidence: 95.64
+
+Note: All names have been altered for the purpose of anonymity.
+
+--------------------------------------------------------------------------------
+Region: r008
+Label: article_text | Raw label: plain text
+Confidence: 0.719
+Box: [130, 596, 934, 1257]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r008_article_text_conf_0p72.png
+Should OCR: True
+OCR confidence: 94.65
+
+ast December, I began working as a hostess to support my
+(somewhat excessive) shopping habits. For the most part, the
+job was easy and paid well. My work consisted of answering
+phone calls, walking guests to their tables, packaging to-go orders,
+and managing reservations. Though the tasks of work were them-
+selves monotonous, the job of hosting, of people watching, could
+not be more interesting. Each day while working from the host
+stand, I encountered a variety of customers. Couples would come in
+dressed to the nines to celebrate their 10 year anniversary. Families
+of five would walk in with a cake, celebrating a father’s 50th birth-
+day. Others would come in after a long day of work and immediately
+slouch into a seat at the bar. Some would show up dressed like
+cowboys in cowboy boots, western style hats, and Wrangler jeans.
+Some women would walk in clutching handbags worth $10,000 or
+more, and unless you were a luxury goods connoisseur, you would
+never know it.
+
+--------------------------------------------------------------------------------
+Region: r009
+Label: article_text | Raw label: plain text
+Confidence: 0.638
+Box: [972, 639, 1777, 1594]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r009_article_text_conf_0p64.png
+Should OCR: True
+OCR confidence: 94.78
+
+Towards the end of the night, when the restaurant becomes less
+busy, I head over to the kitchen counter to speak with the chefs.
+They’re all from Mexico, and only about two of them can speak
+English. Initially, the majority of our conversations were composed
+of brief back-and-forths. “;No hay mas trabajo?” “No. No hay mas
+reservas.” And always, they would offer me food- my favorite being
+our restaurant’s specialty: bread pudding. Once, the cooks shared
+with me a bowl of their dinner: a traditional Mexican dish called cal-
+pa de camarones, accompanied by fresh slices of avocado, slivers of
+green onion, and a buttery slice of grilled asiago bread. A few nights
+later, a chef called Roberto asked me and my coworker, Rachel, to
+venture behind the kitchen counter into the kitchen itself.
+The first thing I noticed was the display of raw ingredients. The
+bacon-stuffed shrimp, panko-crusted chicken, lobster risotto,
+pickled vegetables, tuna dip, and even bread pudding, were all made
+from scratch. Taking pride in his work, Roberto gave us a behind-
+the-scenes tour of how every dish was created: the fryer, where they
+transformed hush puppies and potato cakes into a gorgeous golden
+brown; the stove, where Roberto allowed me to sauté a customer’s
+asparagus; the grill, where freshly caught grouper and filets of
+beef were grilled; and, of course, the oven, where bread puddings
+were baked, emitting an irresistible aroma of white chocolate and
+powdered sugar.
+
+--------------------------------------------------------------------------------
+Region: r010
+Label: article_text | Raw label: plain text
+Confidence: 0.242
+Box: [974, 641, 1773, 1140]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r010_article_text_conf_0p24.png
+Should OCR: True
+OCR confidence: 91.41
+
+Towards the end of the night, when the restaurant becomes less
+busy, I head over to the kitchen counter to speak with the chefs.
+They’re all from Mexico, and only about two of them can speak
+English. Initially, the majority of our conversations were composed
+of brief back-and-forths. “;No hay mas trabajo?” “No. No hay mas
+reservas.” And always, they would offer me food- my favorite being
+our restaurant’s specialty: bread pudding. Once, the cooks shared
+with me a bowl of their dinner: a traditional Mexican dish called cal-
+pa de camarones, accompanied by fresh slices of avocado, slivers of
+green onion, and a buttery slice of grilled asiago bread. A few nights
+later, a chef called Roberto asked me and my coworker, Rachel, to
+venture behind the kitchen counter into the kitchen itself.
+pw geo
+mM ecfhehk. a
+ee Ce
+
+--------------------------------------------------------------------------------
+Region: r011
+Label: article_text | Raw label: plain text
+Confidence: 0.915
+Box: [1814, 1180, 2617, 2175]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r011_article_text_conf_0p92.png
+Should OCR: True
+OCR confidence: 95.1
+
+“No, no Miguel, no one is actively looking to deport you.” I
+attempted to reassure them, “As long as you stay away from govern-
+ment officials, you should be fine. Pero, no querras encontrarte con
+la policia- es muy importante que tu vivas con mucho cuidado.”
+Reflecting upon the encounter, I couldn’t help but ponder the
+irony, the hypocrisy, of the ways in which Americans- not all, but
+most- view and treat the undocumented labor force. I couldn’t help
+but wonder: how is it that I have the privilege to work a job, not to
+survive, but to participate in exploiting the machine of American
+consumerism, while my coworkers shed literal blood, sweat, and
+tears, just to maintain its functioning? How many people have
+walked into that restaurant discussing the ills of illegal immigra-
+tion, while providing a demand, an incentive, for its continuance?
+How can people achieve their so-strongly longed for end to illegal
+immigration, when each time they encounter it (which is significant-
+ly more often than one would initially suspect) they turn their cheek
+the other way to indulge in the benefits it brings them? How come
+the narrative that illegal immigrants are dangerous, drug-smug-
+gling, murdering, criminals, does not apply to the construction
+workers down the street; the landscapers who keep the grass cut
+and the gardens botanical; the cleaning ladies who keep bathrooms,
+offices, and houses pristine; and the chefs who would share their
+‘rico’ calpa de camarones with you and bake bread pudding behind
+the kitchen counter?
+
+--------------------------------------------------------------------------------
+Region: r012
+Label: article_text | Raw label: plain text
+Confidence: 0.805
+Box: [130, 1263, 923, 1923]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r012_article_text_conf_0p81.png
+Should OCR: True
+OCR confidence: 94.92
+
+Work quickly became one of my favorite places to be. I loved
+being with my coworkers who inspire me to find joy in the small
+things. When I first began hosting, the restaurant kept a framed
+portrait of Rosa Parks sitting on a small table by the front door.
+Though it may seem completely random to have an enlarged image
+of Rosa Parks’ face at the entrance ofan upscale seafood restaurant
+in Alabama, it perfectly reflects the restaurant’s history, as the
+restaurant was opened in the name ofa civil rights attorney who
+served in Alabama during the 1960s. My coworkers and I would
+joke with each other about the portrait, teasing “You better be
+careful with what you say! Rosa is listening.” One day, as I was
+preparing for the restaurant to open, I knocked over our beloved
+Rosa Parks. Immediately my cheeks flushed red in shame as I saw
+Rosa’s remnants shattered across the floor. But my coworkers just
+laughed, making light of the situation while handing me a broom, “I
+can’t believe you just murdered our Rosa!”
+
+--------------------------------------------------------------------------------
+Region: r013
+Label: article_text | Raw label: plain text
+Confidence: 0.959
+Box: [975, 1596, 1756, 1886]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r013_article_text_conf_0p96.png
+Should OCR: True
+OCR confidence: 89.45
+
+tL a —_
+There was a special beauty brought about by looking into the
+restaurant from a different perspective. It was there, behind the
+kitchen counter, where everyday the same chefs would show up
+to work- an engine to fuel it all. As an array of customers comes
+and goes- an ever-changing conglomeration of lives in the specific
+moment of a mealtime- you can always rely on the chefs to be there-
+a grounding constant.
+
+--------------------------------------------------------------------------------
+Region: r014
+Label: article_text | Raw label: plain text
+Confidence: 0.948
+Box: [975, 1890, 1776, 2177]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r014_article_text_conf_0p95.png
+Should OCR: True
+OCR confidence: 92.77
+
+“ “
+Yet work in the kitchen is not always so glamorous. Standing
+amidst the sweltering heat of the stoves, sweat drips down from your
+face to your neck. After a while you become teary-eyed: the space
+between the squints of your eyes becomes your only line of vision.
+Back in the dish pit, your pores become clogged with steam wafting
+up from dirty dishwater. Your toes become soggy with soap-infused
+sludge water.
+
+--------------------------------------------------------------------------------
+Region: r015
+Label: article_text | Raw label: plain text
+Confidence: 0.954
+Box: [132, 1929, 930, 2177]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r015_article_text_conf_0p95.png
+Should OCR: True
+OCR confidence: 93.18
+
+a ee
+Though the remnants of our Rosa Parks portrait lie shattered in
+some landfill, her spirit remains embodied within my coworkers and
+me. Rosa’s refusal to give up her seat on the bus served as a pivotal
+step towards breaking down the societal barriers which separated
+Black and White Americans. With the gradual undoing of segrega-
+tion came increased exposure between the African American and
+
+--------------------------------------------------------------------------------
+Region: r016
+Label: headline | Raw label: title
+Confidence: 0.436
+Box: [296, 2233, 2442, 2388]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r016_headline_conf_0p44.png
+Should OCR: True
+OCR confidence: 84.0
+
+Accepting new patients of all ages
+
+--------------------------------------------------------------------------------
+Region: r017
+Label: unknown | Raw label: abandon
+Confidence: 0.405
+Box: [125, 2679, 597, 3674]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r017_unknown_conf_0p41.png
+Should OCR: True
+OCR confidence: None
+
+[no OCR text]
+
+--------------------------------------------------------------------------------
+Region: r018
+Label: headline | Raw label: title
+Confidence: 0.794
+Box: [808, 2794, 2611, 3634]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r018_headline_conf_0p79.png
+Should OCR: True
+OCR confidence: 94.0
+
+brooklane
+family dental
+
+--------------------------------------------------------------------------------
+Region: r019
+Label: article_text | Raw label: plain text
+Confidence: 0.863
+Box: [184, 3900, 2563, 4045]
+Crop: data/output_poc/run_20260611_181207/crops/page_003/page_003_r019_article_text_conf_0p86.png
+Should OCR: True
+OCR confidence: 84.33
+
+205./44.7021 * BrooklaneFamilyDental.com
