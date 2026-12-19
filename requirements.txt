@@ -1,0 +1,11 @@
+doclayout-yolo
+huggingface-hub
+ipykernel
+ipython
+matplotlib
+opencv-python
+pandas
+pillow
+pymupdf
+pytesseract
+requests

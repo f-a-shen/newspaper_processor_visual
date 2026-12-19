@@ -1,0 +1,868 @@
+{
+  "source": {
+    "issue_id": "issue_test",
+    "run_id": "run_20260611_181350",
+    "manifest_sha256": "e2354601cc8cc178167dcbb3e19cf9e8288042641aa62b8342a31327f7c330e3"
+  },
+  "source_run_path": "/Users/fashen/Workspace/Workspace Neo/projects/newspaper_processor_visual/data/output_poc/run_20260611_181350",
+  "completion_status": "complete",
+  "articles": {
+    "a1": {
+      "title": "The Veto Sustained.",
+      "crop_ids": [
+        "issue_test_p001:c_r010",
+        "issue_test_p001:c_r016"
+      ],
+      "note": "Short item with headline and vote details; ends after the list of nays."
+    },
+    "a2": {
+      "title": "Opinions on the Veto.",
+      "crop_ids": [
+        "issue_test_p001:c_r021",
+        "issue_test_p001:c_r029",
+        "issue_test_p001:c_r026",
+        "issue_test_p001:c_r030"
+      ],
+      "note": "Continuation confirmed by subhead 'What Farley and Page say.' at r029 and the sentence flow into r026 and r030."
+    },
+    "a3": {
+      "title": "Retirement of Military Officers.",
+      "crop_ids": [
+        "issue_test_p001:c_r022"
+      ],
+      "note": "Standalone brief ending before the next headline 'Three Big Appointments.'"
+    },
+    "a4": {
+      "title": "Three Big Appointments.",
+      "crop_ids": [
+        "issue_test_p001:c_r027"
+      ],
+      "note": "Standalone brief."
+    },
+    "a5": {
+      "title": "Heavy Failure.",
+      "crop_ids": [
+        "issue_test_p001:c_r028"
+      ],
+      "note": "Shared issue_test_p001:c_r028: crop also contains the following brief 'American Citizens in British Jails.' This article is the first brief at the top of the crop and ends before that next bold heading."
+    },
+    "a6": {
+      "title": "American Citizens in British Jails.",
+      "crop_ids": [
+        "issue_test_p001:c_r028",
+        "issue_test_p001:c_r040"
+      ],
+      "note": "Shared issue_test_p001:c_r028: crop also contains preceding brief 'Heavy Failure.' This article begins at the second bold heading in r028 and continues directly into r040, where the next heading begins.\nShared issue_test_p001:c_r040: crop also contains the end of this article and the start of the next brief 'Heavy Debts and Liabilities.'"
+    },
+    "a7": {
+      "title": "Heavy Debts and Liabilities.",
+      "crop_ids": [
+        "issue_test_p001:c_r040"
+      ],
+      "note": "Shared issue_test_p001:c_r040: crop also contains the end of 'American Citizens in British Jails.' This brief begins at its own bold heading."
+    },
+    "a8": {
+      "title": "Hungry Savages.",
+      "crop_ids": [
+        "issue_test_p001:c_r044"
+      ],
+      "note": "Standalone brief."
+    },
+    "a9": {
+      "title": "Sara Married Again.",
+      "crop_ids": [
+        "issue_test_p001:c_r045"
+      ],
+      "note": "Shared issue_test_p001:c_r045: crop also serves as the final brief within the broader FOREIGN section article. This standalone brief begins at its own bold heading."
+    },
+    "a10": {
+      "title": "FOREIGN.",
+      "crop_ids": [
+        "issue_test_p001:c_r033",
+        "issue_test_p001:c_r034",
+        "issue_test_p001:c_r036",
+        "issue_test_p001:c_r045"
+      ],
+      "note": "Shared issue_test_p001:c_r045: crop also saved separately as the brief 'Sara Married Again.' This section header encompasses successive foreign dispatches printed beneath it, including 'A Canard Denied.', '$5000 Reward.', and the final brief."
+    },
+    "a11": {
+      "title": "SHIPPING INTELLIGENCE.",
+      "crop_ids": [
+        "issue_test_p001:c_r049",
+        "issue_test_p001:c_r051"
+      ],
+      "note": "Use the clearer headline crop r049 with the dispatches in r051; r050 and split text crops r052-r053 appear duplicate/overlapping detections of the same item."
+    },
+    "a12": {
+      "title": "Will not Stand the Expense.",
+      "crop_ids": [
+        "issue_test_p001:c_r009"
+      ],
+      "note": "Standalone brief."
+    },
+    "a13": {
+      "title": "The Presidential Count.",
+      "crop_ids": [
+        "issue_test_p001:c_r011"
+      ],
+      "note": "Very short standalone item."
+    },
+    "a14": {
+      "title": "A Proper Verdict.",
+      "crop_ids": [
+        "issue_test_p001:c_r012"
+      ],
+      "note": "Standalone brief."
+    },
+    "a15": {
+      "title": "Democrats Carry Milwaukee.",
+      "crop_ids": [
+        "issue_test_p001:c_r013"
+      ],
+      "note": "Standalone brief."
+    },
+    "a16": {
+      "title": "Charged with Murder.",
+      "crop_ids": [
+        "issue_test_p001:c_r015"
+      ],
+      "note": "Standalone brief."
+    },
+    "a17": {
+      "title": "More Democratic Gains.",
+      "crop_ids": [
+        "issue_test_p001:c_r018"
+      ],
+      "note": "Standalone brief."
+    },
+    "a18": {
+      "title": "Mail Subsidies.",
+      "crop_ids": [
+        "issue_test_p001:c_r058"
+      ],
+      "note": "Standalone brief."
+    },
+    "a19": {
+      "title": "Mining News.",
+      "crop_ids": [
+        "issue_test_p001:c_r007",
+        "issue_test_p001:c_r064"
+      ],
+      "note": "Article continues across columns on the page: r064 begins 'Mining News.' and r007 contains its concluding paragraph, with direct topical continuity about Virginia City/New York Mining Company operations. Crop r007 starts mid-sentence because the detector clipped off the top lines."
+    },
+    "a20": {
+      "title": "Vote of Approval.",
+      "crop_ids": [
+        "issue_test_p001:c_r020"
+      ],
+      "note": "Standalone brief."
+    }
+  },
+  "marks": {
+    "issue_test_p001:c_r001": {
+      "status": "non_article",
+      "reason": "Masthead/date/issue number page furniture, not an article."
+    },
+    "issue_test_p001:c_r002": {
+      "status": "non_article",
+      "reason": "Masthead/date/issue number page furniture, not an article."
+    },
+    "issue_test_p001:c_r003": {
+      "status": "non_article",
+      "reason": "Masthead/date/issue number page furniture, not an article."
+    },
+    "issue_test_p001:c_r004": {
+      "status": "non_article",
+      "reason": "Masthead/date/issue number page furniture, not an article."
+    },
+    "issue_test_p001:c_r006": {
+      "status": "non_article",
+      "reason": "Masthead/date/issue number page furniture, not an article."
+    },
+    "issue_test_p001:c_r005": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r014": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r017": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r023": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r024": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r025": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r031": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r032": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r035": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r037": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r038": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r039": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r041": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r042": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r043": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r046": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r047": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r048": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r054": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r055": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r057": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r059": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r060": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r061": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r062": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r063": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r065": {
+      "status": "non_article",
+      "reason": "Advertisements, notices, and illustration blocks rather than news/editorial articles."
+    },
+    "issue_test_p001:c_r050": {
+      "status": "duplicate",
+      "reason": "Overlapping duplicate detections of the SHIPPING INTELLIGENCE headline/text already captured by r049+r051."
+    },
+    "issue_test_p001:c_r052": {
+      "status": "duplicate",
+      "reason": "Overlapping duplicate detections of the SHIPPING INTELLIGENCE headline/text already captured by r049+r051."
+    },
+    "issue_test_p001:c_r053": {
+      "status": "duplicate",
+      "reason": "Overlapping duplicate detections of the SHIPPING INTELLIGENCE headline/text already captured by r049+r051."
+    },
+    "issue_test_p001:c_r008": {
+      "status": "uncertain",
+      "reason": "Text fragments or detector crops that appear clipped/partial and whose full article boundaries are not recoverable with confidence from available evidence."
+    },
+    "issue_test_p001:c_r019": {
+      "status": "uncertain",
+      "reason": "Text fragments or detector crops that appear clipped/partial and whose full article boundaries are not recoverable with confidence from available evidence."
+    },
+    "issue_test_p001:c_r056": {
+      "status": "uncertain",
+      "reason": "Text fragments or detector crops that appear clipped/partial and whose full article boundaries are not recoverable with confidence from available evidence."
+    }
+  },
+  "summary": "Done: I reconstructed and saved 20 identifiable articles/items, checked likely continuations, reviewed coverage, and validated successfully.\n\nKey results:\n- Reconstructed major/news briefs including:\n  - The Veto Sustained.\n  - Opinions on the Veto.\n  - Retirement of Military Officers.\n  - Three Big Appointments.\n  - Heavy Failure.\n  - American Citizens in British Jails.\n  - Heavy Debts and Liabilities.\n  - Hungry Savages.\n  - Sara Married Again.\n  - SHIPPING INTELLIGENCE.\n  - Will not Stand the Expense.\n  - The Presidential Count.\n  - A Proper Verdict.\n  - Democrats Carry Milwaukee.\n  - Charged with Murder.\n  - More Democratic Gains.\n  - Mail Subsidies.\n  - Mining News.\n  - Vote of Approval.\n\nNotable continuity decisions:\n- \u201cOpinions on the Veto.\u201d runs across r021 \u2192 r029 \u2192 r026 \u2192 r030.\n- \u201cMining News.\u201d was linked from r064 to r007 by direct topic/sentence continuity.\n- \u201cAmerican Citizens in British Jails.\u201d continues from the lower portion of r028 into r040.\n\nAccounted separately:\n- Duplicate crops: r050, r052, r053.\n- Uncertain fragments: r008, r019, r056.\n- Previously marked non-article material retained.\n\nRemaining uncertainty:\n- Some clipped fragment crops appear to be partial detections of surrounding text rather than fully recoverable standalone articles, especially r008, r019, and r056. I left those uncertain rather than forcing assignments.\n\nValidation status: passed with no unaccounted crops.",
+  "last_execution": {
+    "model": "gpt-5.4",
+    "turns": 84,
+    "input_tokens": 1670286,
+    "output_tokens": 3468,
+    "elapsed_seconds": 1034.61,
+    "stop_reason": "validated_completion"
+  },
+  "crop_sources": {
+    "issue_test_p001:c_r001": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r001",
+      "region_id": "r001",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r001_unknown_conf_0p30.png"
+    },
+    "issue_test_p001:c_r002": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r002",
+      "region_id": "r002",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r002_headline_conf_0p75.png"
+    },
+    "issue_test_p001:c_r003": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r003",
+      "region_id": "r003",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r003_headline_conf_0p24.png"
+    },
+    "issue_test_p001:c_r004": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r004",
+      "region_id": "r004",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r004_unknown_conf_0p42.png"
+    },
+    "issue_test_p001:c_r005": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r005",
+      "region_id": "r005",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r005_unknown_conf_0p73.png"
+    },
+    "issue_test_p001:c_r006": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r006",
+      "region_id": "r006",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r006_article_text_conf_0p60.png"
+    },
+    "issue_test_p001:c_r007": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r007",
+      "region_id": "r007",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r007_article_text_conf_0p27.png"
+    },
+    "issue_test_p001:c_r008": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r008",
+      "region_id": "r008",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r008_unknown_conf_0p30.png"
+    },
+    "issue_test_p001:c_r009": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r009",
+      "region_id": "r009",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r009_article_text_conf_0p35.png"
+    },
+    "issue_test_p001:c_r010": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r010",
+      "region_id": "r010",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r010_article_text_conf_0p26.png"
+    },
+    "issue_test_p001:c_r011": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r011",
+      "region_id": "r011",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r011_article_text_conf_0p67.png"
+    },
+    "issue_test_p001:c_r012": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r012",
+      "region_id": "r012",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r012_article_text_conf_0p57.png"
+    },
+    "issue_test_p001:c_r013": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r013",
+      "region_id": "r013",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r013_article_text_conf_0p47.png"
+    },
+    "issue_test_p001:c_r014": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r014",
+      "region_id": "r014",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r014_headline_conf_0p52.png"
+    },
+    "issue_test_p001:c_r015": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r015",
+      "region_id": "r015",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r015_article_text_conf_0p25.png"
+    },
+    "issue_test_p001:c_r016": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r016",
+      "region_id": "r016",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r016_article_text_conf_0p34.png"
+    },
+    "issue_test_p001:c_r017": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r017",
+      "region_id": "r017",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r017_article_text_conf_0p27.png"
+    },
+    "issue_test_p001:c_r018": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r018",
+      "region_id": "r018",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r018_article_text_conf_0p80.png"
+    },
+    "issue_test_p001:c_r019": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r019",
+      "region_id": "r019",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r019_article_text_conf_0p39.png"
+    },
+    "issue_test_p001:c_r020": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r020",
+      "region_id": "r020",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r020_article_text_conf_0p82.png"
+    },
+    "issue_test_p001:c_r021": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r021",
+      "region_id": "r021",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r021_article_text_conf_0p55.png"
+    },
+    "issue_test_p001:c_r022": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r022",
+      "region_id": "r022",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r022_article_text_conf_0p69.png"
+    },
+    "issue_test_p001:c_r023": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r023",
+      "region_id": "r023",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r023_headline_conf_0p46.png"
+    },
+    "issue_test_p001:c_r024": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r024",
+      "region_id": "r024",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r024_headline_conf_0p64.png"
+    },
+    "issue_test_p001:c_r025": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r025",
+      "region_id": "r025",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r025_article_text_conf_0p35.png"
+    },
+    "issue_test_p001:c_r026": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r026",
+      "region_id": "r026",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r026_article_text_conf_0p47.png"
+    },
+    "issue_test_p001:c_r027": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r027",
+      "region_id": "r027",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r027_article_text_conf_0p79.png"
+    },
+    "issue_test_p001:c_r028": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r028",
+      "region_id": "r028",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r028_article_text_conf_0p32.png"
+    },
+    "issue_test_p001:c_r029": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r029",
+      "region_id": "r029",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r029_article_text_conf_0p72.png"
+    },
+    "issue_test_p001:c_r030": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r030",
+      "region_id": "r030",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r030_article_text_conf_0p73.png"
+    },
+    "issue_test_p001:c_r031": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r031",
+      "region_id": "r031",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r031_headline_conf_0p39.png"
+    },
+    "issue_test_p001:c_r032": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r032",
+      "region_id": "r032",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r032_article_text_conf_0p26.png"
+    },
+    "issue_test_p001:c_r033": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r033",
+      "region_id": "r033",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r033_headline_conf_0p58.png"
+    },
+    "issue_test_p001:c_r034": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r034",
+      "region_id": "r034",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r034_article_text_conf_0p71.png"
+    },
+    "issue_test_p001:c_r035": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r035",
+      "region_id": "r035",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r035_headline_conf_0p28.png"
+    },
+    "issue_test_p001:c_r036": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r036",
+      "region_id": "r036",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r036_article_text_conf_0p30.png"
+    },
+    "issue_test_p001:c_r037": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r037",
+      "region_id": "r037",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r037_headline_conf_0p34.png"
+    },
+    "issue_test_p001:c_r038": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r038",
+      "region_id": "r038",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r038_article_text_conf_0p25.png"
+    },
+    "issue_test_p001:c_r039": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r039",
+      "region_id": "r039",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r039_article_text_conf_0p29.png"
+    },
+    "issue_test_p001:c_r040": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r040",
+      "region_id": "r040",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r040_article_text_conf_0p64.png"
+    },
+    "issue_test_p001:c_r041": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r041",
+      "region_id": "r041",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r041_headline_conf_0p78.png"
+    },
+    "issue_test_p001:c_r042": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r042",
+      "region_id": "r042",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r042_headline_conf_0p32.png"
+    },
+    "issue_test_p001:c_r043": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r043",
+      "region_id": "r043",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r043_article_text_conf_0p52.png"
+    },
+    "issue_test_p001:c_r044": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r044",
+      "region_id": "r044",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r044_article_text_conf_0p41.png"
+    },
+    "issue_test_p001:c_r045": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r045",
+      "region_id": "r045",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r045_article_text_conf_0p49.png"
+    },
+    "issue_test_p001:c_r046": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r046",
+      "region_id": "r046",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r046_headline_conf_0p45.png"
+    },
+    "issue_test_p001:c_r047": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r047",
+      "region_id": "r047",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r047_headline_conf_0p32.png"
+    },
+    "issue_test_p001:c_r048": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r048",
+      "region_id": "r048",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r048_headline_conf_0p21.png"
+    },
+    "issue_test_p001:c_r049": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r049",
+      "region_id": "r049",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r049_headline_conf_0p41.png"
+    },
+    "issue_test_p001:c_r050": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r050",
+      "region_id": "r050",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r050_headline_conf_0p25.png"
+    },
+    "issue_test_p001:c_r051": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r051",
+      "region_id": "r051",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r051_article_text_conf_0p23.png"
+    },
+    "issue_test_p001:c_r052": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r052",
+      "region_id": "r052",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r052_article_text_conf_0p36.png"
+    },
+    "issue_test_p001:c_r053": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r053",
+      "region_id": "r053",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r053_article_text_conf_0p49.png"
+    },
+    "issue_test_p001:c_r054": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r054",
+      "region_id": "r054",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r054_headline_conf_0p41.png"
+    },
+    "issue_test_p001:c_r055": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r055",
+      "region_id": "r055",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r055_article_text_conf_0p33.png"
+    },
+    "issue_test_p001:c_r056": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r056",
+      "region_id": "r056",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r056_article_text_conf_0p29.png"
+    },
+    "issue_test_p001:c_r057": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r057",
+      "region_id": "r057",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r057_article_text_conf_0p29.png"
+    },
+    "issue_test_p001:c_r058": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r058",
+      "region_id": "r058",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r058_article_text_conf_0p79.png"
+    },
+    "issue_test_p001:c_r059": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r059",
+      "region_id": "r059",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r059_image_conf_0p23.png"
+    },
+    "issue_test_p001:c_r060": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r060",
+      "region_id": "r060",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r060_article_text_conf_0p23.png"
+    },
+    "issue_test_p001:c_r061": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r061",
+      "region_id": "r061",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r061_article_text_conf_0p39.png"
+    },
+    "issue_test_p001:c_r062": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r062",
+      "region_id": "r062",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r062_headline_conf_0p59.png"
+    },
+    "issue_test_p001:c_r063": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r063",
+      "region_id": "r063",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r063_headline_conf_0p33.png"
+    },
+    "issue_test_p001:c_r064": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r064",
+      "region_id": "r064",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r064_article_text_conf_0p29.png"
+    },
+    "issue_test_p001:c_r065": {
+      "page_id": "issue_test_p001",
+      "crop_id": "c_r065",
+      "region_id": "r065",
+      "source_reference": "data/output_poc/run_20260611_181350/crops/page_001/page_001_r065_headline_conf_0p24.png"
+    }
+  },
+  "rendered_articles": {
+    "a1": {
+      "pdf": "articles/01_a1.pdf",
+      "pages": 2,
+      "crop_ids": [
+        "issue_test_p001:c_r010",
+        "issue_test_p001:c_r016"
+      ]
+    },
+    "a10": {
+      "pdf": "articles/02_a10.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r033",
+        "issue_test_p001:c_r034",
+        "issue_test_p001:c_r036",
+        "issue_test_p001:c_r045"
+      ]
+    },
+    "a11": {
+      "pdf": "articles/03_a11.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r049",
+        "issue_test_p001:c_r051"
+      ]
+    },
+    "a12": {
+      "pdf": "articles/04_a12.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r009"
+      ]
+    },
+    "a13": {
+      "pdf": "articles/05_a13.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r011"
+      ]
+    },
+    "a14": {
+      "pdf": "articles/06_a14.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r012"
+      ]
+    },
+    "a15": {
+      "pdf": "articles/07_a15.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r013"
+      ]
+    },
+    "a16": {
+      "pdf": "articles/08_a16.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r015"
+      ]
+    },
+    "a17": {
+      "pdf": "articles/09_a17.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r018"
+      ]
+    },
+    "a18": {
+      "pdf": "articles/10_a18.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r058"
+      ]
+    },
+    "a19": {
+      "pdf": "articles/11_a19.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r007",
+        "issue_test_p001:c_r064"
+      ]
+    },
+    "a2": {
+      "pdf": "articles/12_a2.pdf",
+      "pages": 3,
+      "crop_ids": [
+        "issue_test_p001:c_r021",
+        "issue_test_p001:c_r029",
+        "issue_test_p001:c_r026",
+        "issue_test_p001:c_r030"
+      ]
+    },
+    "a20": {
+      "pdf": "articles/13_a20.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r020"
+      ]
+    },
+    "a3": {
+      "pdf": "articles/14_a3.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r022"
+      ]
+    },
+    "a4": {
+      "pdf": "articles/15_a4.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r027"
+      ]
+    },
+    "a5": {
+      "pdf": "articles/16_a5.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r028"
+      ]
+    },
+    "a6": {
+      "pdf": "articles/17_a6.pdf",
+      "pages": 2,
+      "crop_ids": [
+        "issue_test_p001:c_r028",
+        "issue_test_p001:c_r040"
+      ]
+    },
+    "a7": {
+      "pdf": "articles/18_a7.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r040"
+      ]
+    },
+    "a8": {
+      "pdf": "articles/19_a8.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r044"
+      ]
+    },
+    "a9": {
+      "pdf": "articles/20_a9.pdf",
+      "pages": 1,
+      "crop_ids": [
+        "issue_test_p001:c_r045"
+      ]
+    }
+  }
+}

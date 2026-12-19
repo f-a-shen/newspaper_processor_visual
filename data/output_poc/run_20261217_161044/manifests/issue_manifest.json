@@ -1,0 +1,15 @@
+{
+  "issue_id": "issue_test",
+  "run_id": "run_20261217_161044",
+  "created_at": "2026-12-17 16:12:50",
+  "pipeline": "notebook_poc_doclayout_yolo_crop_ocr_manifest",
+  "input_path": "data/input/sample2.pdf",
+  "page_manifest_paths": [
+    "data/output_poc/run_20261217_161044/manifests/page_001_manifest.json"
+  ],
+  "notes": [
+    "This is a physical segmentation MVP.",
+    "No LLM logical stitching was performed.",
+    "Regions are detector boxes plus crops plus local OCR."
+  ]
+}
